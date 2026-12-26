@@ -148,7 +148,7 @@ The reference documents (`reference/ot/` and `reference/nt/`) exist in modern sp
 
 ## Release assets
 
-Every release is also archived on [Zenodo](https://doi.org/10.5281/zenodo.25656891) with the release assets uploaded uncompressed alongside the repository snapshot, plus a preview landing page (`index.html`) and uncompressed verse-only CSV tables.
+Every release is also archived on [Zenodo](https://doi.org/10.5281/zenodo.25656891) with the release assets uploaded as individual files alongside the repository snapshot, plus a preview landing page (`original-douay-rheims-preview.pdf`, with `index.html` source) and uncompressed verse-only CSV tables.
 
 Every [GitHub Release](https://github.com/janvier-s/original-douay-rheims/releases) ships 80 assets (40 in modern spelling and 40 in original spelling, prefixed `original-douay-rheims-original-spelling-`):
 
