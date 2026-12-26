@@ -1,5 +1,7 @@
 # Original Douay-Rheims Bible: JSON, USFM, and Reading Editions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656891.svg)](https://doi.org/10.5281/zenodo.25656891)
+
 The complete text of the Original Douay-Rheims Bible (New Testament 1582, Old Testament 1609-1610) in structured JSON, USFM 3, and ready-to-read e-book and document formats, with marginal notes, cross-references, extended annotations, and prefatory matter.
 
 This is the original historic translation from the Latin Vulgate by the English College at Rheims and Douai, predating the 18th-century Challoner revision, verified against the original printed volumes and cross-checked with the live [Wikisource 1:1 transcription](https://en.wikisource.org/wiki/Bible_(Douay-Rheims_Original)) (3,062 pages across all three volumes, open for community proofreading).
