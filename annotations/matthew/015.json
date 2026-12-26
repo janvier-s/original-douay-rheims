@@ -8,7 +8,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>1. Cor. 14.</i>"
+          "text": "1. <i>Cor.</i> 14."
         }
       ]
     },
@@ -23,38 +23,41 @@
         },
         {
           "marker": 2,
-          "text": "<i>2. Thes. 2, 15. 1. Cor. 11.</i>"
+          "text": "2. <i>Thes.</i> 2, 15. 1. <i>Cor.</i> 11."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 15.</i>"
+          "text": "<i>Act.</i> 15.",
+          "star": true
         },
         {
           "marker": 4,
-          "text": "<i>Aug. Ser. de temp. 251. See 1. Cor. 16, 2.</i>"
+          "text": "<i>Aug. Ser. de temp.</i> 251. <i>See</i> 1. <i>Cor.</i> 16, 2."
         },
         {
           "marker": 5,
-          "text": "<i>Epiph. hær. 75.</i>"
+          "text": "<i>Epiph. hær.</i> 75."
         },
         {
           "marker": 6,
-          "text": "<i>Hiero. ep. 54. ad Marcel. cont. Mont.</i>"
+          "text": "<i>Hiero. ep.</i> 54. <i>ad Marcel. cont. Mont.</i>"
         },
         {
           "marker": 7,
-          "text": "<i>Luc. 2, 37. Tob. 12. Judith c. 8. Esth. 4. Luc. 10, 16</i>"
+          "text": "<i>Luc.</i> 2, 37. <i>Tob.</i> 12. <i>Judith c.</i> 8. <i>Esth.</i> 4. <i>Luc.</i> 10, 16",
+          "star": true
         },
         {
           "marker": 8,
-          "text": "<i>Mat. 18, 17.</i>"
+          "text": "<i>Mat.</i> 18, 17.",
+          "star": true
         }
       ]
     },
     {
       "verse": 11,
       "title": "Not that which entereth.",
-      "text": "<mn>◦</mn> The Catholics do not abstain from certain meats, for that they esteem any meat unclean either by creation or by Judaical observation: but they abstain for chastisement of their concupiscences. <i>Aug. li. de mor. Ec. Cath. c. 33.</i>",
+      "text": "<mn>◦</mn> The Catholics do not abstain from certain meats, for that they esteem any meat unclean either by creation or by Judaical observation: but they abstain for chastisement of their concupiscences. <i>Aug. li. de mor. Ec. Cath. c.</i> 33.",
       "notes": [
         {
           "marker": "◦",
@@ -73,7 +76,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Gen. 3.</i>"
+          "text": "<i>Gen.</i> 3."
         }
       ]
     }

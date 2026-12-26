@@ -3,7 +3,7 @@
   "annotations": [
     {
       "verse": 4,
-      "title": "vvhen ſhal theſe things be.",
+      "title": "When ſhal theſe things be?",
       "text": " The miſeries which did fall before the deſtruction of the Temple and citie of Hieruſalem, were a reſemblance of the extreme calamitie that ſhal befall before the later day at the time of Antichriſt: wherevpon Chriſt ſpeaketh indifferently of both.",
       "notes": []
     },
@@ -14,7 +14,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "Arch-heretikes be False-Christs and False-Prophets."
+          "text": "Arch-heretikes be Falſe-Chriſts and Falſe-Prophets."
         }
       ]
     },
@@ -25,11 +25,12 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Hyppolyt. li. de Antichristo. Cypr. de Coen. Do. nu. 2.</i>"
+          "text": "<i>Hyppolyt. li. de Antichriſto. Cypr. de Coen. Do. nu.</i> 2.",
+          "star": true
         },
         {
           "marker": 2,
-          "text": "Caluinisme tendeth to the abomination of desolation."
+          "text": "Caluiniſme tendeth to the abomination of deſolation."
         }
       ]
     },

@@ -62,7 +62,7 @@
         },
         {
           "verse": 4,
-          "text": "For there are certain men secretly entered in (which were long ago prescribed unto this judgement) impious, transferring the grace of our God into riotousness, and denying the only Dominator, & our Lord Jesus Christ.",
+          "text": "For there are certain men secretly entered in (which were long ago prescribed unto this judgement) impious, transferring the grace of our God into riotousness, and denying the only Dominator, and our Lord Jesus Christ.",
           "notes": [
             {
               "label": "1",
@@ -85,7 +85,7 @@
           "notes": [
             {
               "label": "3",
-              "text": "c This is our Saviour, not Iosue, as S. Hierom noteth ep. 17. see Abac. c. 3. v. 18.",
+              "text": "This is our Saviour, not Iosue, as S. Hierom noteth ep. 17. see Abac. c. 3. v. 18.",
               "kind": "gloss"
             }
           ]
@@ -105,14 +105,14 @@
           "notes": [
             {
               "label": "2",
-              "text": "c exfornicatæ,",
+              "text": "exfornicatæ,",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 8,
-          "text": "In like manner these also defile the flesh, and despise dominion, & blaspheme majesty.",
+          "text": "In like manner these also defile the flesh, and despise dominion, and blaspheme majesty.",
           "notes": [
             {
               "label": "1",
@@ -129,7 +129,8 @@
             {
               "label": "1",
               "text": "rebuke",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -145,18 +146,20 @@
           "cross_refs": [
             {
               "text": "Gen. 4, 8."
+            },
+            {
+              "text": "Nu. 22."
+            },
+            {
+              "text": "Nu. 16."
             }
           ],
           "notes": [
             {
-              "label": "2",
+              "label": "4",
               "text": "because they",
-              "kind": "gloss"
-            },
-            {
-              "label": "3",
-              "text": "The Epist. upon S. Silverius' day. Iunii. 20.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -205,7 +208,8 @@
             {
               "label": "1",
               "text": "your",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -230,10 +234,7 @@
           "text": "to the only God our Saviour by Jesus Christ our Lord be glory and magnificence, empire and power before all worlds, and now and for all worlds evermore. Amen."
         }
       ],
-      "summary": "He exhorteth them to stand to their old faith, shewing them by examples, that it is damnable not to continue and be constant: 8. inveighing against the lechery, blasphemy, apostasy, banqueting of the heretics, 14. and that their damnation was long foretold. 17. Catholics therefore to be unmovable, to reprove the obstinate, to recover all not desperate, to confirm the weak, and to live themselves virtuously and without mortal sin, which by God's grace they may do.",
-      "summary_continuation": {
-        "text": "recover all not desperate, to confirm the weak, and to live themselves virtuously and without mortal sin, which by God's grace they may do."
-      }
+      "summary": "He exhorteth them to stand to their old faith, shewing them by examples, that it is damnable not to continue and be constant: 8. inveighing against the lechery, blasphemy, apostasy, banqueting of the heretics, 14. and that their damnation was long foretold. 17. Catholics therefore to be unmovable, to reprove the obstinate, to recover all not desperate, to confirm the weak, and to live themselves virtuously and without mortal sin, which by God's grace they may do."
     }
   ]
 }

@@ -4,15 +4,16 @@
     {
       "verse": 9,
       "title": "Sorie to penance.",
-      "text": " <mn>[1]</mn> The ſorow vvhich a man taketh for worldly loſſes or any temporal aduerſitie, is not here commended, but that vvhich is and ought to be in al men for their ſinnes paſt, which is called here, Sorow tovvardes God and for penance, othervviſe called Contrition, and is a thing excedingly requiſite and much praiſed, the fruites vvhereof are theſe that the Apoſtle reckeneth, vvorking ſaluation. Which doctrine is farre diſtant from <mn>[2]</mn> Luthers, and Caluins, and ſuch wicked Libertines, that teach contrition to be al together a meanes to make ſinners either hypocrites, or to put them in despaire.",
+      "text": " <mn>[1]</mn> The ſorovv vvhich a man taketh for vvorldly loſſes or any temporal aduerſitie, is not here commended, but that vvhich is and ought to be in al men for their ſinnes paſt, vvhich is called here, Sorovv tovvardes God and for penance, othervviſe called Contrition, and is a thing excedingly requiſite and much praiſed, the fruites vvhereof are theſe that the Apoſtle reckeneth, vvorking ſaluation. Vvhich doctrine is farre diſtant from <mn>[2]</mn> Luthers, and Caluins, and ſuch vvicked Libertines, that teach contrition to be al together a meanes to make ſinners either hypocrites, or to put them in despaire.",
       "notes": [
         {
           "marker": 1,
-          "text": "Contrition for a mans sinne worketh saluatió."
+          "text": "Contrition for a mans ſinne worketh ſaluatiō."
         },
         {
           "marker": 2,
-          "text": "<i>To.2. in assert. art. 6. a Leone damnat</i>."
+          "text": "<i>* To.</i> 2. <i>in aſſert. art.</i> 6. <i>a Leone damnat</i>.",
+          "star": true
         }
       ]
     }

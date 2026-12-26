@@ -5,7 +5,7 @@
       "verse": 4,
       "part": 1,
       "title": "Priest.",
-      "text": "The Priests of the old law (saith S. Chrysostome) had authority and privilege only to discern who were healed of leprosy, and to denounce the same to the people: but the Priests of the new law have power to purge in very deed the filth of the soul <mn>◦</mn>. Therefore whosoever despiseth them, is more worthy to be punished than the rebel Dathan and his complices. <i>S. Chryso. li. 3. de Sacerd.</i>",
+      "text": "The Priests of the old law (saith S. Chrysostome) had authority and privilege only to discern who were healed of leprosy, and to denounce the same to the people: but the Priests of the new law have power to purge in very deed the filth of the soul <mn>◦</mn>. Therefore whosoever despiseth them, is more worthy to be punished than the rebel Dathan and his complices. <i>S. Chryso. li.</i> 3. <i>de Sacerd.</i>",
       "notes": [
         {
           "marker": "◦",
@@ -17,13 +17,13 @@
       "verse": 4,
       "part": 2,
       "title": "Gift",
-      "text": "Our Saviour willeth him to go and offer his gift or sacrifice according as Moyses prescribed in that case, because the other sacrifice being the holiest of all holies, which is his body, was not yet begun. So saith <i>S. Aug. li. 2. q. Evang. q. 3. & Cont. Advers. leg. & Proph. li. 1. c. 19. 20.</i>",
+      "text": "Our Saviour willeth him to go and offer his gift or sacrifice according as Moyses prescribed in that case, because the other sacrifice being the holiest of all holies, which is his body, was not yet begun. So saith <i>S. Aug. li.</i> 2. <i>q. Evang. q.</i> 3. <i>and Cont. Advers. leg. and Proph. li.</i> 1. <i>c.</i> 19. 20.",
       "notes": []
     },
     {
       "verse": 8,
       "title": "Not worthy.",
-      "text": "<i>Orig. ho. 5. in divers.</i> When thou eatest (saith he) and drinkest the body and blood of our Lord, he entereth under thy roof. Thou also therefore humbling thyself, say: <mn>[1]</mn> Lord I am not worthy. &c. so said <mn>[2]</mn> S. Chrysostom in his Mass, and so doth the Cath. Church use at this day in every Mass. See S. Augustine <i>ep. 118. ad Ianu.</i>",
+      "text": "<i>Orig. ho.</i> 5. <i>in divers.</i> When thou eatest (saith he) and drinkest the body and blood of our Lord, he entereth under thy roof. Thou also therefore humbling thyself, say: <mn>[1]</mn> Lord I am not worthy. etc. so said <mn>[2]</mn> S. Chrysostom in his Mass, and so doth the Cath. Church use at this day in every Mass. See S. Augustine <i>ep.</i> 118. <i>ad Ianu.</i>",
       "notes": [
         {
           "marker": 1,
@@ -31,14 +31,15 @@
         },
         {
           "marker": 2,
-          "text": "<i>* Liturg. S. Chrys. Græc. sub finem.</i>"
+          "text": "<i>* Liturg. S. Chrys. Græc. sub finem.</i>",
+          "star": true
         }
       ]
     },
     {
       "verse": 14,
       "title": "His wife's mother.",
-      "text": "<mn>[1]</mn> Of Peter specially among the rest, it is evident that he had a wife, but (as S. Hierom saith) after they were called to be Apostles, they had no more carnal company with their wives, as he proveth there by the very words of our Saviour, <mn>[2]</mn> <i>He that hath left wife &c.</i> And so in the Latin Church hath been always used, that married men may be and are daily made Priests, either after the death of the wife, or with her consent to live in perpetual continency. And if the Greeks have Priests that do otherwise, S. Epiphanius a Greek Doctor telleth them, that they do it against the ancient Canons, and <mn>[3]</mn> Paphnutius plainly signifieth the same in the first Councel of Nice. But this is most plain, that there was never either in the Greek Church or the Latin, authentical example of any that married after Holy Orders.",
+      "text": "<mn>[1]</mn> Of Peter specially among the rest, it is evident that he had a wife, but (as S. Hierom saith) after they were called to be Apostles, they had no more carnal company with their wives, as he proveth there by the very words of our Saviour, <mn>[2]</mn> <i>He that hath left wife etc.</i> And so in the Latin Church hath been always used, that married men may be and are daily made Priests, either after the death of the wife, or with her consent to live in perpetual continency. And if the Greeks have Priests that do otherwise, S. Epiphanius a Greek Doctor telleth them, that they do it against the ancient Canons, and <mn>[3]</mn> Paphnutius plainly signifieth the same in the first Councel of Nice. But this is most plain, that there was never either in the Greek Church or the Latin, authentical example of any that married after Holy Orders.",
       "notes": [
         {
           "marker": 1,
@@ -46,11 +47,13 @@
         },
         {
           "marker": 2,
-          "text": "<i>Lib. 1. adv. Iov. C. 14. Mt. 19, 29. Epiph. hæ. 59.</i>"
+          "text": "<i>Lib.</i> 1. <i>adv. Iov. C.</i> 14. <i>Mt.</i> 19, 29. <i>Epiph. hæ.</i> 59.",
+          "star": true
         },
         {
           "marker": 3,
-          "text": "<i>* Sozom. li. 1. c. 22. Socrat. li. 1. c. 8.</i>"
+          "text": "<i>* Sozom. li.</i> 1. <i>c.</i> 22. <i>Socrat. li.</i> 1. <i>c.</i> 8.",
+          "star": true
         }
       ]
     },

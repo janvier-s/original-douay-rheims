@@ -8,15 +8,17 @@
       "notes": [
         {
           "marker": 1,
-          "text": "The women's devotion toward Christ's body being dead."
+          "text": "The women's devotion toward Christ's body now dead."
         },
         {
           "marker": 2,
-          "text": "<i>Mr. 16, 9.</i>"
+          "text": "<i>Mr.</i> 16, 9.",
+          "star": true
         },
         {
           "marker": 3,
-          "text": "<i>Mt. 28. 9.</i>"
+          "text": "<i>Mt.</i> 28. 9.",
+          "star": true
         }
       ]
     },
@@ -42,7 +44,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Mt. 28, 20.</i>"
+          "text": "<i>Mt.</i> 28, 20."
         }
       ]
     },

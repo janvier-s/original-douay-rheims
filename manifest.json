@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-11-15T20:45:04.334Z",
-  "commit": "bba46ee6123fb55baf6a35f98b275caf8ba46e39",
+  "generated": "2026-12-26T07:53:18.835Z",
+  "commit": "6ea50ee7b16afb2b9696406ac9d7803908b53a94",
   "counts": {
     "books": 76,
-    "chapters": 1361,
-    "verses": 37202,
-    "usfmVerses": 37153,
-    "annotations": 1521,
+    "chapters": 1360,
+    "verses": 37155,
+    "usfmVerses": 37155,
+    "annotations": 1517,
     "annotationFiles": 397,
-    "subNotes": 3606,
+    "subNotes": 3613,
     "referenceFiles": 34
   },
   "books": [
@@ -130,7 +130,7 @@
       "usfm": "TOB",
       "paratext": "68",
       "ordinal": 17,
-      "chapters": 15
+      "chapters": 14
     },
     {
       "slug": "judith",

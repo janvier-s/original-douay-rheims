@@ -6,7 +6,7 @@
   "intros": [
     {
       "title": "THE ARGUMENT OF THE EPISTLE OF S. PAUL TO THE PHILIPPIANS.",
-      "text": "HOW S. Paul was called by a vision into Macedonia, we read Act. 16. and how he came to Philippi being the first city thereof, and of his preaching, miracles, and suffering there. And again Act. 19. Paul purposed in the Spirit, when he had passed through Macedonia and Achaia, to go to Hierusalem, saying: After I have been there, I must see Rome also. Which purpose he executed Act. 20. taking his leave at Ephesus. And being afterward come into Achaia, he had counsel to return through Macedonia, and so at length from Philippi he began his navigation toward Hierusalem, and from Hierusalem being carried prisoner to Rome (Act. 28.) he wrote from thence this Epistle to the Philippians: or rather in his second apprehension, about 10 years after the first.\nIn it he confirmeth them (as he did the Ephesians also about the same time) against the tentation that they might have in hearing that he were executed. Therefore he first saith: And I will have you know brethren, that the things about me, are come to the more furtherance of the Gospel: so that my bands were made manifest in Christ in all the Court &c. Secondly he signifieth that his desire is, to be dissolved and to be with Christ. But yet (lest they should be discomforted) that he hopeth to come again to them. Whereof, notwithstanding that he hath yet no certainty, he signifieth in saying: I hope to send Timothee unto you, immediately as I shall see the things that concern me. Thirdly therefore he prepareth them against the worst, saying: I hope to come again to you: but and if I be immolated, upon the sacrifice and service of your faith, I rejoice and congratulate with you all, and the self-same thing do you also rejoice and congratulate with me.\n\nMoreover he partly warneth them (as he had done before) of those Judaical False-apostles who preached circumcision & Moyses' law to the Christian Gentiles: partly he exhorteth them to suffer persecution, to live well, and specially to humble themselves one to another, rather than by any pride to break the peace & unity of the Church.",
+      "text": "HOW S. Paul was called by a vision into Macedonia, we read Act. 16. and how he came to Philippi being the first city thereof, and of his preaching, miracles, and suffering there. And again Act. 19. Paul purposed in the Spirit, when he had passed through Macedonia and Achaia, to go to Hierusalem, saying: After I have been there, I must see Rome also. Which purpose he executed Act. 20. taking his leave at Ephesus. And being afterward come into Achaia, he had counsel to return through Macedonia, and so at length from Philippi he began his navigation toward Hierusalem, and from Hierusalem being carried prisoner to Rome (Act. 28.) he wrote from thence this Epistle to the Philippians: or rather in his second apprehension, about 10 years after the first.\nIn it he confirmeth them (as he did the Ephesians also about the same time) against the tentation that they might have in hearing that he were executed. Therefore he first saith: And I will have you know brethren, that the things about me, are come to the more furtherance of the Gospel: so that my bands were made manifest in Christ in all the Court etc. Secondly he signifieth that his desire is, to be dissolved and to be with Christ. But yet (lest they should be discomforted) that he hopeth to come again to them. Whereof, notwithstanding that he hath yet no certainty, he signifieth in saying: I hope to send Timothee unto you, immediately as I shall see the things that concern me. Thirdly therefore he prepareth them against the worst, saying: I hope to come again to you: but and if I be immolated, upon the sacrifice and service of your faith, I rejoice and congratulate with you all, and the self-same thing do you also rejoice and congratulate with me.\n\nMoreover he partly warneth them (as he had done before) of those Judaical False-apostles who preached circumcision and Moyses' law to the Christian Gentiles: partly he exhorteth them to suffer persecution, to live well, and specially to humble themselves one to another, rather than by any pride to break the peace and unity of the Church.",
       "default": true,
       "notes": [
         {
@@ -55,7 +55,7 @@
         },
         {
           "verse": 6,
-          "text": "trusting this same thing, that he which hath begun in you a good work, will perfit it unto the day of Christ Jesus.",
+          "text": "trusting this same thing, that he which hath begun in you a good work, will perfect it unto the day of Christ Jesus.",
           "notes": [
             {
               "label": "1",
@@ -66,7 +66,7 @@
         },
         {
           "verse": 7,
-          "text": "As it is reason for me, this to think for all you, for that I have you in heart, & in my bands, and in the defence, and the confirmation of the Gospel, all you to be partakers of my joy."
+          "text": "As it is reason for me, this to think for all you, for that I have you in heart, and in my bands, and in the defence, and the confirmation of the Gospel, all you to be partakers of my joy."
         },
         {
           "verse": 8,
@@ -94,7 +94,7 @@
         },
         {
           "verse": 14,
-          "text": "that many of our brethren in our Lord, having confidence in my bands, were bold more aboundantly without fear to speak the word of God."
+          "text": "that many of our brethren in our Lord, having confidence in my bands, were bold more abundantly without fear to speak the word of God."
         },
         {
           "verse": 15,
@@ -110,7 +110,7 @@
         },
         {
           "verse": 18,
-          "text": "But what? So that by all means, whether by occasion, or by truth, Christ be preached: in this also I rejoice, yea & will rejoice."
+          "text": "But what? So that by all means, whether by occasion, or by truth, Christ be preached: in this also I rejoice, yea and will rejoice."
         },
         {
           "verse": 19,
@@ -118,7 +118,7 @@
         },
         {
           "verse": 20,
-          "text": "according to my expectation & hope; because in nothing shall I be confounded, but in all confidence as always, now also shall Christ be magnified in my body, whether it be by life, or by death."
+          "text": "according to my expectation and hope; because in nothing shall I be confounded, but in all confidence as always, now also shall Christ be magnified in my body, whether it be by life, or by death."
         },
         {
           "verse": 21,
@@ -130,7 +130,7 @@
         },
         {
           "verse": 23,
-          "text": "And I am straitened of the two: having desire to be dissolved & to be with Christ, a thing much more better."
+          "text": "And I am straitened of the two: having desire to be dissolved and to be with Christ, a thing much more better."
         },
         {
           "verse": 24,
@@ -139,7 +139,8 @@
             {
               "label": "1",
               "text": "more necessary",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -162,11 +163,11 @@
         },
         {
           "verse": 28,
-          "text": "And in nothing be ye terrified of the adversaries, which to them is cause of perdition: but to you of salvation, & this of God:",
+          "text": "And in nothing be ye terrified of the adversaries, which to them is cause of perdition: but to you of salvation, and this of God:",
           "notes": [
             {
               "label": "1",
-              "text": "b ἔνδειξις, A manifest proof and evidence.",
+              "text": "ἔνδειξις, A manifest proof and evidence.",
               "kind": "gloss"
             }
           ]
@@ -177,7 +178,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ἐχαρίσθη",
+              "text": "ἐχαρίσθη",
               "kind": "word"
             }
           ]
@@ -189,12 +190,13 @@
             {
               "label": "1",
               "text": "do hear",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         }
       ],
-      "summary": "Having signified that he useth to thank God for their virtue, 9. and also to pray for their increase: 12. he certifieth them (for their confirmation & comfort) what good was come through his trouble at Rome, 24. & that he doubteth not (though he rather desire martyrdom) but to come again unto them, 27. exhorting them to live as they ought to do, 28. and namely not to shrink for persecution."
+      "summary": "Having signified that he useth to thank God for their virtue, 9. and also to pray for their increase: 12. he certifieth them (for their confirmation and comfort) what good was come through his trouble at Rome, 24. and that he doubteth not (though he rather desire martyrdom) but to come again unto them, 27. exhorting them to live as they ought to do, 28. and namely not to shrink for persecution."
     },
     {
       "chapter": 2,
@@ -250,7 +252,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Epistle upon Holy Rood day September. 14. And in a Votive Mass of the Holy Cross.",
+              "text": "The Epistle upon Holy Rood day September. 14. And in a votive Mass of the Holy Cross.",
               "kind": "lectionary"
             }
           ],
@@ -400,7 +402,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c By allusion of words, he calleth the carnal Christian Jews that yet boasted in the circumcision of the flesh, concision: & himself & the rest that circumcided their heart and senses spiritually, the true circumcision. S. Chrys. Theophylact.",
+              "text": "By allusion of words, he calleth the carnal Christian Jews that yet boasted in the circumcision of the flesh, concision: and himself and the rest that circumcided their heart and senses spiritually, the true circumcision. S. Chrys. Theophylact.",
               "kind": "gloss"
             }
           ]
@@ -411,7 +413,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c κατατομὴ et περιτομὴ",
+              "text": "κατατομὴ et περιτομὴ",
               "kind": "word"
             }
           ]
@@ -442,7 +444,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Epistle for S. Paul the Eremite: and for a Confessor that is not a Bishop.",
+              "text": "The Epistle for a Confessor that is not a Bishop.",
               "kind": "lectionary"
             }
           ]
@@ -466,7 +468,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "If S. Paul ceased not to labour still, as though he were not sure to come to the mark without continual endeavour: what security may we poor sinners have of Heretics' persuasions & promises of security and salvation by only faith?",
+              "text": "If S. Paul ceased not to labour still, as though he were not sure to come to the mark without continual endeavour: what security may we poor sinners have of Heretics' persuasions and promises of security and salvation by only faith?",
               "kind": "gloss"
             }
           ]
@@ -486,7 +488,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ad bravium",
+              "text": "ad bravium",
               "kind": "gloss"
             }
           ]
@@ -499,7 +501,8 @@
             {
               "label": "1",
               "text": "will reveal",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -509,16 +512,16 @@
         },
         {
           "verse": 17,
-          "text": "Be followers of me, brethren, & observe them that walk so as you have our form.",
+          "text": "Be followers of me, brethren, and observe them that walk so as you have our form.",
           "notes": [
             {
               "label": "1",
-              "text": "a The Epistle upon the 23. Sunday after Pentecost. And for S. Clement, Novemb. 23.",
+              "text": "The Epistle upon the 23. Sunday after Pentecost. And for S. Clement, Novemb. 23.",
               "kind": "lectionary"
             },
             {
               "label": "2",
-              "text": "It is a goodly thing when the Pastor may so say to his flock. Neither is it any derogation to Christ, that the people should imitate their Apostles life & doctrine, & other holy men, S. Augustine, S. Benedict, S. Dominic, S. Francis.",
+              "text": "It is a goodly thing when the Pastor may so say to his flock. Neither is it any derogation to Christ, that the people should imitate their Apostles life and doctrine, and other holy men, S. Augustine, S. Benedict, S. Dominic, S. Francis.",
               "kind": "gloss"
             }
           ]
@@ -562,7 +565,8 @@
             {
               "label": "1",
               "text": "Euodia",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -584,7 +588,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "b The Epistle upon the 3. Sunday in Advent.",
+              "text": "The Epistle upon the 3. Sunday in Advent.",
               "kind": "lectionary"
             }
           ]
@@ -595,11 +599,11 @@
         },
         {
           "verse": 6,
-          "text": "Be nothing careful: but in every thing by prayer & supplication with thanksgiving let your petitions be known with God.",
+          "text": "Be nothing careful: but in every thing by prayer and supplication with thanksgiving let your petitions be known with God.",
           "notes": [
             {
               "label": "1",
-              "text": "c ἐν παντὶ τῇ προσευχῇ",
+              "text": "ἐν παντὶ τῇ προσευχῇ",
               "kind": "gloss"
             }
           ]
@@ -614,7 +618,7 @@
         },
         {
           "verse": 9,
-          "text": "Which you have both learned, and received, and heard, & seen in me; these things do ye, and the God of peace shall be with you."
+          "text": "Which you have both learned, and received, and heard, and seen in me; these things do ye, and the God of peace shall be with you."
         },
         {
           "verse": 10,
@@ -622,7 +626,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c This reflorishing is the reviving of their old liberality, which for a time had been slack & dead. S. Chrys.",
+              "text": "This reflorishing is the reviving of their old liberality, which for a time had been slack and dead. S. Chrys.",
               "kind": "gloss"
             }
           ]
@@ -633,7 +637,7 @@
         },
         {
           "verse": 12,
-          "text": "I know both to be brought low, I know also to abound: (every-where, and in all things I am instructed) both to be full, & to be hungry, both to abound, and to suffer penury."
+          "text": "I know both to be brought low, I know also to abound: (every-where, and in all things I am instructed) both to be full, and to be hungry, both to abound, and to suffer penury."
         },
         {
           "verse": 13,
@@ -645,7 +649,7 @@
         },
         {
           "verse": 15,
-          "text": "And you also know, o Philippians, that in the beginning of the Gospel, when I departed from Macedonia, no Church communicated unto me in the account of gift and receit, but you only:",
+          "text": "And you also know, o Philippians, that in the beginning of the Gospel, when I departed from Macedonia, no Church communicated unto me in the account of gift and receipt, but you only:",
           "notes": [
             {
               "label": "1",
@@ -673,14 +677,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "c χρείαν",
+              "text": "χρείαν",
               "kind": "word"
             }
           ]
         },
         {
           "verse": 20,
-          "text": "And to God & our Father be glory world without end. Amen."
+          "text": "And to God and our Father be glory world without end. Amen."
         },
         {
           "verse": 21,

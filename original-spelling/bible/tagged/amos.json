@@ -6,7 +6,7 @@
   "intros": [
     {
       "title": "THE PROPHECIE OF AMOS.",
-      "text": "<i>AMOS a herds-man of Thecua in the tribe of Zabulon</i>, was indued with the ſpirite of prophecie <mn>[1]</mn> about <i>the ſame time with Oſee and Ioel</i>, in the reigne of Ozias King of Iuda, and of Iereboam ſonne of Ioas King of Iſrael, in Metaphores, and other obſcure ſpeaches agreable to his paſtoral education, but profound in ſenſe, <i>prophecieth</i> eſpecially <i>againſt the Kingdom of Iſrael, and diuers</i> <mn>[2]</mn> <mn>[3]</mn> <i>Gentiles; partly</i> alſo <i>againſt Iuda</i>, foreshewing their afflictions for their ſinnes: but at laſt the vocation of al Nations to Chriſt, with aboundance of ſpiritual graces in his Church.",
+      "text": "<i>AMOS a herds-man of Thecua in the tribe of Zabulon</i>, was indued with the ſpirite of prophecie <mn>[1]</mn> about <i>the ſame time with Oſee and Ioel</i>, in the reigne of Ozias King of Iuda, and of Ieroboam ſonne of Ioas King of Iſrael, in Metaphores, and other obſcure ſpeaches agreable to his paſtoral education, but profound in ſenſe, <i>prophecieth</i> eſpecially <i>againſt the Kingdom of Iſrael, and diuers</i> <mn>[2]</mn> <mn>[3]</mn> <i>Gentiles; partly</i> alſo <i>againſt Iuda</i>, foreshewing their afflictions for their ſinnes: but at laſt the vocation of al Nations to Chriſt, with abundance of ſpiritual graces in his Church.",
       "default": true,
       "notes": [
         {
@@ -19,7 +19,7 @@
         },
         {
           "marker": 3,
-          "text": "Eſpecially Againſt the tenne tribes. 3 (c)"
+          "text": "Eſpecially Againſt the tenne tribes."
         }
       ]
     }
@@ -30,16 +30,16 @@
       "verses": [
         {
           "verse": 1,
-          "text": "THE wordes of Amos, who was among <na>(a)</na> the paſtours of Thecua: Which he ſaw vpon Iſrael in the dayes of Ozias the king of Iuda, and in the dayes of Iereboam the ſonne of Ioas the king of Iſrael two yeares before <na>(b)</na> the earthquake.",
+          "text": "THE wordes of Amos, who was among <na>(a)</na> the paſtours of Thecua: Which he ſaw vpon Iſrael in the dayes of Ozias the king of Iuda, and in the dayes af Iereboam the ſonne of Ioas the king of Iſrael two yeares before <na>(b)</na> the earthquake.",
           "notes": [
             {
               "label": "a",
-              "text": "Aſ Dauid was called from keping shepe, made a king, & a Prophet : ſo Amos being a shepheard or hearde man was alſo made a Prophet.",
+              "text": "Aſ Dauid was called from keping ſhepe, made a king, & a Prophet : ſo Amos being a ſhepheard or hearde man was alſo made a Prophet.",
               "kind": "gloss"
             },
             {
               "label": "b",
-              "text": "Ioſephus. <i>li. 9. c. 1. Antiq</i>. ſayeth this earthquake happened when king Ozias preſumed to offer incenſe, but it muſt nedes be vnderſtood of a former, in the dayes of Ieroboam, <i>v.1</i>. who died in the <i>38. yeare of Ozias 2. Par. 26</i>. at leaſt 14. yeares before his depoſition : for he reigned in al. <i>52</i>.",
+              "text": "Ioſephus. <i>li.</i> 9. <i>c.</i> 1. <i>Antiq</i>. ſayeth this earthquake happened when king Ozias preſumed to offer incenſe, but it muſt nedes be vnderſtood of a former, in the dayes of Ieroboam, <i>v.</i>1. who died in the 38. <i>yeare of Ozias</i> 2. <i>Par.</i> 26. at leaſt 14. yeares before his depoſition : for he reigned in al. 52.",
               "kind": "gloss"
             }
           ]
@@ -66,7 +66,7 @@
             },
             {
               "label": "d",
-              "text": "and foure ſignifie exceſſe in multitude, ſo that, albeit God doth forgeue a multitude of ſinnes, yet at laſt for ſo great exceſſe he haſteneth their punishment.",
+              "text": "and foure ſignifie exceſſe in multitude, ſo that, albeit God doth forgeue a multitude of ſinnes, yet at laſt for ſo great exceſſe he haſteneth their puniſhment.",
               "kind": "gloss"
             }
           ]
@@ -122,12 +122,13 @@
             {
               "label": "1",
               "text": "<i>* The god of the Ammonites.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         }
       ],
-      "summary": "In the reigne of Iozias in Iuda, and of Ieroboam in Iſrael, this prophet Amos, 3. threatneth Damascus, 6. Gaza, 8. Azotus, and other Philiſtians. 9. Tyre, 11. Idumea, 13. and Ammon, for their obſtinacie in ſinne, abuſing his long patience."
+      "summary": "In the reigne of Iozias in Iuda, and of Ieroboam in Iſrael, this prophet Amos, 3. threatneth Damaſcus, 6. Gaza, 8. Azotus, and other Philiſtians. 9. Tyre, 11. Idumea, 13. and Ammon, for their obſtinacie in ſinne, abuſing his long patience."
     },
     {
       "chapter": 2,
@@ -138,7 +139,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Beſides other ſinnes of the Moabites, their crueltie, in dravving the bones of the king of Idumea out of the graue, as S. Ierom teſtifieth by tradition; and their king immolating his owne ſonne, <i>4. Reg. 3</i>. exceeded the reſt, and therfore were at laſt more ſeuerely punished.",
+              "text": "Beſides other ſinnes of the Moabites, their crueltie, in dravving the bones of the king of Idumea out of the graue, as S. Ierom teſtifieth by tradition; and their king immolating his ovvne ſonne, 4. <i>Reg.</i> 3. exceeded the reſt, and therfore vvere at laſt more ſeuerely puniſhed.",
               "kind": "gloss"
             }
           ]
@@ -157,7 +158,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "The moſt heynous ſinne in Iuda, was that hauing the law to inſtruct them, they contemned, and tranſgreſſed it.",
+              "text": "The moſt heynous ſinne in Iuda, vvas that hauing the lavv to inſtruct them, they contemned, and tranſgreſſed it.",
               "kind": "gloss"
             }
           ]
@@ -172,7 +173,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Iſrael much more contemned the ſame law of God, & committed the ſinnes of al nations.",
+              "text": "Iſrael much more contemned the ſame lavv of God, & committed the ſinnes of al nations.",
               "kind": "gloss"
             }
           ]
@@ -183,13 +184,14 @@
           "notes": [
             {
               "label": "d",
-              "text": "Sonnes committed inceſt vvith their fathers vviues; & the fathers with their daughters in law, which moſt deteſtable ſinnes muſt nedes be ſeuerly punished.",
+              "text": "Sonnes committed inceſt vvith their fathers vviues; & the fathers vvith their daughters in lavv vvhich moſt deteſtable ſinnes muſt nedes be ſeuerly puniſhed.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "<i>* puellam.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -220,7 +222,7 @@
         },
         {
           "verse": 13,
-          "text": "Behold I wil ſcreake vnder you, as a wayne ſcreaketh loden vvith hay."
+          "text": "Behold I wil ſcreake vnder you, as a wayne ſcreaketh loden with hay."
         },
         {
           "verse": 14,
@@ -261,14 +263,14 @@
           "notes": [
             {
               "label": "b",
-              "text": "As two men do not wel trauel together except they agree : ſo man can not walke vvith God, vnles he agree with God, keeping his commandments.",
+              "text": "As tvvo men do not vvel trauel together except they agree : ſo man can not walke vvith God, vnles he agree with God, keeping his commandments.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 4,
-          "text": "Wil the lion roare in the forreſt, vnles he haue a praye? wil the lions whelp geue voice out of his denne, vnles he hath caught ſomewhat?"
+          "text": "Wil the lion roare in the forreſt, vnles he haue a praye? wil the lions whelpe geue voice out of his denne, vnles he hath caught ſomewhat?"
         },
         {
           "verse": 5,
@@ -280,7 +282,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Al <i>euil of paine</i> that is, punishment for ſinne is by Gods permiſſion, and ordinance, either to bring ſinners to repentance, or (if they dye in mortal ſinne) the beginning of eternal punishment.",
+              "text": "Al <i>euil of paine</i> that is, puniſhment for ſinne is by Gods permiſſion, and ordinance, either to bring ſinners to repentance, or (if they dye in mortal ſinne) the beginning of eternal puniſhment.",
               "kind": "gloss"
             }
           ]
@@ -319,7 +321,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "The fayreſt and ſtrongeſt thinges that vvicked men haue shal at laſt be deſtroyed.",
+              "text": "The fayreſt and ſtrongeſt thinges that vvicked men haue ſhal at laſt be deſtroyed.",
               "kind": "gloss"
             }
           ]
@@ -340,7 +342,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Rich hard-harted people, who being welthie haue no compaſſion of the poore.",
+              "text": "Rich hard-harted people, vvho being vvelthie haue no compaſſion of the poore.",
               "kind": "gloss"
             }
           ]
@@ -356,7 +358,8 @@
             {
               "label": "1",
               "text": "<i>places of Armenia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -377,11 +380,11 @@
         },
         {
           "verse": 6,
-          "text": "Wherupon I <na>(c)</na> alſo haue geuen you dulnes of the teeth in al your cities, and lacke of bread in al your places: and you haue not returned to me, ſayth our Lord.",
+          "text": "Wherupon I alſo <na>(c)</na> haue geuen you dulnes of the teeth in al your cities, and lacke of bread in al your places: and you haue nor returned to me, ſayth our Lord.",
           "notes": [
             {
               "label": "c",
-              "text": "Al theſe afflictions God ſent to the children of Iſrael for their good, but they murmured & were ſtil obſtinate.",
+              "text": "Al theſe afflictions God ſent to the children of Iſrael for their good, but they murmured & vvere ſtil obſtinate.",
               "kind": "gloss"
             }
           ]
@@ -417,7 +420,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "After long captiuitie Chriſt vvil offer himſelf to the Iewes, and ſuch as receiue him, he wil ſaue.",
+              "text": "After long captiuitie Chriſt vvil offer himſelf to the Iewes, and ſuch as receiue him, he vvil ſaue.",
               "kind": "gloss"
             }
           ]
@@ -438,7 +441,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "When the people neither fele nor feare euil, God forſeing their calamities, lamenteth the ſame in their behalf, therby admonishing them to know their owne danger, and by repentance to preuent it.",
+              "text": "VVhen the people neither fele nor feare euil, God forſeing their calamities, lamenteth the ſame in their behalf, therby admoniſhing them to know their ovvne danger, and by repentance to preuent it.",
               "kind": "gloss"
             }
           ]
@@ -511,7 +514,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Rom. 11. Pſal. 96. · <i>If men ſeeke good & not euil</i>, God vvil aſſiſt them, as in the former verſe, and in innumerable holie ſcriptures: but it is here ſayd: <i>perhaps God wil haue mercie</i> by reaſon of the difficultie of mans part who conuerteth not alwayes perfectly, as he hath freevvil to do by Gods grace aſſiſting him.",
+              "text": "<i>If men ſeeke good & not euil</i>, God vvil aſſiſt them, as in the former verſe, and in innumerable holie ſcriptures: but it is here ſayd: <i>perhaps God vvil haue mercie</i> by reaſon of the difficultie of mans part who conuerteth not alvvayes perfectly, as he hath freevvil to do by Gods grace aſſiſting him.",
               "kind": "gloss"
             }
           ]
@@ -529,7 +532,7 @@
           "text": "<cr>[1]</cr> Wo vnto them that deſyre the day of our Lord: to what purpoſe the ſame vnto you? This day of our Lord, darkenes, and not light.",
           "cross_refs": [
             {
-              "text": "Isa. 13. Iere. 30. Ioel. 1. Soph. 1."
+              "text": "Iſa. 13. Iere. 30. Ioel. 1. Soph. 1."
             }
           ]
         },
@@ -573,7 +576,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Act. 7. Pſal. 94. · In the firſt yeare of the 40. and beginning of the ſecond they offered ſacrifices to God. <i>Leuit. 8 & 9. Num. 7</i>. But not afterwardes. <i>S. Aug q 47. in Exod</i>.",
+              "text": "In the firſt yeare of the 40. and beginning of the ſecond they offered ſacrifices to God. <i>Leuit.</i> 8 & 9. <i>Num.</i> 7. But not aftervvardes. <i>S. Aug q</i> 47. <i>in Exod</i>.",
               "kind": "gloss"
             }
           ]
@@ -603,7 +606,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Iac. 5. · It iſ a fowle & odious fault vvhen rich men neglect the poore, but moſt deteſtable vvhen the <i>rich in Sion</i>, welthie clergie men, haue not compaſſion on them that vvant, either ſpiritual or temporal helpe.",
+              "text": "It is a fowle & odious fault vvhen rich men neglect the poore, but moſt deteſtable vvhen the <i>rich in Sion</i>, welthie clergie men, haue not compaſſion on them that vvant, either ſpiritual or temporal helpe.",
               "kind": "gloss"
             }
           ]
@@ -643,7 +646,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Iere. 51. · VVheras Iacob by humilitie, patience, & manie other vertues, became great in Gods fauour: novv his progenie by pride and delicacie become hateful to God in reſpect of theſe ſinnes, & are therfore afflicted, and miſerably ſlaine, and caried captiues.",
+              "text": "VVheras Iacob by humilitie, patience, & manie other vertues, became great in Gods fauour: novv his progenie by pride and delicacie become hateful to God in reſpect of theſe ſinnes, & are therfore afflicted, and miſerably ſlaine, and caried captiues.",
               "kind": "gloss"
             }
           ]
@@ -695,7 +698,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Locuſtes ſvvarming in multitude ſignified the Aſſirian ſouldiars inuading the tenne tribes, as is recorded <i>4. Reg. 18</i>.",
+              "text": "Locuſtes ſvvarming in multitude ſignified the Aſſirian ſouldiars inuading the tenne tribes, as is recorded 4. <i>Reg.</i> 18.",
               "kind": "gloss"
             }
           ]
@@ -721,7 +724,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "This ſecond viſion of fire ſignified the captiuitie of the two tribes caried into Babylon. <i>4. Reg. 24. & 25</i>.",
+              "text": "This ſecond viſion of fire ſignified the captiuitie of the two tribes caried into Babylon. 4. <i>Reg.</i> 24. & 25.",
               "kind": "gloss"
             }
           ]
@@ -740,7 +743,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "This third viſion ſignified the calamities which the ten tribes ſuffered ſhortly after in the reigne of Manahem. <i>4. Reg. 15 v. 20</i>.",
+              "text": "This third viſion ſignified the calamities vvhich the ten tribes ſuffered ſhortly after in the reigne of Manahem. 4. <i>Reg.</i> 15 <i>v.</i> 20.",
               "kind": "gloss"
             }
           ]
@@ -751,7 +754,7 @@
         },
         {
           "verse": 9,
-          "text": "And the excelſes of the idol shal be throwen downe, and the ſanctifications of Iſrael shal be made deſolate: and I wil riſe vpon the houſe of Ieroboam with the ſword."
+          "text": "And the excelſes of the idol shal be throwen dowen, and the ſanctifications of Iſrael shal be made deſolate: and I wil riſe vpon the houſe of Ieroboam with the ſword."
         },
         {
           "verse": 10,
@@ -770,7 +773,7 @@
           "notes": [
             {
               "label": "f",
-              "text": "In this alſo the falſe prophet lyed, for Amos ſayd not : <i>Ieroboam shal dye by the ſword</i> : but that God would riſe vpon <i>the houſe of Ieroboam vvith the ſword. v. 9</i>. fulfilled vvhen Zacharias the ſonne of Ieroboam was ſlaine by Sellum. <i>4. Reg. 15 v 10</i>.",
+              "text": "In this alſo the falſe prophet lyed, for Amos ſayd not : <i>Ieroboam shal dye by the ſvvord</i> : but that God would riſe vpon <i>the houſe of Ieroboam vvith the ſvvord. v.</i> 9. fulfilled vvhen Zacharias the ſonne of Ieroboam was ſlaine by Sellum. 4. <i>Reg.</i> 15 <i>v</i> 10.",
               "kind": "gloss"
             }
           ]
@@ -790,7 +793,8 @@
             {
               "label": "1",
               "text": "<i>by education</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -818,7 +822,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "By this viſion of <i>a hooke</i> is ſignified that not only the nerer partes of the tenne tribes should be brought into captiuitie which is writen. <i>4. Reg. 15. v 29</i>. but alſo the reſt which vvere further of : as fruite of trees, vvhich can not be gathered vvith the hand, is drawven vvith <i>a hooke</i> : & ſo al vvere caried avvay. <i>4. Reg. 17. v. 6</i>.",
+              "text": "By this viſion of <i>a hooke</i> is ſignified that not only the nerer partes of the tenne tribes ſhould be brought into captiuitie vvhich is writen. 4. <i>Reg.</i> 15. <i>v</i> 29. but alſo the reſt which vvere further of : as fruite of trees, vvhich can not be gathered vvith the hand, is drawven vvith <i>a hooke</i> : & ſo al vvere caried avvay. 4. <i>Reg.</i> 17. <i>v.</i> 6.",
               "kind": "gloss"
             }
           ]
@@ -862,7 +866,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "In their great proſperitie; vvhen they leaſt ſuſpect, calamities shal fal vpon them. · Deut. 1. Iere 15.",
+              "text": "In their great proſperitie; vvhen they leaſt ſuſpect, calamities ſhal fal vpon them.",
               "kind": "gloss"
             }
           ]
@@ -902,7 +906,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "I SAW our Lord ſtanding vpon <na>(a)</na> the altar, and he ſayd: Strike <na>(b)</na> the henges, & let the lintels be moued: for there is auarice in the head of al, and the laſt of them wil I kil by the ſword: there shal be no flight for them: they shal flee, and he shal not be ſaued that shal flee of them.",
+          "text": "I SAW our Lord ſtanding vpon <na>(a)</na> the altar, and he ſayd: Strike <na>(b)</na> the henges, & let the lintels be moued: for there is auarice in the head of al, and the laſt of them wil I kil by the ſword: there shal be no flight for them: they shal flee, and he <cr>[1]</cr> shal not be ſaued that shal flee of them.",
           "notes": [
             {
               "label": "a",
@@ -911,8 +915,13 @@
             },
             {
               "label": "b",
-              "text": "and the Temple, importe the abolishing of ſacrifice, vvhen the two tribes vvere caried into Babylon. · Pſal. 13.",
+              "text": "and the Temple, importe the aboliſhing of ſacrifice, vvhen the two tribes vvere caried into Babylon.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Pſal. 13."
             }
           ]
         },
@@ -948,7 +957,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "God who defendeth his Church as a ſtrong bundel faſt bond together, vvil punish the vvicked vvith iuſt afflictions.",
+              "text": "God who defendeth his Church as a ſtrong bundel faſt bond together, vvil puniſh the vvicked vvith iuſt afflictions.",
               "kind": "gloss"
             }
           ]
@@ -963,7 +972,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "Notvvithſtanding the great ruine of the Ievves, ſlaine & ledde captiues, yet God in them conſerued the Church that it was not deſtroyed.",
+              "text": "Notvvithſtanding the great ruine of the Ievves, ſlaine & ledde captiues, yet God in them conſerued the Church that it vvas not deſtroyed.",
               "kind": "gloss"
             }
           ]
@@ -978,17 +987,22 @@
         },
         {
           "verse": 11,
-          "text": "<na>(e)[1]</na> In that day I wil rayſe vp the tabernacle of Dauid, that was fallen: & I wil reedifie the breaches of the walles therof, and thoſe thinges, that were fallen I wil repayre: and I wil reedifie him as in the dayes of old.",
+          "text": "<na>(e)[1]</na> In that day I wil rayſe vp the tabernacle of Dauid, that <cr>[1]</cr> was fallen: & I wil reedifie the breaches of the walles therof, and thoſe thinges, that were fallen I wil repayre: and I wil reedifie him as in the dayes of old.",
           "notes": [
             {
               "label": "e",
-              "text": "S. Iames conformable to S. Peters doctrine, interpreteth this place of the conuerſion of the Gentiles to Chriſt. <i>Act. 15. v. 15. &c</i>. · Act. 15.",
+              "text": "S. Iames conformable to S. Peters doctrine, interpreteth this place of the conuerſion of the Gentiles to Chriſt. <i>Act.</i> 15. <i>v.</i> 15. <i>&c</i>.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "Act. 15.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Act. 15."
             }
           ]
         },

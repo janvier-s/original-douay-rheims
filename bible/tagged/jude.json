@@ -11,35 +11,35 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Mat. 13.</i>"
+          "text": "<i>Mat.</i> 13."
         },
         {
           "marker": 2,
-          "text": "<i>Mat. 10.</i>"
+          "text": "<i>Mat.</i> 10."
         },
         {
           "marker": 3,
-          "text": "<i>Mat. 13.</i>"
+          "text": "<i>Mat.</i> 13."
         },
         {
           "marker": 4,
-          "text": "<i>Ioh. 19.</i>"
+          "text": "<i>Ioh.</i> 19."
         },
         {
           "marker": 5,
-          "text": "<i>* Euseb. hist. li. 3. c. 10.</i>"
+          "text": "<i>* Euseb. hist. li.</i> 3. <i>c.</i> 10."
         },
         {
           "marker": "◦",
-          "text": "<i>Luc. 6. Mat. 10.</i>"
+          "text": "<i>Luc.</i> 6. <i>Mat.</i> 10."
         },
         {
           "marker": "◦",
-          "text": "<i>Mat. 10. Mar. 3.</i>"
+          "text": "<i>Mat.</i> 10. <i>Mar.</i> 3."
         },
         {
           "marker": "◦",
-          "text": "<i>pag. 379. 646.</i>"
+          "text": "<i>pag.</i> 379. 646."
         }
       ]
     }
@@ -62,7 +62,7 @@
         },
         {
           "verse": 4,
-          "text": "For there are certain men secretly entered in (which were long ago prescribed unto this judgement) impious, transferring the grace of our God <na>[1]</na> into riotousness, and denying the only Dominator, & our Lord <sc>Jesus</sc> Christ.",
+          "text": "For there are certain men secretly entered in (which were long ago prescribed unto this judgement) impious, transferring the grace of our God <na>[1]</na> into riotousness, and denying the only Dominator, and our Lord <sc>Jesus</sc> Christ.",
           "notes": [
             {
               "label": "1",
@@ -73,7 +73,7 @@
         },
         {
           "verse": 5,
-          "text": "<cr>[1]</cr> But I will admonish you, that once know all things, that <cr>[2]</cr> <sc>Jesus</sc>, saving the people out of the land of Ægypt, <na>[3]</na> secondly destroyed them which believed not.",
+          "text": "<cr>[1]</cr> But I will admonish you, that once know all things, that <na>[3]</na> <sc>Jesus</sc>, saving the people out of the land of Ægypt, <cr>[2]</cr> secondly destroyed them which believed not.",
           "cross_refs": [
             {
               "text": "2. Pet. 2."
@@ -85,7 +85,7 @@
           "notes": [
             {
               "label": "3",
-              "text": "c This is our Saviour, not Iosue, as S. Hierom noteth <i>ep. 17.</i> see Abac. <i>c. 3. v. 18.</i>",
+              "text": "This is our Saviour, not Iosue, as S. Hierom noteth <i>ep.</i> 17. see Abac. <i>c.</i> 3. <i>v.</i> 18.",
               "kind": "gloss"
             }
           ]
@@ -105,14 +105,14 @@
           "notes": [
             {
               "label": "2",
-              "text": "<i>c exfornicatæ,</i>",
+              "text": "<i>exfornicatæ,</i>",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 8,
-          "text": "In like manner these also defile the flesh, and <na>[1]</na> despise dominion, & blaspheme majesty.",
+          "text": "In like manner these also defile the flesh, and <na>[1]</na> despise dominion, and blaspheme majesty.",
           "notes": [
             {
               "label": "1",
@@ -129,7 +129,8 @@
             {
               "label": "1",
               "text": "<i>rebuke</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -140,23 +141,25 @@
         },
         {
           "verse": 11,
-          "text": "Woe unto them, <cr>[1]</cr> <alt>which</alt> have gone in the way of <na>[2]</na> Cain: and with the error of <na>[3]</na> Balaam, have for reward poured out themselves, and have perished in the contradiction of Core.",
+          "text": "Woe unto them, <na>[4]</na> <alt>which</alt> have gone in the way of <cr>[1]</cr> Cain: and with the error of <cr>[2]</cr> Balaam, have for reward poured out themselves, and have perished in the contradiction of Core. <cr>[3]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
               "text": "Gen. 4, 8."
+            },
+            {
+              "text": "Nu. 22."
+            },
+            {
+              "text": "Nu. 16."
             }
           ],
           "notes": [
             {
-              "label": "2",
+              "label": "4",
               "text": "<i>because they</i>",
-              "kind": "gloss"
-            },
-            {
-              "label": "3",
-              "text": "The Epist. upon S. Silverius' day. Iunii. <i>20.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -205,7 +208,8 @@
             {
               "label": "1",
               "text": "<i>your</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -230,10 +234,7 @@
           "text": "to the only God our Saviour by <sc>Jesus</sc> Christ our Lord be glory and magnificence, empire and power before all worlds, and now and for all worlds evermore. Amen."
         }
       ],
-      "summary": "He exhorteth them to stand to their old faith, shewing them by examples, that it is damnable not to continue and be constant: 8. inveighing against the lechery, blasphemy, apostasy, banqueting of the heretics, 14. and that their damnation was long foretold. 17. Catholics therefore to be unmovable, to reprove the obstinate, to recover all not desperate, to confirm the weak, and to live <i>themselves virtuously and without mortal sin, which by God's grace they may do.</i>",
-      "summary_continuation": {
-        "text": "recover all not desperate, to confirm the weak, and to live <i>themselves virtuously and without mortal sin, which by God's grace they may do.</i>"
-      }
+      "summary": "He exhorteth them to stand to their old faith, shewing them by examples, that it is damnable not to continue and be constant: 8. inveighing against the lechery, blasphemy, apostasy, banqueting of the heretics, 14. and that their damnation was long foretold. 17. Catholics therefore to be unmovable, to reprove the obstinate, to recover all not desperate, to confirm the weak, and to live themselves virtuously and without mortal sin, which by God's grace they may do."
     }
   ]
 }

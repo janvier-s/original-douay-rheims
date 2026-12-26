@@ -5,8 +5,8 @@
   "hebrew_title": null,
   "intros": [
     {
-      "title": "THE ARGUMENT OF THE BOOKE OF TOBIE.",
-      "text": "BESIDES the teſtimonies of Councels and Fathers before mentioned, S. Cyprian, de <i>Oratione</i> <mn>[1]</mn> <i>Dominica</i> alleaging this booke (cap. 12.) ſaith: <i>Diuine Scripture inſtructeth vs, that prayer is good with faſting and almes</i>. S. Ambroſe (li. de Tobia. c. 1.) calleth this Booke by the common name of Scripture, ſaying <i>he wil briefly gather the vertues of Tobie, which the Scripture in hiſtorical maner layeth forth at large</i>. VVhere he alſo calleth this hiſtorie Prophetical, and Tobie a Prophet. And lib. 3. Offic. cap. 14. alleageth this Booke as he doth other holie Scriptures, to proue that the Vertues of Gods ſeruants farre excel the Moral Philoſophers. S. Chryſoſtom ho. 15. ad Heb. alleageth Tobias as <mn>[2]</mn> Scriptur, denouncing curſe to contemners. S. Auguſtin made a ſpecial ſermon of Tobias, as he did of Iob, which is the 226. ſermon <i>de tempore</i>. S. Gregorie <i>parte 3. paſtor. curae admon. 21.</i> alleageth it as holie Scripture. And Venerable Beda expoundeth this whole Booke Myſtically, as he doth other holy Scripture. <i>S. Ierom</i> tranſlated it out of the Chaldee language, wherin it was written, <mn>[3]</mn> <mn>[4]</mn> <i>iudging it more mete to diſpleaſe the Phariſaical Jews, who reiect it</i>, then not to ſatisfie the wil of holie Bishops, Vrging to haue it. Epiſt. ad Chromat. & Heliodorum. to. 3.\n\nThe author is Vncertaine: but S. Athanaſius (in Synopſi) reporteth the contentes at large. And S. Auguſtin (li. queſt. ex vtroque teſtamento, 9. 119.) deliuereth both the contentes, and cauſe of writing it, briefly thus: <i>The ſeruant of God holie Tobias, is given to vs after the law for an</i> <mn>[1]</mn> <i>example, that we might know how to practiſe the thinges, which we reade. And if tentations come vpon vs, not to depart from the feare of God, nor expect helpe from anie other then from him.</i> It may be diuided into three partes. The firſt foure chapters shew the holie and ſincere maner of life of old <mn>[2]</mn> Tobias. The eight folowing relate the iorney and affayres of yong Tobias, accompained and directed by the Angel Raphael. In the two laſt chapters they praiſe God. And old Tobias prophecieth better ſtate of the commonwealth.",
+      "title": "THE ARGVMENT OF THE BOOKE OF TOBIE.",
+      "text": "<i>BESIDES the teſtimonies of Councels and Fathers before mentioned, S.</i> <mn>[1]</mn> <i>Cyprian,</i> de Oratione Dominica <i>alleaging this booke (cap. 12.) ſaith:</i> Diuine Scripture inſtructeth vs, that prayer is good with faſting and almes. <i>S. Ambroſe (li. de Tobia, c. 1.) calleth this booke by the common name of Scripture, ſaying:</i> he wil briefly gather the vertues of Tobie, which the Scripture in hiſtorical maner layeth forth at large. <i>VVhere he alſo calleth this hiſtorie Prophetical, and Tobie a Prophet. And lib. 3. offic. cap. 14. alleageth this booke as he doth other holie Scriptures, to proue that the Vertues of Gods ſeruants farre excel the Moral Philoſophers.</i> <mn>[2]</mn> <i>S. Chryſoſtom ho. 15. ad Heb alleageth Tobias, as Scripture denouncing curſe to contemners. S. Auguſtin made a ſpecial ſermon of Tobias, as he did of Iob, which is the 226. ſermon</i> de tempore <i>S. Gregorie</i> parte 3. paſtor. curæ admon. 21. <i>alleageth it as holie Scripture. And Vene able Beda expoundeth</i> <mn>[3]</mn> <i>this whole booke myſtically, as he doth other holy Scriptures.</i> S. Ierom <i>tranſlated</i> <mn>[4]</mn> <i>it out of the Chaldee language, wherin it was written,</i> iudging it more mete to diſpleaſe the Phariſaical Iewes, who reiect it, <i>then not to ſatiſfie the wil of holie Bishops, Vrging to haue it. Epiſt. ad Chromat. & Heliodorum. to. 3.</i>\n\n<i>The author is Vncertaine: but S. Athanaſius (in Synopſi) reporteth the</i> <mn>[1]</mn> <i>contentes at large. And S. Auguſtin (li. queſt. ex vtroque teſtamento q. 119.) deliuereth both the contentes, and cauſe of writing it, briefly thus.</i> The ſeruant of God, holie Tobias is geuen to vs after the law, for an example, that we might know how to practiſe the thinges, which we reade. And if tentations come vpon vs, not to depart from the feare of God, nor expect helpe from anie other then from him. <mn>[2]</mn> <i>It may be diuided into three partes. The firſt foure chapeers shew the holie and ſincere maner of life of old Tobias. The eight folowing relate the iorney, and affayres of yong Tobias, accompained and directed by the Angel Raphael. In the two laſt chapters, they praiſe God. And old Tobias prophecieth better ſtate of the commonwealth.</i>",
       "default": true,
       "notes": [
         {
@@ -15,11 +15,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>cap. 13.</i>"
+          "text": "<i>chap.</i> 13."
         },
         {
           "marker": 3,
-          "text": "<i>Tomo 4. et in 1. Reg. 10.</i>"
+          "text": "<i>Toma</i> 4. <i>et in</i> 1. <i>Reg.</i> 10."
         },
         {
           "marker": 4,
@@ -27,7 +27,7 @@
         },
         {
           "marker": 1,
-          "text": "The contentes."
+          "text": "The cōtentes."
         },
         {
           "marker": 2,
@@ -36,36 +36,36 @@
       ]
     },
     {
-      "title": "ANNOTATIONS. Concerning the Book of TOBIAS, JUDITH, WISDOM, ECCLESIASTICUS, and MACHABEES.",
-      "text": "PROTESTANTS and other Sectaries of this time deny theſe Books to be divine Scripture, becauſe they are not in the Jews' Canon, nor were accepted for canonical in the primitive Church. But <mn>[1]</mn> indeed the chiefe cauſe is, for that ſome things in theſe Books are ſo manifeſt againſt their opinions, that they have no other anſwer, but to reiect their authority: An old shift noted and refuted by S. Auguſtin, touching the Booke of Wiſdom, which ſome refuſed, pretending that it <mn>[2]</mn> was not canonical, but indeed becauſe it convinced their errors. For otherwiſe who ſeeth not, that the Canon of the Church of Chriſt is of more authority with all true Chriſtians, than the <mn>[3]</mn> Canon of the Jews? And that the Church of Chriſt numbereth theſe Books amongſt others of diuine and infallible authority, is evident by the teſtimony and definition, not only of later general Councels; of Trent, Seſs. 4. and Florence <i>Inſtructione Armenorum</i>, of Pope Innocentius, <i>Epiſt. ad Exuperium</i>, and Gelaſius, <i>Decreto de libris ſacris</i>; but alſo the Councel of Carthage <i>An. Dom. 419.</i> S. Auguſtin <i>lib. 2. Doct. Chriſt. cap. 8.</i> Iſidorus <i>lib. 6. Etymol. cap. 1.</i> Caſſiodorus <i>lib. 1. Divinarum Lectionum</i>, Rabunus, <i>lib. 2. de Inſtitutione Clericorum</i>, and others teſtify the ſame, as we shall further note ſeverally of everie booke in their particular places. And for ſo much as our adverſaries acknowledge theſe Books to be Holy, and worthie to be read in the Church, but not ſufficient to prove and confirm points of faith: the ſtudious reader may conſider that the Councel of Carthage calleth them <i>Canonical, and Divine</i>, which sheweth that they are of infallible authority. For a <mn>[4]</mn> Canon is an aſſured rule and warrant of direction, whereby (ſaith S. Auguſtin lib. 11. contra Fauſtum cap. 5. & lib. 2. contra Creſconium cap. 32.) the infirmitie of our defect in knowledge is guided, and by which rule other books are likewiſe knowne to be God's word. His reaſon is, becauſe we haue no other aſſurance that the books of Moyſes, the foure Goſpels, and other books are the true word of God, but by the Canon of the Church. Whereupon the ſame great Doctor uttered <mn>[5]</mn> that famous ſaying: that <i>he would not believe the Goſpel, except the authority of the Catholic Church moved him thereunto. contra. Epiſt. Fundamenti. ca. 5.</i>\n\nTrue it is that ſome Catholic Doctors doubted whether theſe Books were Canonical or no, becauſe the Church had not then declared that they were; but ſince the Church's declaration no Catholic doubteth. So S. Jerome teſtifieth, that the Booke of Judith (among the reſt) ſeemed to him <mn>[6]</mn> <mn>[7]</mn> not canonical, till the Councel of Nice declared it to be. Likewiſe the Epiſtle to the Hebrews, the Epiſtle of S. James, the ſecond of S. Peter, the ſecond and third of S. John, S. Jude's Epiſtle, and the Apocalypſe were ſometimes doubted of, yet were afterwards declared to be Canonical. And moſt Proteſtants, namely English, admitte them all, as the aſſured word of God though they were not always ſo reputed by all, but as S. Jerome afirmeth of S. James' Epiſtle, <i>Paulatim tempore</i> <mn>[8]</mn> <i>procedente meruit authoritatem</i>: By litle and little in proceſs of time merited authority.",
+      "title": "ANNOTATIONS. Concerning the bookes of TOBIAS, IVDITH, WISDOM, ECCLESIASTICVS, and MACHABEES.",
+      "text": "PROTESTANTES and other Sectaries of this time denie theſe bookes to be diuine Scripture, becauſe they are not in the Iewes Canon, nor were accepted for canonical in the primitiue Church. But in deede the chiefe cauſe is, <mn>[1]</mn> for that ſome thinges in theſe bookes, are ſo manifeſt againſt their opinions, that they haue no other anſwere, but to reiect their authoritie. An old ſhift <mn>[2]</mn> noted and refuted by S Auguſtin touching, the Booke of VViſdome, which ſome refuſed, pretending that it was not canonical, but in deede becauſe it conuinced their errors. For otherwiſe who ſeeth not, that the Canon of the Church of Chriſt is of more authority with al true Chriſtians, then the Canon <mn>[3]</mn> of the Iewes? And that the Church of Chriſt numbreth theſe Bookes amongſt others of diuine and infallible authoritie, is euident by the teſtimonie and diffinition, not only of later general Councels; of Trent, Seſſ. 4. and Florence <i>Inſtructione Armenorum,</i> of Pope Innocentius, <i>Epiſt ad Exuperium,</i> and Gelaſius, <i>Decreto delibris ſacris;</i> but alſo the Councel of Carthage. <i>An. Dom.</i> 419. S. Auguſtin <i>lib. 2. Doct. Chriſt. cap.</i> 8. Iſidorus <i>lib. 6. Etymol. cap.</i> 1. Caſſidorus <i>lib. 1. Diuinarum Lectionum.</i> Rabanus, <i>lib. 2 de Inſtitutione Clericorum,</i> and others teſtifie the ſame, as we ſhal further note ſeuerally of euerie booke, in their particular places. And for ſo much as our aduerſaries acknowlege theſe Bookes to be Holie, and worthie to be read in the Church, but not ſufficient to proue, and confirme pointes of faith: the ſtudious reader may conſider that the Councel of Carthage calleth them <i>Canonical, and Diuine,</i> which ſheweth that they are of infallible authoritie. For a Canon is an aſſured rule and warrant of direction, whereby (ſayth S. Auguſtin lib. 11. contra Fauſtum. cap. 5. et lib. 2. contra <mn>[4]</mn> Creſconium. cap. 32.) the infirmitie of our defect in knowlege is guided, and by which rule other bookes are likewiſe knowne to be Gods word. His reaſon is, becauſe we haue no other aſſurance that the bookes of Moyſes, the foure <mn>[5]</mn> Goſpels, and other bookes are the true word of God, but by the Canon of the Church. VVherevpon the ſame great Doctor vttered that famous ſaying: that <i>he vvould not beleue the Goſpel, except the authoritie of the Catholique Church moued him thervnto. contra. Epiſt. Fundamenti. ca.</i> 5.\n\nTrue it is that ſome Catholique Doctors doubted whether theſe bookes were Canonical or no, becauſe the Church had not then declared that they <mn>[6]</mn> were; but ſince the Churches declaration no Catholique doubteth. So S. Ierom <mn>[7]</mn> teſtifieth, that the Booke of Iudith (among the reſt) ſemed to him not canonical, til the Councel of Nice declared it to be. Likewiſe the Epiſtle to the Hebrewes, the Epiſtle of S. Iames, the ſecond of S. Peter, the ſecond and third of S. Iohn, S. Iudes Epiſtle, and the Apocalyps were ſometimes doubted of, yet were afterwardes declared to be Canonical. And moſt Proteſtantes, namely Engliſh admitte them al, as the aſſured word of God, though they were not alwaies <mn>[8]</mn> ſo reputed by al, but as S. Ierome affirmeth of S. Iames Epiſtle, <i>Paulatim tempore procedente meruit authoritatem.</i> By litle and litle in proceſſe of time merited authoritie.",
       "notes": [
         {
           "marker": 1,
-          "text": "Heretics deny ſome ſcriptures becauſe they convince their errors."
+          "text": "Heretikes denie ſome ſcriptures becauſe they cōuince their errors."
         },
         {
           "marker": 2,
-          "text": "<i>Lib. de Praedeſt. Sanct. c. 14.</i>"
+          "text": "<i>Lib. de Prædeſt. Sanct. c.</i> 14."
         },
         {
           "marker": 3,
-          "text": "The Church's canon of more authority than the Jews."
+          "text": "The Churches canon of more authority thē the Iewes."
         },
         {
           "marker": 4,
-          "text": "A Canon is an infallible rule of direction."
+          "text": "A canon is an infallible rule of direction."
         },
         {
           "marker": 5,
-          "text": "The Goſpel is known by the Church."
+          "text": "The Goſpel is knowne by the Church."
         },
         {
           "marker": 6,
-          "text": "Books doubted of before the Church's deciſion are not doubted after."
+          "text": "Bookes doubted of before the Churches definition are not doubtful after."
         },
         {
           "marker": 7,
-          "text": "<i>praefat. in Iudith.</i>"
+          "text": "<i>Præfat. in Iudith.</i>"
         },
         {
           "marker": 8,
@@ -76,52 +76,15 @@
   ],
   "chapters": [
     {
-      "chapter": 0,
-      "verses": [
-        {
-          "verse": 1,
-          "text": "Tobias <na>[1]</na> of the tribe and city of Nephthali",
-          "notes": [
-            {
-              "label": "1",
-              "text": "This book is read at Matins the third week of September.",
-              "kind": "gloss"
-            }
-          ]
-        }
-      ],
-      "summary": "Dominica alleging this book (cap. 12.) ſaith: Divine Scripture inſtructeth us, that prayer is good with faſting and alms . S. Ambroſe (li. de Tobia. c. 1.) calleth this Book by the common name of Scripture, ſaying he will briefly gather the virtues of Tobie, which the Scripture in hiſtorical manner layeth forth at large . Where he alſo calleth this hiſtory Prophetical, and Tobie a Prophet. And lib. 3. Offic. cap. 14. allegeth this Book as he doth other holy Scriptures, to prove that the virtues of God's ſervants far excel the Moral Philoſophers. <cr>[2]</cr> S. Chryſoſtom ho. 15. ad Heb. allegeth Tobias as Scripture, denouncing curſe to contemners. S. Auguſtin made a ſpecial ſermon of Tobias, as he did of Job, which is the 226. ſermon de tempore . S. Gregory parte 3. paſtor. curæ admon. 21. allegeth it as holy Scripture. And Venerable Beda expoundeth this whole Book Myſtically, as he doth other holy Scripture. <cr>[3]</cr> S. Jerome tranſlated it out of the Chaldee language, <cr>[4]</cr> wherein it was written, judging it more meet to diſpleaſe the Phariſaical Jews, who reject it , than not to ſatisfy the will of holy Bishops, urging to have it. Epiſt. ad Chromat. & Heliodorum. to. 3. The author is uncertain: but S. Athanaſius (in Synopſi) reporteth the contents at large. And S. Auguſtin (li. queſt. ex utroque teſtamento, 9. 119.) delivereth both the contents, and cauſe of writing it, briefly thus: <cr>[1]</cr> The ſervant of God holy Tobias, is given to us after the law for an example, that we might know how to practiſe the things, which we read. And if tentations come upon us, not to depart from the fear of God, nor expect help from any other than from him. It may be divided into three parts. <cr>[2]</cr> The firſt four chapters shew the holy and ſincere manner of life of old Tobias. The eight following relate the journey and affairs of young Tobias, accompanied and directed by the Angel Raphael. In the two laſt chapters they praiſe God. And old Tobias propheſieth better ſtate of the commonwealth. THE BOOK OF TOBIAS. Book is canonical.",
-      "summary_continuation": {
-        "text": "Dominica alleging this book (cap. 12.) ſaith: Divine Scripture inſtructeth us, that prayer is good with faſting and alms . S. Ambroſe (li. de Tobia. c. 1.) calleth this Book by the common name of Scripture, ſaying he will briefly gather the virtues of Tobie, which the Scripture in hiſtorical manner layeth forth at large . Where he alſo calleth this hiſtory Prophetical, and Tobie a Prophet. And lib. 3. Offic. cap. 14. allegeth this Book as he doth other holy Scriptures, to prove that the virtues of God's ſervants far excel the Moral Philoſophers. <cr>[2]</cr> S. Chryſoſtom ho. 15. ad Heb. allegeth Tobias as Scripture, denouncing curſe to contemners. S. Auguſtin made a ſpecial ſermon of Tobias, as he did of Job, which is the 226. ſermon de tempore . S. Gregory parte 3. paſtor. curæ admon. 21. allegeth it as holy Scripture. And Venerable Beda expoundeth this whole Book Myſtically, as he doth other holy Scripture. <cr>[3]</cr> S. Jerome tranſlated it out of the Chaldee language, <cr>[4]</cr> wherein it was written, judging it more meet to diſpleaſe the Phariſaical Jews, who reject it , than not to ſatisfy the will of holy Bishops, urging to have it. Epiſt. ad Chromat. & Heliodorum. to. 3. The author is uncertain: but S. Athanaſius (in Synopſi) reporteth the contents at large. And S. Auguſtin (li. queſt. ex utroque teſtamento, 9. 119.) delivereth both the contents, and cauſe of writing it, briefly thus: <cr>[1]</cr> The ſervant of God holy Tobias, is given to us after the law for an example, that we might know how to practiſe the things, which we read. And if tentations come upon us, not to depart from the fear of God, nor expect help from any other than from him. It may be divided into three parts. <cr>[2]</cr> The firſt four chapters shew the holy and ſincere manner of life of old Tobias. The eight following relate the journey and affairs of young Tobias, accompanied and directed by the Angel Raphael. In the two laſt chapters they praiſe God. And old Tobias propheſieth better ſtate of the commonwealth. THE BOOK OF TOBIAS. Book is canonical.",
-        "cross_refs": [
-          {
-            "text": "cap. 13."
-          },
-          {
-            "text": "Reg. 10."
-          },
-          {
-            "text": "It was written in Chaldee."
-          },
-          {
-            "text": "The contents."
-          },
-          {
-            "text": "Divided into three parts."
-          }
-        ]
-      }
-    },
-    {
       "chapter": 1,
       "verses": [
         {
           "verse": 1,
-          "text": "TOBIAS <na>[1]</na> of the tribe, and citie of Nepthali (which is in the vpper partes of Galilee aboue Naaſſon, beyond the way, that leadeth to the weaſt, hauing on the right hand the citie Sephet)",
+          "text": "TOBIAS <na>[1]</na> of the tribe, and cirie of Nepthali (which is in the vpper partes of Galilee aboue Naaſſon, beyond the way, that leadeth to the weaſt, hauing on the right hand the citie Sephet)",
           "notes": [
             {
               "label": "1",
-              "text": "The firſt part. Tobias his holy manner of life.",
+              "text": "The firſt part. Tobias his holie maner of life.",
               "kind": "head"
             }
           ]
@@ -136,7 +99,7 @@
         },
         {
           "verse": 4,
-          "text": "And whereas he was yonger then al the tribe of Nephthali, yet did he no childish thing in his worke."
+          "text": "And whereas he was yonger then al the tribe of Nephthali, yet did he no childiſh thing in his worke."
         },
         {
           "verse": 5,
@@ -144,7 +107,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Not abſolutly al, but very manie: for ſome of the ſame tribe and kinred did alſo feare God. <i>c. 2. v. 2</i>.",
+              "text": "Not abſolutly al, but very manie: for ſome of the ſame tribe and kinred did alſo feare God. <i>c.</i> 2. <i>v.</i> 2.",
               "kind": "gloss"
             }
           ]
@@ -207,7 +170,7 @@
         },
         {
           "verse": 20,
-          "text": "the hungrie he nourished, and to the naked he gaue clothes, and the dead, and them that were ſlayne, he buryed carefully."
+          "text": "the hungrie he nouriſhed, and to the naked he gaue clothes, and the dead, and them that were ſlayne, he buryed carefully."
         },
         {
           "verse": 21,
@@ -230,11 +193,11 @@
           "text": "and Tobias returned into his houſe, and al his ſubſtance was reſtored to him."
         }
       ],
-      "summary": "Tobias of the tribe of Nephthali, neuer communicateth in Ierobams ſciſme. 9. teacheth his ſonne to feare God, and flee ſinne. 11. Being in captiuitie eateth not forbidden meates, as others do. 13. Amongſt other workes of mercie, he lendeth tenne talentes of ſiluer to Gabelus. 21. Is perſecuted and ſpoyled. 24. Shorty the king being ſlaine, he recouereth libertie and his goodes. <na>[1]</na>",
+      "summary": "Tobias of the tribe of Nephthali, neuer communicateth in Ierobams ſciſme. 9. teacheth his ſonne to feare God, and flee ſinne. 11. Being in captiuitie cateth not forbidden meates, as others do. 13. Amongſt other workes of mercie, he lendeth tenne talentes of ſiluer to Gabelus. 21. Is perſecuted and ſpoyled. 24. Shorty the king being ſlaine, he recouereth libertie and his goodes. <na>[1]</na>",
       "summary_notes": [
         {
           "marker": 1,
-          "text": "This book is read at Matins the third week of September."
+          "text": "This booke is read at Mattins the third weke of September."
         }
       ]
     },
@@ -251,7 +214,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Al the people of the tenne tribes did not ſerue Ieroboams golden calues, but ſome <i>feared God</i> & conſequently <i>refrayned from euil. Prou. 3</i>. at leaſt from idolatrie",
+              "text": "Al the people of the tenne tribes did not ſerue Ieroboams golden calues, but ſome <i>feared God</i> & conſequently <i>refrayned from euil. Prou.</i> 3. at leaſt from idolatrie",
               "kind": "gloss"
             }
           ]
@@ -266,7 +229,7 @@
         },
         {
           "verse": 5,
-          "text": "And whẽ he had hid the bodie, he eate bread with mourning and trẽbling,"
+          "text": "And whē he had hid the bodie, he eate bread with mourning and trēbling,"
         },
         {
           "verse": 6,
@@ -287,14 +250,14 @@
           "notes": [
             {
               "label": "b",
-              "text": "True zele is not hindred from workes of mercie by feare of death: <i>becauſe perfect charitie caſteth out feare. 1. Ioan 4</i>.",
+              "text": "True zele is not hindred from workes of mercie by feare of death: <i>becauſe perfect charitie caſteth out feare.</i> 1. <i>Ioan</i> 4.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 9,
-          "text": "But Tobias more fearing God, then the king, in haſte tooke the bodies of them that were ſlayne, and hid them in his houſe, and at midnight buried them."
+          "text": "But Tobias more fearing God, then the king, in haſt tooke the bodies of them that were ſlayne, and hid them in his houſe, and at midnight buried them."
         },
         {
           "verse": 10,
@@ -322,7 +285,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Both elder and yonger ſorte of his kinred derided him, not his proper parentes, for he was depriued of father and mother when he was a child, as it ſemeth. <i>c. 1. v. 4</i>.",
+              "text": "Both elder and yonger ſorte of his kinred derided him, not his proper parentes, for he was depriued of father and mother when he was a child, as it ſemeth. <i>c.</i> 1. <i>v.</i> 4.",
               "kind": "gloss"
             }
           ]
@@ -341,7 +304,7 @@
         },
         {
           "verse": 19,
-          "text": "But Anna his wife went dayly to weauing worke, and she brought the gaines of her handie labour, which she could get."
+          "text": "But Anna his wife went dayly to weauing worke, and she brought the gaines of her handie labour, which ſhe could get."
         },
         {
           "verse": 20,
@@ -349,7 +312,7 @@
         },
         {
           "verse": 21,
-          "text": "the voice whereof bleating when her huſband had heard, he ſayd: Take heed, leſt perhaps it be ſtollen, reſtore ye it to his owners, becauſeit is not lawful for vs either to eate anie thing of theft or to touch it."
+          "text": "the voice whereof bleating when her huſband had heard, he ſayd: Take heed, leſt perhaps it be ſtollen, reſtore ye it to his owners, becauſe it is not lawful for vs either to eate anie thing of theft or to touch it."
         },
         {
           "verse": 22,
@@ -360,14 +323,14 @@
           "text": "And with theſe, and other ſuch like wordes she vpbrayded him."
         }
       ],
-      "summary": "Tobias to burie an Iſraelite that is ſlaine in the ſtreete, leaueth his dinner and gheſtes. 10. Is made blind by Gods permisſion, for manifeſtation of his patience. 19. His wife getteth her liuing by worke, 22. and for a ſcrupulous word, reprocheth his ſinceritie."
+      "summary": "Tobias to burie an Iſraelite that is ſlaine in the ſtreete, leaueth his dinner and gheſtes. 10. Is made blind by Gods permiſſion, for manifeſtation of his patience. 19. His wife getteth her liuing by worke, 22. and for a ſcrupulous word, reprocheth his ſinceritie."
     },
     {
       "chapter": 3,
       "verses": [
         {
           "verse": 1,
-          "text": "THEN Tobias lamented, and began tõ pray with teares,"
+          "text": "THEN Tobias lamented, and began to pray with teares,"
         },
         {
           "verse": 2,
@@ -391,18 +354,18 @@
         },
         {
           "verse": 7,
-          "text": "The verie ſame day therfore it chanced that Sara the daughter of Raguel in <na>(a)</na> Rages a citie of the Medes, she alſo heard reproch of one of her fathers handmaydes,",
+          "text": "The verie ſame day therfore it chanced that Sara the daughter of Raguel in <na>(a)</na> Rages a citie of the Medes, ſhe alſo heard reproch of one of her fathers handmaydes,",
           "notes": [
             {
               "label": "a",
-              "text": "In a prouince of the Medes wherof Rages was the head citie, for when they came where Raguel dwelt, Tobias ſtayed there, and the Angel went to the citie of Rages where Gabelus dwelt. <i>c. 9</i>. As one may ſay: ſuch a one dwelleth in Rome, that dwelleth in anie part of Romania: in Yorck, Lincolne, or Mummoth, that dwelleth in one of thoſe shires.",
+              "text": "In a prouince of the Medes wherof Rages was the head citie, for when they came where Raguel dwelt, Tobias ſtayed there, and the Angel went to the citie of Rages where Gabelus dwelt. <i>c.</i> 9. As one may ſay: ſuch a one dwelleth in Rome, that dwelleth in anie part of Romania: in Yorck, Lincolne, or Mummoth, that dwelleth in one of thoſe shires.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 8,
-          "text": "becauſe she had beene deliuered to ſeuen huſbandes, & the diuel named <na>(b)</na> Aſmodeus had killed them, forthwith as they were entred in vnto her.",
+          "text": "becauſe ſhe had beene deliuered to ſeuen huſbandes, & the diuel named <na>(b)</na> Aſmodeus had killed them, forthwith as they were entred in vnto her.",
           "notes": [
             {
               "label": "b",
@@ -425,7 +388,7 @@
         },
         {
           "verse": 12,
-          "text": "And it came to paſſe the third day, whiles she accomplished her prayer, bleſſing our Lord,"
+          "text": "And it came to paſſe the third day, whiles ſhe accomplished her prayer, bleſſing our Lord,"
         },
         {
           "verse": 13,
@@ -481,7 +444,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "<i>Act. 10</i>. An Angel shewed Cornelius that his prayers were heard <i>Apoc. 5</i>. prayers of the faithful are offered to God by Angels. & other Sainctes.",
+              "text": "<i>Act.</i> 10. An Angel shewed Cornelius that his prayers were heard <i>Apoc.</i> 5. prayers of the faithful are offered to God by Angels. & other Sainctes.",
               "kind": "gloss"
             }
           ]
@@ -502,14 +465,14 @@
           "notes": [
             {
               "label": "a",
-              "text": "As Moyſes to the people <i>Deut. 33</i>. and Dauid to Salomon. <i>3. Reg. 2</i>. So Tobias gaue holie admonitions to his ſonne: in al fourtene. <i>noted in the inner margin</i>.",
+              "text": "As Moyſes to the people <i>Deut.</i> 33. and Dauid to Salomon. 3. <i>Reg.</i> 2. So Tobias gaue holie admonitions to his ſonne: in al fourtene. <i>noted in the inner margin</i>.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 3,
-          "text": "When God shal take my ſoule, <cr>[1]</cr> burie my bodie: and thou ſhalt doe <cr>[2]</cr> honour to thy mother al the dayes of her life:",
+          "text": "When God ſhal take my ſoule, <cr>[1]</cr> burie my bodie: and thou ſhalt doe <cr>[2]</cr> honour to thy mother al the dayes of her life:",
           "cross_refs": [
             {
               "text": "1."
@@ -525,7 +488,7 @@
         },
         {
           "verse": 5,
-          "text": "And when she alſo ſhal haue accomplished the time of her life, burie her beſide me."
+          "text": "And when ſhe alſo ſhal haue accomplished the time of her life, burie her beſide me."
         },
         {
           "verse": 6,
@@ -547,7 +510,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "The ſame doctrine of good workes, and reward, is taught. <i>Daniel: 4. v. 24</i>.",
+              "text": "The ſame doctrine of good workes, and reward, is taught. <i>Daniel:</i> 4. <i>v.</i> 24.",
               "kind": "gloss"
             }
           ]
@@ -633,7 +596,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "VVorkes of mercie extend alſo to the dead.",
+              "text": "VVorkes of mercie extēd alſo to the dead.",
               "kind": "gloss"
             }
           ]
@@ -697,14 +660,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "The ſecond part. The journey & affairs of young Tobias aſſiſted by the Angel Raphael.",
+              "text": "The ſecond part. The iourney and affayres of yong Tobias aſſiſted by the Angel Raphael.",
               "kind": "head"
             }
           ]
         },
         {
           "verse": 2,
-          "text": "But how I shal require this money, I can not tel, he knoweth not me, and I know not him: what token shal I geue him? Yea neither the way which leadeth thither, did I euer know."
+          "text": "But how I shal require this money, I can nor tel, he knoweth not me, and I know not him: what token shal I geue him? Yea neither the way which leadeth thither, did I euer know."
         },
         {
           "verse": 3,
@@ -759,7 +722,7 @@
         },
         {
           "verse": 14,
-          "text": "Tobias therfore ſayd to him: Canſt thou bring my ſonne to Gabelus into Rages a citie of the Medes? and when thou shalt returne, I wil pay thee thy hyre."
+          "text": "Tobias therfore ſayd to him: Canſt thou bring my ſonne to Gabelus into Rages a citie of the Medes? and when thou ſhalt returne, I wil pay thee thy hyre."
         },
         {
           "verse": 15,
@@ -814,11 +777,11 @@
         },
         {
           "verse": 26,
-          "text": "And Tobias ſayd to her: Weepe not, our ſonne shal come thither ſafe, and shal returne ſafe to vs, and thyne eies shal ſee him."
+          "text": "And Tobias ſayd to her: Weepe not, our ſonne ſhal come thither ſafe, and ſhal returne ſafe to vs, and thyne eies ſhal ſee him."
         },
         {
           "verse": 27,
-          "text": "For I beleue that <na>(c)</na> the good Angel of God doth accompanie him, & doth wel diſpoſe al things, that are done about him, ſo that he shal returne to vs with ioy.",
+          "text": "For I beleue that <na>(c)</na> the good Angel of God doth accompanie him, & doth wel diſpoſe al things, that are done about him, ſo that he ſhal returne to vs with ioy.",
           "notes": [
             {
               "label": "c",
@@ -843,7 +806,7 @@
         },
         {
           "verse": 2,
-          "text": "And he went out to wash his feete, and behold an huge fish came forth to deuoure him."
+          "text": "And he went out to wash his feete, and behold an huge fiſh came forth to deuoure him."
         },
         {
           "verse": 3,
@@ -855,7 +818,7 @@
         },
         {
           "verse": 5,
-          "text": "Then ſayd the Angel to him: Take out the entralles of this fishe, and his hart, and gal, and liuer, keepe to thee: for theſe are neceſſarie and profitable for medecines."
+          "text": "Then ſayd the Angel to him: Take out the entralles of this fiſhe, and his hart, and gal, and liuer, keepe to thee: for theſe are neceſſarie and profitable for medecines."
         },
         {
           "verse": 6,
@@ -863,14 +826,14 @@
           "notes": [
             {
               "label": "c",
-              "text": "S. Paul alſo calleth flesh of fish <i>1. Cor. 15</i>. and Plinie <i>lib. 9. c. 15</i>.",
+              "text": "S. Paul alſo calleth fleſh of fish 1. <i>Cor.</i> 15. and Plinie <i>lib.</i> 9. <i>c.</i> 15.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 7,
-          "text": "Then Tobias asked the Angel, and ſayd to him: I beſech thee brother Azarias, tel me what remedies shal theſe things haue, which thou haſt bid me keepe of the fish?"
+          "text": "Then Tobias asked the Angel, and ſayd to him: I beſech thee brother Azarias, tel me what remedies ſhal theſe things haue, which thou haſt bid me keepe of the fiſh?"
         },
         {
           "verse": 8,
@@ -878,19 +841,20 @@
           "notes": [
             {
               "label": "d",
-              "text": "Diuels who exalted them ſelues as equal with God, are iuſtly made ſubiect to corporal creatures. God concurring with natural cauſes, whoſe good pleaſure is ſometimes to vſe inſtruments naturally vnapt, as when Chriſt gaue ſight to the blinde by putting clay on his eyes. <i>Ioan. 9</i>. ſometimes more apt, as when he fed manie with few loaues. Ioan. 6. So the Angel by Gods appointment vſed this meanes to expel the diuel.",
+              "text": "Diuels who exalted them ſelues as equal with God, are iuſtly made ſubiect to corporal creatures. God cōcurring with natural cauſes, whoſe good pleaſure is ſometimes to vſe inſtrumēts naturally vnapt, as when Chriſt gaue ſight to the blinde by putting clay on his eyes. <i>Ioan.</i> 9. ſometimes more apt, as when he fed manie with few loaues. Ioan. 6. So the Angel by Gods appointment vſed this meanes to expel the diuel.",
               "kind": "gloss"
             },
             {
               "label": "1",
-              "text": "<i>and liuer. v. 19</i>.",
-              "kind": "gloss"
+              "text": "<i>and liuer. v.</i> 19.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
         {
           "verse": 9,
-          "text": "And the gall is auailable to annoynt the eies, in which there shal be white blemish, and they ſhal be healed."
+          "text": "And the gall is auailable to annoynt the eies, in which there ſhal be white blemiſh, and they ſhal be healed."
         },
         {
           "verse": 10,
@@ -898,7 +862,7 @@
         },
         {
           "verse": 11,
-          "text": "And the Angel anſwering, ſayd: Here is one named Raguel, a nere kinſman of thy tribe, and he hath a daughter named Sara, and he hath neither man child, nor anie woman child beſide her."
+          "text": "And the Angel anſwering, ſayd: Here is one named Raguel, a nerekinſman of thy tribe, and he hath a daughter named Sara, and he hath neither man child, nor anie woman child beſide her."
         },
         {
           "verse": 12,
@@ -918,7 +882,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "Into the place where good ſoules reſted, none then hauing acceſſe into heauen. <i>See Annotations Gen. 37</i>.",
+              "text": "Into the place where good ſoules reſted, none then hauing acceſſe into heauen. <i>See Annotations Gen.</i> 37.",
               "kind": "gloss"
             }
           ]
@@ -941,8 +905,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "<i>and hart v. 8</i>.",
-              "kind": "gloss"
+              "text": "<i>and hart v.</i> 8.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -952,7 +917,7 @@
           "notes": [
             {
               "label": "f",
-              "text": "The ſecond night he asked and obtayned this grace; for he knew not his wife vntil the fourth night. <i>v. 22</i>.",
+              "text": "The ſecond night he asked and obtayned this grace; for he knew not his wife vntil the fourth night. <i>v.</i> 22.",
               "kind": "gloss"
             }
           ]
@@ -1017,7 +982,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "A iuſt man (ſayth S. Ambroſe. <i>lib. 3. Off. c. 14</i>.) feared other mens harmes, and would rather his daughter ſhould not be maried then others should be in danger, preferring honeſtie before profite.",
+              "text": "A iuſt man (ſayth S. Ambroſe. <i>lib.</i> 3. <i>Off. c.</i> 14.) feared other mens harmes, and would rather his daughter ſhould not be maried then others should be in danger, preferring honeſtie before profite.",
               "kind": "gloss"
             }
           ]
@@ -1052,11 +1017,11 @@
         },
         {
           "verse": 19,
-          "text": "And she brought Sara her daughter in thither, and she wept."
+          "text": "And ſhe brought Sara her daughter in thither, and ſhe wept."
         },
         {
           "verse": 20,
-          "text": "And she ſayd to her: Be of good cheere my daughter, our Lord of heauen geue thee ioy for the tediouſneſſe which thou haſt ſuffered."
+          "text": "And ſhe ſayd to her: Be of good cheere my daughter, our Lord of heauen geue thee ioy for the tediouſneſſe which thou haſt ſuffered."
         }
       ],
       "summary": "They are kindly entertained by Raguel. 10 Tobias demandeth Sara to wife, which Raguel, encoredged by the Angel, granteth. 15. and the mariage is made."
@@ -1074,7 +1039,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "<i>See chap. 6. v. 8</i>. Myſtically it ſignified Chriſts paſſion whereby the diuel was expelled out of mens hartes. <i>S. Aug. ſer. 28. de Sanctis. Proſper, li. de promiſs. p. 2. c. 39</i>.",
+              "text": "<i>See chap.</i> 6. <i>v.</i> 8. Myſtically it ſignified Chriſts paſſion whereby the diuel was expelled out of mens hartes. <i>S. Aug. ſer.</i> 28. <i>de Sanctis. Proſper, li. de promiſs. p.</i> 2. <i>c.</i> 39.",
               "kind": "gloss"
             }
           ]
@@ -1085,7 +1050,7 @@
         },
         {
           "verse": 4,
-          "text": "Then Tobias exhorted the virgin, & ſayd to her: Sara ariſe, and let vs pray to God to day, and to morow, and the next morow: becauſe theſe three nights we are ioyned to God: and when the third night is paſt, we wil bein our wedlocke."
+          "text": "Then Tobias exhorted the virgin, & ſayd to her: Sara ariſe, and let vs pray to God to day, and to morow, and the next morow: becauſe theſe three nights we are ioyned to God: and when the third night is paſt, we wil be in our wedlocke."
         },
         {
           "verse": 5,
@@ -1129,11 +1094,11 @@
         },
         {
           "verse": 15,
-          "text": "But she lent one of her handmaydes, who going into the chamber, found them ſafe and ſound, ſleeping both together."
+          "text": "But ſhe lent one of her handmaydes, who going into the chamber, found them ſafe and ſound, ſleeping both together."
         },
         {
           "verse": 16,
-          "text": "And returning she brought good tydings: and they bleſſed our Lord, to witte, Raguel & Anna his wife,"
+          "text": "And returning ſhe brought good tydings: and they bleſſed our Lord, to witte, Raguel & Anna his wife,"
         },
         {
           "verse": 17,
@@ -1141,7 +1106,7 @@
         },
         {
           "verse": 18,
-          "text": "For thou haſt done thy mercie with vs, & haſt excluded from vs the enemie, that perſecuted vs."
+          "text": "For thou haſt done thy metcie with vs, & haſt excluded from vs the enemie, that perſecuted vs."
         },
         {
           "verse": 19,
@@ -1156,7 +1121,7 @@
         },
         {
           "verse": 20,
-          "text": "And forthwith Raguel commanded his ſeruantes, that they should fil vp the pitte, which they had made, before it were day."
+          "text": "And forthwith Raguel commanded his ſeruantes, that they ſhould fil vp the pitte, which they had made, before it were day."
         },
         {
           "verse": 21,
@@ -1194,7 +1159,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "The Angel went to the citie it ſelfe called Rages, Tobias remaining in the territorie or prouince therof, with Raguel, which place is alſo called Rages. <i>c. 3. v. 7</i>.",
+              "text": "The Angel went to the citie it ſelfe called Rages, Tobias remaining in the territorie or prouince therof, with Raguel, which place is alſo called Rages. <i>c.</i> 3. <i>v.</i> 7.",
               "kind": "gloss"
             }
           ]
@@ -1256,7 +1221,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Such of the Iewes as beleue in Chriſt, hartely lament that he tarieth ſo long from their nation. Some more aſſuredly with old Tobias, others more doubtfully with his wife, expect his returne. <i>S. Beda in Tobiam</i> Euen ſo the remnant of Catholiques in countries fallen to hereſie <i>haue great ſadnes and continual ſorow in their hart (Rom. 9.) wishing</i> (with what temporal loſſe ſoeuer) <i>the ſaluation of their brethren, kinſmen</i>, and countriemen: ſome hoping more confidently and comforting others, that Chriſt wil againe illuminate our whole nation, as ſight was reſtored to old Tobias.",
+              "text": "Such of the Iewes as beleue in Chriſt, hartely lament that he tarieth ſo lōg from their nation. Some more aſſuredly with old Tobias, others more doubtfully with his wife, expect his returne. S. <i>Beda in Tobiam</i> Euen ſo the remnant of Catholiques in countries fallen to hereſie <i>haue great ſadnes and continual ſorovv in their hart (Rom.</i> 9.<i>) vvishing</i> (with what temporal loſſe ſoeuer) <i>the ſaluation of their brethren, kinſmen</i>, and countriemen: ſome hoping more confidently and comforting others, that Chriſt wil againe illuminate our whole nation, as ſight was reſtored to old Tobias.",
               "kind": "gloss"
             }
           ]
@@ -1271,11 +1236,11 @@
         },
         {
           "verse": 6,
-          "text": "To whom Tobias ſaid: Hold thy peace, and be not trubled, our ſonne is ſafe, that man with whom we ſent him is faithſul ynough."
+          "text": "To whom Tobias ſaid: Hold thy peace, and be not trubled, our ſonne is ſafe, that man with whom we ſent him is faithful ynough."
         },
         {
           "verse": 7,
-          "text": "Howbeit she could by no meanes be comforted, but dayly running out looked about, and went about al waies by which there ſeemed hope he would returne, that she might ſee him a far of, if it were poſſible, coming."
+          "text": "Howbeit she could by no meanes be comforted, but dayly running out looked about, and went about al waies by which there ſeemed hope he would returne, that ſhe might ſee him a far of, if it were poſſible, coming."
         },
         {
           "verse": 8,
@@ -1337,7 +1302,7 @@
         },
         {
           "verse": 8,
-          "text": "And immediatly annointe vpon his eies of this gal of the fish, which thou carieſt with thee. For know thou that forthwith his eies ſhal be opened, and thy father shal ſee the light of heauen, and ſhal reioice in the ſight of thee."
+          "text": "And immediatly annointe vpon his eies of this gal of the fish, which thou carieſt with thee. For know thou that forthwith his eies ſhal be opened, and thy father ſhal ſee the light of heauen, and ſhal reioice in the ſight of thee."
         },
         {
           "verse": 9,
@@ -1345,7 +1310,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "It nothing diſgraceth the ſacred hiſtorie that a ſmal matter being alſo true is recorded with the reſt. <i>As not one letter nor one title of the law may be omitted, Mat. 5. S. Beda</i> alſo expoundeth it myſtically of Gods preachers S. Ierom. doth the like, <i>in Iſaie. 56</i> and S. Auguſtin li. 22. c. 56. <i>cont. Fauſtum. Manich</i>.",
+              "text": "It nothing diſgraceth the ſacred hiſtorie that a ſmal matter being alſo true is recorded with the reſt. <i>As not one letter nor one title of the lavv may be omitted, Mat.</i> 5. <i>S. Beda</i> alſo expoundeth it myſtically of Gods preachers S. Ierom. doth the like, <i>in Iſaie.</i> 56 and S. Auguſtin li. 22. c. 56. <i>cont. Fauſtum. Manich</i>.",
               "kind": "gloss"
             }
           ]
@@ -1364,11 +1329,11 @@
         },
         {
           "verse": 13,
-          "text": "Then Tobias taking of the gal of the fish, annoynted his fathers eies."
+          "text": "Then Tobias taking of the gal of the fiſh, annoynted his fathers eies."
         },
         {
           "verse": 14,
-          "text": "And he ſtayed as it were almoſt halfe an houre: & the white blenish began to come out of his eies, as it were the skine of an egge."
+          "text": "And he ſtayed as it were almoſt halfe an houre: & the white bleniſh began to come out of his eies, as it were the skine of an egge."
         },
         {
           "verse": 15,
@@ -1376,7 +1341,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "God vſed this gal of a fish in curing Tobias eyes, in like ſorte as the liuer in driuing away the diuel. <i>c. 6. v. 8</i>.",
+              "text": "God vſed this gal of a fiſh in curing Tobias eyes, in like ſorte as the liuer in driuing away the diuel. <i>c.</i> 6. <i>v.</i> 8.",
               "kind": "gloss"
             }
           ]
@@ -1406,7 +1371,7 @@
           "text": "And for ſeuen daies making good chere, they reioyſed al with great ioy."
         }
       ],
-      "summary": "Leauing Sara with the reſt of the companie, and the flocke to folow, the Angel Raphael and Tobias goe before, 5. are ioyfully receiued, 8. Tobias annointeth his fathers eyes with the fishes gal, and he ſeeth. 18. Sara arriueth ſeuen dayes after with her familie and cattle."
+      "summary": "Leauing Sara with the reſt of the companie, and the flocke to folow, the Angel Raphael and Tobias goe before, 5. are ioyfully receiued, 8. Tobias annointeth his fathers eyes with the fiſhes gal, and he ſeeth. 18. Sara arriueth ſeuen dayes after with her familie and cattle."
     },
     {
       "chapter": 12,
@@ -1417,32 +1382,39 @@
         },
         {
           "verse": 2,
-          "text": "Tobias anſwering, ſayd to his father: Father what reward shal we geue him? or what can be worthie of his benefittes?"
+          "text": "Tobias anſwering, ſayd to his father: Father what reward ſhal we geue him? or what can be worthie of his benefittes?"
         },
         {
           "verse": 3,
           "text": "He hath <cr>[1]</cr> led me and brought me agayne ſafe, he <cr>[2]</cr> receiued the money of Gabelus, he <cr>[3]</cr> cauſed me to haue my wife, and the <cr>[4]</cr> euil ſpirit he chaſed from her, he <cr>[5]</cr> made ioy vnto her parentes, my ſelf he <cr>[6]</cr> deliuered from being deuoured of the fish, <cr>[7]</cr> thee alſo he hath made to ſee the light of heauen, and we are replenished with <na>(a)</na> al good things by him. What can we geue him worthie for theſe things?",
           "cross_refs": [
             {
-              "text": "1."
+              "text": "1",
+              "star": true
             },
             {
-              "text": "2."
+              "text": "2. 3",
+              "star": true
             },
             {
-              "text": "3."
+              "text": "",
+              "star": true
             },
             {
-              "text": "4."
+              "text": "4. 5",
+              "star": true
             },
             {
-              "text": "5."
+              "text": "",
+              "star": true
             },
             {
-              "text": "6."
+              "text": "6",
+              "star": true
             },
             {
-              "text": "7."
+              "text": "7",
+              "star": true
             }
           ],
           "notes": [
@@ -1499,7 +1471,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "O how ſwete (or excellent) a thing is it (ſaith <i>S. Auguſtin ſer. 3. de Natiuit</i>.) when Angeles guardianes of our life offer our vowes (or reſolution to flee vices and embrace vertues) before the ſight of Gods Maieſty?",
+              "text": "O how ſwete (or excellent) a thing is it (ſaith <i>S. Auguſtin ſer.</i> 3. <i>de Natiuit</i>.) when Angeles guardianes of our life offer our vowes (or reſolution to flee vices and embrace vertues) before the ſight of Gods Maieſty?",
               "kind": "gloss"
             }
           ]
@@ -1556,7 +1528,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The third part. Old Tobias praiſeth God, propheſieth better ſtate of God's people.",
+              "text": "The third part. Old Tobias prayſeth God, prophecieth better ſtate of Gods people.",
               "kind": "head"
             }
           ]
@@ -1590,7 +1562,7 @@
         },
         {
           "verse": 7,
-          "text": "And I <na>(b)</na> in the land of my captiuitie wil confeſſe to him: becauſe he hath shewed his maieſtie toward a ſinful nation.",
+          "text": "And I <na>(b)</na> in the land of my captiuitie wil confeſſe to him: becauſe he hath ſhewed his maieſtie toward a ſinful nation.",
           "notes": [
             {
               "label": "b",
@@ -1640,11 +1612,11 @@
         },
         {
           "verse": 16,
-          "text": "Curſed shal they be that shal contemne thee: and damned shal they be that shal blaſpheme thee: and bleſſed shal they be that shal build rhee."
+          "text": "Curſed shal they be that shal contemne thee: and damned shal they be that shal blaſpheme thee: and bleſſed shal they be that shal build thee."
         },
         {
           "verse": 17,
-          "text": "And thou shalt reioyce in thy children, becauſe they shal al be bleſſed, & shal be gathered together to our Lord."
+          "text": "And thou shalt reioyce in thy children, becauſe they shal al be bleſſed, & ſhal be gathered together to our Lord."
         },
         {
           "verse": 18,
@@ -1663,19 +1635,19 @@
         },
         {
           "verse": 20,
-          "text": "Bleſſed shal I be if there shal remayne of my ſeede, to ſee the glorie of Ieruſalem."
+          "text": "Bleſſed ſhal I be if there ſhal remayne of my ſeede, to ſee the glorie of Ieruſalem."
         },
         {
           "verse": 21,
-          "text": "The gates of Ieruſalem shal be built of Saphire and the Emerauld: and al the compaſſe of the walles therof of pretious ſtone."
+          "text": "The gates of Ieruſalem ſhal be built of Saphire and the Emerauld: and al the compaſſe of the walles therof of pretious ſtone."
         },
         {
           "verse": 22,
-          "text": "With white and cleane ſtone shal al the ſtreates therof be paued: and in the ſtreates therof <na>(e)</na> <i>Alleluia</i> shal be ſong.",
+          "text": "With white and cleane ſtone ſhal al the ſtreates therof be paued: and in the ſtreates therof <na>(e)</na> <i>Alleluia</i> ſhal be ſong.",
           "notes": [
             {
               "label": "e",
-              "text": "No Chriſtian is ignorant <i>(ſayth S. Auguſtin Epiſt. 86</i>.) that <i>Alleluia</i> is a voice of praiſe. In English it is. <i>Praiſe ye the Lord vvith ioy</i>.",
+              "text": "No Chriſtian is ignorant <i>(ſayth S. Auguſtin Epiſt.</i> 86.) that <i>Alleluia</i> is a voice of praiſe. In English it is. <i>Praiſe ye the Lord vvith ioy</i>.",
               "kind": "gloss"
             }
           ]
@@ -1696,7 +1668,7 @@
         },
         {
           "verse": 2,
-          "text": "Therfore an hundred and two yeares being accomplished, he was buried honorably in Niniue."
+          "text": "Therfore an hundred and two yeares being accompliſhed, he was buried honorably in Niniue."
         },
         {
           "verse": 3,
@@ -1712,11 +1684,11 @@
         },
         {
           "verse": 6,
-          "text": "The deſtruction of Niniue is neere: for the word of our Lord fayleth not: and our brethren, which are diſperſed from the land of Iſrael, shal returne to it."
+          "text": "The deſtruction of Niniue is neere: for the word of our Lord fayleth not: and our brethren, which are diſperſed from the land of Iſrael, ſhal returne to it."
         },
         {
           "verse": 7,
-          "text": "And al the deſert land therof shal be repleniſhed, and the houſe of God which is burnt in it, shal agayne be reedefied: and thither shal al returne that feare God,"
+          "text": "And al the deſert land therof ſhal be repleniſhed, and the houſe of God which is burnt in it, shal agayne be reedefied: and thither shal al returne that feare God,"
         },
         {
           "verse": 8,
@@ -1774,7 +1746,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "A notable commendation of Tobias familie and poſteritie. And a plaine teſtimonie that true Religion neuer failed wholy in the tenne tribes, much leſſe in the kingdom of Iuda, leaſt of al in the Church of Chriſt, & new Teſtament.",
+              "text": "A notable cōmendation of Tobias familie and poſteritie. And a plaine teſtimonie that true Religion neuer failed wholy in the tenne tribes, much leſſe in the kingdom of Iuda, leaſt of al in the Church of Chriſt, & new Teſtament.",
               "kind": "gloss"
             }
           ]

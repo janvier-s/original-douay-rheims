@@ -11,7 +11,7 @@
       "verse": 5,
       "part": 1,
       "title": "Sicke of the palſey.",
-      "text": " Such as this man was in body by diſſolution of his limmes, ſuch alſo was he in ſoule by the noiſome deſires of the world occupying his hart, and withdrawing him from al good workes. <i>Aug. de Paſtor. c. 6 to. 9</i>.",
+      "text": " Such as this man was in body by diſſolution of his limmes, ſuch alſo was he in ſoule by the noiſome deſires of the world occupying his hart, and withdrawing him from al good workes. <i>Aug. de Paſtor. c.</i> 6 <i>to.</i> 9.",
       "notes": []
     },
     {
@@ -22,7 +22,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "The Sacramēts to be called for in sicknes."
+          "text": "The Sacramēts to be called for in ſicknes."
         }
       ]
     },
@@ -34,7 +34,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "Man hath power to remit sinnes."
+          "text": "Mā hath power to remit ſinnes."
         }
       ]
     },
@@ -42,30 +42,31 @@
       "verse": 10,
       "part": 2,
       "title": "In earth.",
-      "text": "<mn>[1]</mn> This power that the Sonne of man hath to remitte ſins in earth, was neuer taken from him, but dureth ſtill in his Sacraments, and miniſters, by whom he remitteth ſins in the Church, and not in heauen only. For concerning ſinne, there is one court of conſcience in earth, and another in heauen: and the iudgement in heauen foloweth and approueth this on earth: as is plaine by the words of our Sauiour to Peter firſt, and then to all the Apoſtles, <mn>[2]</mn> <i>Whatſoeuer you ſhal bind vpon earth, ſhal be bound in heauen: Whatſoeuer you ſhal looſe vpon earth, ſhal be looſed in heauen</i>: Wherevpon S. Hierom ſaith <mn>[3]</mn>, <i>That Prieſts hauing the keys of the kingdom of heauen, iudge after a ſort before the day of iudgement</i>. And S. Chryſoſt. li. 3. de Sacerd. paul. poſt princip. <i>more at large.</i>",
+      "text": "<mn>[1]</mn> This power that the Sonne of man hath to remitte ſinnes in earth, was neuer taken from him, but dureth ſtill in his Sacraments, and miniſters, by whom he remitteth ſinnes in the Church, and not in heauen only. For concerning ſinne, there is one court of conſcience in earth, and an other in heauen: and the iudgement in heauen foloweth and approueth this on earth: as is plaine by the wordes of our Sauiour to Peter firſt, and then to al the Apoſtles, <mn>[2]</mn> <i>Whatſoeuer you ſhal bind vpon earth, ſhal be bound in heauen: Whatſoeuer you ſhal looſe vpon earth, ſhal be looſed in heauen</i>: Wherevpon S. Hierom ſaith <mn>[3]</mn>, <i>That Prieſts hauing the keies of the kingdom of heauen, iudge after a ſort before the day of iudgement</i>. And S. Chryſoſt. li. 3. de Sacerd. paul. poſt princip. <i>more at large.</i>",
       "notes": [
         {
           "marker": 1,
-          "text": "Christ remitteth sinnes by the Priests ministerie."
+          "text": "Chriſt remitteth ſinnes by the Prieſts miniſterie."
         },
         {
           "marker": 2,
-          "text": "<i>Mt. 16, 19. Mt. 18, 18.</i>"
+          "text": "<i>Mt.</i> 16, 19. <i>Mt.</i> 18, 18."
         },
         {
           "marker": 3,
-          "text": "<i>ad Heliod. ep. 1.</i>"
+          "text": "<i>ad Heliod. ep.</i> 1."
         }
       ]
     },
     {
       "verse": 25,
-      "title": "In neceſſity.",
+      "title": "In neceſsity.",
       "text": " In neceſſity many things be done without ſinne, which els might not be done: and ſo <mn>◦</mn> the very chalices and conſecrated iewels and veſſels of the Church in caſes of neceſſity are by lawful authority turned to profane vſes: which otherwiſe to alienate to a mans priuate commoditie is ſacrilege.",
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>Amb. li. 2. off. c. 28.</i>"
+          "text": "<i>Amb. li.</i> 2 <i>off. c.</i> 28.",
+          "star": true
         }
       ]
     }

@@ -4,7 +4,7 @@
     {
       "verse": 1,
       "title": "Desert.",
-      "text": "<mn>[1]</mn> Of this word desert (in Greek <i>eremus</i> ) cometh the name <i>Eremitages</i>, and <i>Eremites</i>, that live a religious and austere life in deserts and solitary places, by the example of S. John Baptist, whom the holy Doctors therefore call the Prince and as it were the author of such profession. <i>S. Chrys. ho. 1. in Marcum & ho. de Io. Baptista. Hiero. ad Eustoch. de custod. virg. Isid. li. 2. c. 15 de div. off. Bernardus de excel. Io. Baptista.</i> Wherewith the Protestants are so offended that <mn>[2]</mn> they say, S. Chrysostom spake rashly and untruly. And no marvel, for whereas the Evangelist himself in this place maketh him a perfect pattern of penance and Eremitical life, for desert or wilderness, for his rough and rude apparel, for abstaining from all delicate meats (according to our Saviour's testimony also of him Mt. 11, 8. Luc. 7, 33) they are not ashamed to pervert all with this strange commentary, that it was a desert <mn>[3]</mn> full of towns and villages, his garment was <mn>[4]</mn> chamlet, his meat <mn>[5]</mn> such as the country gave and the people there used: to make him thereby but a common man like to the rest, in his manner of life: clean against Scriptures, Fathers, and reason. <mn>[6]</mn>",
+      "text": "<mn>[1]</mn> Of this word desert (in Greek <i>eremus</i> ) cometh the name <i>Eremitages</i>, and <i>Eremites</i>, that live a religious and austere life in deserts and solitary places, by the example of S. John Baptist, whom the holy Doctors therefore call the Prince and as it were the author of such profession. <i>S. Chrys. ho.</i> 1. <i>in Marcum and ho. de Io. Baptista. Hiero. ad Eustoch. de custod. virg. Isid. li.</i> 2. <i>c.</i> 15 <i>de div. off. Bernardus de excel. Io. Baptista.</i> Wherewith the Protestants are so offended that <mn>[2]</mn> they say, S. Chrysostom spake rashly and untruly. And no marvel, for whereas the Evangelist himself in this place maketh him a perfect pattern of penance and Eremitical life, for desert or wilderness, for his rough and rude apparel, for abstaining from all delicate meats (according to our Saviour's testimony also of him Mt. 11, 8. Luc. 7, 33) they are not ashamed to pervert all with this strange commentary, that it was a desert <mn>[3]</mn> full of towns and villages, his garment was <mn>[4]</mn> chamlet, his meat <mn>[5]</mn> such as the country gave and the people there used: to make him thereby but a common man like to the rest, in his manner of life: clean against Scriptures, Fathers, and reason. <mn>[6]</mn>",
       "notes": [
         {
           "marker": 1,
@@ -12,19 +12,23 @@
         },
         {
           "marker": 2,
-          "text": "<i>Magdeb. Cent. 5. c. 6. pag. 711.</i>"
+          "text": "<i>Magdeb. Cent.</i> 5. <i>c.</i> 6. <i>pag.</i> 711.",
+          "star": true
         },
         {
           "marker": 3,
-          "text": "<i>Cent. 1. li. 1. c. 10.</i>"
+          "text": "<i>Cent.</i> 1. <i>li.</i> 1. <i>c.</i> 10.",
+          "star": true
         },
         {
           "marker": 4,
-          "text": "<i>Cythræus in 3. cap. Mat.</i>"
+          "text": "<i>Cythræus in</i> 3. <i>cap. Mat.</i>",
+          "star": true
         },
         {
           "marker": 5,
-          "text": "<i>Bucerus ibid.</i>"
+          "text": "<i>Bucerus ibid.</i>",
+          "star": true
         },
         {
           "marker": 6,
@@ -43,23 +47,25 @@
         },
         {
           "marker": 2,
-          "text": "<i>Mt. 4, 17. Lu. 13, 3. 5. Lu. 24, 47.</i>"
+          "text": "<i>Mt.</i> 4, 17. <i>Lu.</i> 13, 3. 5. <i>Lu.</i> 24, 47.",
+          "star": true
         },
         {
           "marker": 3,
-          "text": "<i>Act. 2, 38. 26, 20.</i>"
+          "text": "<i>Act.</i> 2, 38. 26, 20."
         },
         {
           "marker": 4,
-          "text": "<i>Annot. in hunc locum.</i>"
+          "text": "<i>Annot. in hunc locum.</i>",
+          "star": true
         },
         {
           "marker": 5,
-          "text": "<i>Μετανοεῖν. Μετάνοια.</i>"
+          "text": "<i>Μετανοεῖν. Μετάνοια.</i>"
         },
         {
           "marker": 6,
-          "text": "<i>Serm. in fam. & siccit.</i>"
+          "text": "<i>Serm. in fam. and siccit.</i>"
         }
       ]
     },
@@ -84,7 +90,7 @@
     {
       "verse": 11,
       "title": "In Water.",
-      "text": "<mn>◦</mn> John's baptism did not remit sins, nor was comparable to Christ's Baptism, as here it is plain and in many other places. <i>Hiero. adv. Lucifer. Aug. de Bapt. cont. Donat. li. 5. c. 9. 10. 11.</i> Yet is it an article of our Adv. that the one is no better than the other. Which they say not to extol John's, but to derogate from Christ's baptism, so far, that they make it of no more valure or efficacy for remission of sins, and grace, and justification, than was John's: thereby to maintain their manifold heresies, that Baptism taketh not away sins, that a man is no cleaner nor juster by the Sacrament of Baptism than before, that it is not necessary for children unto salvation, but it is enough to be born of Christian parents, and such like erroneous positions well known among the Calvinists.",
+      "text": "<mn>◦</mn> John's baptism did not remit sins, nor was comparable to Christ's Baptism, as here it is plain and in many other places. <i>Hiero. adv. Lucifer. Aug. de Bapt. cont. Donat. li.</i> 5. <i>c.</i> 9. 10. 11. Yet is it an article of our Adv. that the one is no better than the other. Which they say not to extol John's, but to derogate from Christ's baptism, so far, that they make it of no more valure or efficacy for remission of sins, and grace, and justification, than was John's: thereby to maintain their manifold heresies, that Baptism taketh not away sins, that a man is no cleaner nor juster by the Sacrament of Baptism than before, that it is not necessary for children unto salvation, but it is enough to be born of Christian parents, and such like erroneous positions well known among the Calvinists.",
       "notes": [
         {
           "marker": "◦",
@@ -101,7 +107,7 @@
     {
       "verse": 16,
       "title": "Opened.",
-      "text": "To signify that heaven was shut in the old law, till Christ by his Passion opened it, and so by his Ascension was the first that entered into it: contrary to the doctrine of the Heretics. <i>See Hebr. 9, 8.</i> and <i>11, 40.</i>",
+      "text": "To signify that heaven was shut in the old law, till Christ by his Passion opened it, and so by his Ascension was the first that entered into it: contrary to the doctrine of the Heretics. <i>See Hebr.</i> 9, 8. and 11, 40.",
       "notes": []
     }
   ]

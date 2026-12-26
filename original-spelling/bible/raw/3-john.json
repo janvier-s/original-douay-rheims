@@ -21,12 +21,13 @@
         },
         {
           "verse": 4,
-          "text": "Greater 'thanke' haue I not of them, then that I may heare my children do vvalke in truth.",
+          "text": "Greater `thanke' haue I not of them, then that I may heare my children do vvalke in truth.",
           "notes": [
             {
               "label": "1",
-              "text": "pleaſure. χαρὰν, χαριν.",
-              "kind": "word"
+              "text": "`pleaſure: χαρὰν.",
+              "kind": "word",
+              "unmarked": true
             }
           ]
         },
@@ -43,7 +44,7 @@
         },
         {
           "verse": 6,
-          "text": "they haue rendred teſtimonie to thy charitie in the ſight of the Church: whom, thou ſhalt doe vvel, bringing on their vvay in maner vvorthie of God."
+          "text": "they haue rendred teſtimonie to thy charitie in the ſight of the Church: vvhō, thou ſhalt doe vvel, bringing on their vvay in maner vvorthie of God."
         },
         {
           "verse": 7,
@@ -55,27 +56,27 @@
         },
         {
           "verse": 9,
-          "text": "I had vvritten perhaps to the Church: but he that loueth to beare bprimacie among them, Diótrepes, doth not receiue vs.",
+          "text": "I had vvritten perhaps to the Church: but he that loueth to beare b primacie among them, Diótrepes, doth not receiue vs.",
           "notes": [
             {
               "label": "1",
-              "text": "It ſeemeth (ſaith S. Bede) he vvas an Arch-heretike or proud Sect-maiſter.",
+              "text": "b It ſeemeth (ſaith S. Bede) he vvas an Arch-heretike or proud Sect-maiſter.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 10,
-          "text": "For this cauſe, if I come, I vvil aduertiſe his vvorkes vvhich he doeth: vvith malicious vvordes chatting againſt vs. and as though theſe thinges ſuffiſe him not: neither him ſelf doth receiue the brethren, and them that do receiue, he prohibiteth, and caſteth out of the Church.",
+          "text": "For this cauſe, if I come, c I vvil aduertiſe his vvorkes vvhich he doeth: vvith malicious vvordes chatting againſt vs. and as though theſe thinges ſuffiſe him not: neither him ſelf doth receiue the brethren, and them that do receiue, he prohibiteth, and caſteth out of the Church.",
           "notes": [
             {
               "label": "1",
-              "text": "That is, I wil rebuke them and make them knovven to be vvicked. Bede.",
+              "text": "c That is, I wil rebuke them and make them knovven to be vvicked. Bede.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "commonebo. ὑπομνήσω",
+              "text": "c commonebo. ὑπομνήσω",
               "kind": "gloss"
             }
           ]

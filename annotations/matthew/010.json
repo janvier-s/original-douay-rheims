@@ -18,7 +18,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Beza in Annot. novi Test. 1556.</i>"
+          "text": "<i>Beza in Annot. novi Test.</i> 1556."
         }
       ]
     },
@@ -30,8 +30,8 @@
     },
     {
       "verse": 12,
-      "title": "Peace be to this house.",
-      "text": "<mn>[1]</mn> As Christ himself used these words or this blessing often, <i>Peace be to you</i>, so here he biddeth his Apostles say the like to the house where they come: And so hath it been always a most godly use of Bishops <mn>[2]</mn> to give their blessing where they come. Which blessing must needs be of great grace and profit, when none but worthy persons (as here we read) might take good thereof: and when it is never lost, but returneth to the giver, when the other party is not worthy of it. <mn>[3]</mn> Among other spiritual benefits it taketh away venial sins. <i>Amb. in 9. Luc.</i>",
+      "title": "Peace to this house.",
+      "text": "<mn>[1]</mn> As Christ himself used these words or this blessing often, <i>Peace be to you</i>, so here he biddeth his Apostles say the like to the house where they come: And so hath it been always a most godly use of Bishops <mn>[2]</mn> to give their blessing where they come. Which blessing must needs be of great grace and profit, when none but worthy persons (as here we read) might take good thereof: and when it is never lost, but returneth to the giver, when the other party is not worthy of it. <mn>[3]</mn> Among other spiritual benefits it taketh away venial sins. <i>Amb. in</i> 9. <i>Luc.</i>",
       "notes": [
         {
           "marker": 1,
@@ -39,7 +39,8 @@
         },
         {
           "marker": 2,
-          "text": "<i>* Aug. civit. li. 22. c. 8. Leo Imp. in vit. S. Chrys. Socrat. li. 6. c. 14.</i>"
+          "text": "<i>* Aug. de civit. li.</i> 22. <i>c.</i> 8. <i>Leo Imp. in vit. S. Chrys. Socrat. li.</i> 6. <i>c.</i> 14.",
+          "star": true
         },
         {
           "marker": 3,
@@ -56,13 +57,13 @@
     {
       "verse": 15,
       "title": "More tolerable.",
-      "text": "Hereby it is evident that there be degrees and differences of damnation in Hell fire according to men's deserts. <i>Aug. li. 4. de Bapt. c. 19.</i>",
+      "text": "Hereby it is evident that there be degrees and differences of damnation in Hell fire according to men's deserts. <i>Aug. li.</i> 4. <i>de Bapt. c.</i> 19.",
       "notes": []
     },
     {
       "verse": 18,
       "title": "Kings.",
-      "text": "In the beginning Kings and Emperors persecuted the Church, that by the very death and blood of Martyrs it should grow more miraculously. Afterward when the Emperors and kings were themselves become Christians, they used their power for the Church, against Infidels and Heretics. <i>Aug. ep. 48.</i>",
+      "text": "In the beginning Kings and Emperors persecuted the Church, that by the very death and blood of Martyrs it should grow more miraculously. Afterward when the Emperors and kings were themselves become Christians, they used their power for the Church, against Infidels and Heretics. <i>Aug. ep.</i> 48.",
       "notes": []
     },
     {
@@ -88,14 +89,15 @@
         },
         {
           "marker": 2,
-          "text": "<i>Act. 9.</i>"
+          "text": "<i>Act.</i> 9.",
+          "star": true
         }
       ]
     },
     {
       "verse": 34,
       "title": "Not peace but sword.",
-      "text": "Christ came to break the peace of worldlings and sinners: as when the son believeth in him, and the father doth not: the wife is a Catholic, and the husband is not. For to agree together in infidelity, heresy, or any other sin, is a naughty peace. This being the true meaning of Christ's words, mark that the Heretics interpret this to maintain their rebellions and troubles which their new gospel breedeth. <i>Beza in no. Test. an. 1565.</i>",
+      "text": "Christ came to break the peace of worldlings and sinners: as when the son believeth in him, and the father doth not: the wife is a Catholic, and the husband is not. For to agree together in infidelity, heresy, or any other sin, is a naughty peace. This being the true meaning of Christ's words, mark that the Heretics interpret this to maintain their rebellions and troubles which their new gospel breedeth. <i>Beza in no. Test. an.</i> 1565.",
       "notes": []
     },
     {
@@ -107,7 +109,7 @@
     {
       "verse": 41,
       "title": "In the name.",
-      "text": "Reward for hospitality, and specially for receiving an holy person, as Prophet, Apostle, Bishop, or Priest persecuted for Christ's sake, For by receiving of him in that respect as he is such an one, he shall be partaker of his merits, and be rewarded as for such an one, Whereas on the contrary side, he that receiveth an Heretic into his house and a false preacher, doth communicate with his wicked works. <i>Ep. 2. Io.</i>",
+      "text": "Reward for hospitality, and specially for receiving an holy person, as Prophet, Apostle, Bishop, or Priest persecuted for Christ's sake, For by receiving of him in that respect as he is such an one, he shall be partaker of his merits, and be rewarded as for such an one, Whereas on the contrary side, he that receiveth an Heretic into his house and a false preacher, doth communicate with his wicked works. <i>Ep.</i> 2. <i>Io.</i>",
       "notes": []
     }
   ]

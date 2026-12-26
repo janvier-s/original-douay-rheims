@@ -9,7 +9,12 @@
       "verses": [
         {
           "verse": 1,
-          "text": "Lord omnipotent God of our fathers, Abraham, and Isaac, and Jacob, and of their just seed,"
+          "text": "Lord omnipotent God of our fathers, Abraham, and Isaac, <cr>[1]</cr> and Jacob, and of their just seed,",
+          "cross_refs": [
+            {
+              "text": "2. Paral. 33. v. 12."
+            }
+          ]
         },
         {
           "verse": 2,
@@ -33,7 +38,7 @@
         },
         {
           "verse": 7,
-          "text": "because thou art our Lord, most high, benign, long suffering, and very merciful, and penitent upon the wickedness of men. Thou Lord according to the multitude of thy goodness hast promised penance and remission to them that have sinned to thee, and by the multitude of thy mercies thou hast decreed penance to sinners, unto salvation."
+          "text": "because thou art our Lord, most high, benign, long suffering, and very merciful, and penitent upon the wickedness of men. Thou Lord according to the multitude of thy goodness hast promised penance, and remission to them that have sinned to thee, and by the multitude of thy mercies thou hast decreed penance to sinners, unto salvation."
         },
         {
           "verse": 8,
@@ -41,7 +46,7 @@
         },
         {
           "verse": 9,
-          "text": "because I have sinned above the number of the sand of the sea. Mine iniquities Lord be multiplied, mine iniquities be multiplied, and I am not worthy to behold and look upon the height of heaven, for the multitude of mine iniquities."
+          "text": "because I have sinned above the number of the sand of the sea. Mine iniquities Lord be multiplied, mine iniquities be multiplied, and I am not worthy to behold, and look upon the height of heaven, for the multitude of mine iniquities."
         },
         {
           "verse": 10,
@@ -57,7 +62,7 @@
         },
         {
           "verse": 13,
-          "text": "Wherefore I beseech desiring thee, forgive me Lord, forgive me: and destroy me not together with mine iniquities, neither reserve thou for ever, being angry, evils for me, neither damn me into the lowest places of the earth: because thou art God, I say, of the penitent:"
+          "text": "Wherefore I beseech desiring thee, forgive me Lord, forgive me: and destroy me not together with mine iniquities, neither reserve thou for ever, being angry, evils for me, neither damn me into the lowest places of the earth: because thou art God, God, I say, of the penitent:"
         },
         {
           "verse": 14,

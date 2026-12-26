@@ -12,19 +12,19 @@
         },
         {
           "marker": 2,
-          "text": "<i>Mat. 10. Luc. 12.</i>"
+          "text": "<i>Mat.</i> 10. <i>Luc.</i> 12."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 4. & 5.</i>"
+          "text": "<i>Act.</i> 4. <i>and</i> 5."
         },
         {
           "marker": 4,
-          "text": "<i>1. Pet. 2.</i>"
+          "text": "1. <i>Pet.</i> 2."
         },
         {
           "marker": 5,
-          "text": "<i>Rom. 13.</i>"
+          "text": "<i>Rom.</i> 13."
         },
         {
           "marker": 6,
@@ -39,7 +39,7 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Ps. 118. v. 142.</i>"
+          "text": "<i>Ps.</i> 118. <i>v.</i> 142."
         },
         {
           "marker": 2,

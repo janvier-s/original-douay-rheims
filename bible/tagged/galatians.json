@@ -6,7 +6,7 @@
   "intros": [
     {
       "title": "THE ARGUMENT OF THE EPISTLE OF S. PAUL TO THE GALATIANS.",
-      "text": "THAT this Epistle may seem to be the first that S. Paul wrote, was declared in the Argument of the Epistle to the Romans, notwithstanding that in the second chapter it is evident to have been written 14 years at the least after his Conversion, and (as it is said) from Ephesus, belike at that time of his being there, which is mentioned Act. 18.<br>The occasion of it were such False apostles, as we read of, Act. 15. Et quidam descendentes, &c. <i>And certain coming down from Jewry, taught the brethren</i> (that is the Christian Gentiles at Antioch) <i>that unless you be circumcised according to the manner of Moyses, you cannot be saved.</i> Such comers also to the Galatians (whom S. Paul had converted Act. 16, as himself mentioneth Gal. 1. and 4.) did seduce them, saying, that all the other Apostles to whom they should rather harken than to Paul (who came they knew not from whence) did use Circumcision: yea and that Paul himself, when he came among them, durst do none other. And to win them more easily, they did not lay on them the burden of the whole Law, but of Circumcision only.<br>Against these deceivers, S. Paul declareth, that he received his Apostleship and learned the Gospel that he preacheth, of Christ himself after his Resurrection: and that the other Apostles (although he learned nothing of them) received him into their society, and allowed well of his preaching to the Gentiles, though themselves being Jews, and living among the Jews, had not yet left the ceremonies of the Law: howbeit they did not put in them any hope of justification, but in Christ alone without them. He declareth moreover, that the said False apostles belied him, in saying that he also preached Circumcision sometimes. Again, that they themselves in preaching no more but Circumcision, did against the nature of Circumcision, because it is a profession to observe the whole Law: finally, whatsoever they pretended, that indeed they did it only to please the Jews, of whom otherwise they should be persecuted.<br>So that in this Epistle he handleth the same matter, which in the Epistle to the Romans: but here less exactly and more briefly, because the Galatians were very rude, and the Romans contrariwise, repleti omni scientia (Rom. 15) <i>replenished with all knowledge.</i>",
+      "text": "THAT this Epistle may seem to be the first that S. Paul wrote, was declared in the Argument of the Epistle to the Romans, notwithstanding that in the second chapter it is evident to have been written 14 years at the least after his Conversion, and (as it is said) from Ephesus, belike at that time of his being there, which is mentioned Act. 18.<br>The occasion of it were such False apostles, as we read of, Act. 15. Et quidam descendentes, etc. <i>And certain coming down from Jewry, taught the brethren</i> (that is the Christian Gentiles at Antioch) <i>that unless you be circumcised according to the manner of Moyses, you cannot be saved.</i> Such comers also to the Galatians (whom S. Paul had converted Act. 16, as himself mentioneth Gal. 1. and 4.) did seduce them, saying, that all the other Apostles to whom they should rather harken than to Paul (who came they knew not from whence) did use Circumcision: yea and that Paul himself, when he came among them, durst do none other. And to win them more easily, they did not lay on them the burden of the whole Law, but of Circumcision only.<br>Against these deceivers, S. Paul declareth, that he received his Apostleship and learned the Gospel that he preacheth, of Christ himself after his Resurrection: and that the other Apostles (although he learned nothing of them) received him into their society, and allowed well of his preaching to the Gentiles, though themselves being Jews, and living among the Jews, had not yet left the ceremonies of the Law: howbeit they did not put in them any hope of justification, but in Christ alone without them. He declareth moreover, that the said False apostles belied him, in saying that he also preached Circumcision sometimes. Again, that they themselves in preaching no more but Circumcision, did against the nature of Circumcision, because it is a profession to observe the whole Law: finally, whatsoever they pretended, that indeed they did it only to please the Jews, of whom otherwise they should be persecuted.<br>So that in this Epistle he handleth the same matter, which in the Epistle to the Romans: but here less exactly and more briefly, because the Galatians were very rude, and the Romans contrariwise, repleti omni scientia (Rom. 15) <i>replenished with all knowledge.</i>",
       "default": true
     }
   ],
@@ -45,7 +45,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "New Gospellers that pervert, corrupt, or alter the one only true and first delivered Gospel, are to be avoided. See S. Augustin. <i>Cont. Faustum. li. 32. c. 27.</i>",
+              "text": "New Gospellers that pervert, corrupt, or alter the one only true and first delivered Gospel, are to be avoided. See S. Augustin. <i>Cont. Faustum. li.</i> 32. <i>c.</i> 27.",
               "kind": "gloss"
             }
           ]
@@ -65,11 +65,11 @@
         },
         {
           "verse": 11,
-          "text": "<na>[1]</na> For I do you to understand, brethren, the Gospel that was evangelized of me, that it is not according to man.",
+          "text": "c <na>[1]</na> For I do you to understand, brethren, the Gospel that was evangelized of me, that it is not according to man.",
           "notes": [
             {
               "label": "1",
-              "text": "c The Epistle upon the Commemoration of S. Paul, <i>Iun. 30.</i>",
+              "text": "c The Epistle upon the Commemoration of S. Paul, <i>Iun.</i> 30.",
               "kind": "lectionary"
             }
           ]
@@ -178,12 +178,12 @@
         },
         {
           "verse": 7,
-          "text": "But contrariwise when they had seen, that to me was committed the Gospel of the <na>[1]</na> prepuce, as to Peter of the circumcision",
+          "text": "But contrariwise when they had seen, that to me was committed the Gospel of the c <na>[1]</na> prepuce, as to Peter of the circumcision",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
-              "text": "c See the marginal Annotation <i>Rom. 2. v. 25.</i>",
+              "text": "c See the marginal Annotation <i>Rom.</i> 2. <i>v.</i> 25.",
               "kind": "gloss"
             }
           ]
@@ -194,7 +194,7 @@
         },
         {
           "verse": 9,
-          "text": "and when they had known the grace that was given me, James and Cephas and John, which seemed to be pillars, gave to me and Barnabas the right hands of society: that we unto the Gentiles, & they unto the circumcision:",
+          "text": "and when they had known the grace that was given me, James and Cephas and John, which seemed to be pillars, gave to me and Barnabas the right hands of society: that we unto the Gentiles, and they unto the circumcision:",
           "has_annotation": true
         },
         {
@@ -203,7 +203,7 @@
         },
         {
           "verse": 11,
-          "text": "And when Cephas was come to Antioch, I resisted him <na>[1]</na><na>[2]</na> in face, because he was reprehensible.",
+          "text": "And when Cephas was come to Antioch, I resisted him c <na>[1]</na><na>[2]</na> in face, because he was reprehensible.",
           "has_annotation": true,
           "notes": [
             {
@@ -213,7 +213,7 @@
             },
             {
               "label": "2",
-              "text": "<i>c κατὰ πρόσωπον.</i>",
+              "text": "<i>κατὰ πρόσωπον.</i>",
               "kind": "word"
             }
           ]
@@ -245,7 +245,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "By this and by the discourse of this whole epistle, you may perceive, that when justification is attributed to faith, the works of Charity be not excluded, but the works of Moyses' law: that is, the ceremonies, sacrifices and sacraments thereof principally, and consequently all works done merely by nature and free-will, without the faith, grace, spirit, & aid of Christ.",
+              "text": "By this and by the discourse of this whole epistle, you may perceive, that when justification is attributed to faith, the works of Charity be not excluded, but the works of Moyses' law: that is, the ceremonies, sacrifices and sacraments thereof principally, and consequently all works done merely by nature and free-will, without the faith, grace, spirit, and aid of Christ.",
               "kind": "gloss"
             }
           ]
@@ -282,7 +282,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "For any people or person to forsake the faith of their first Apostles & Conversion, at the voice of a few novellaries, seemeth to wise men a very bewitching & senseless brutishness. Such is the case of our poor country, Germany, and others.",
+              "text": "For any people or person to forsake the faith of their first Apostles and Conversion, at the voice of a few novellaries, seemeth to wise men a very bewitching and senseless brutishness. Such is the case of our poor country, Germany, and others.",
               "kind": "gloss"
             }
           ]
@@ -318,7 +318,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This faith whereby Abraham was justified, and his children the Gentiles believing in Christ, implieth all Christian virtues; of which the first is faith, the ground & foundation of all the rest, and therefore here and elsewhere often named of the Apostle.",
+              "text": "This faith whereby Abraham was justified, and his children the Gentiles believing in Christ, implieth all Christian virtues; of which the first is faith, the ground and foundation of all the rest, and therefore here and elsewhere often named of the Apostle.",
               "kind": "gloss"
             }
           ]
@@ -520,7 +520,7 @@
         },
         {
           "verse": 9,
-          "text": "But now when you have known God, or rather are known of God, how turn you again to the weak & poor elements, which you will serve again?",
+          "text": "But now when you have known God, or rather are known of God, how turn you again to the weak and poor elements, which you will serve again?",
           "has_annotation": true
         },
         {
@@ -546,7 +546,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "So ought all Catholic people receive their teachers in religion, with all duty, love, & reverence.",
+              "text": "So ought all Catholic people receive their teachers in religion, with all duty, love, and reverence.",
               "kind": "gloss"
             }
           ]
@@ -606,7 +606,7 @@
         },
         {
           "verse": 25,
-          "text": "(for Sina is a mountain in Arabia, <na>[1]</na> which hath affinity to that which now is Jerusalem) and serveth with her children.",
+          "text": "(for Sina is a mountain in Arabia, c <na>[1]</na> which hath affinity to that which now is Jerusalem) and serveth with her children.",
           "notes": [
             {
               "label": "1",
@@ -646,7 +646,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This mutual persecution, is a figure also of the Church justly persecuting Heretics, & contrariwise of Heretics (which be the children of the bond woman) unjustly persecuting the Catholic Church. <i>Aug. ep. 48.</i>",
+              "text": "This mutual persecution, is a figure also of the Church justly persecuting Heretics, and contrariwise of Heretics (which be the children of the bond woman) unjustly persecuting the Catholic Church. <i>Aug. ep.</i> 48.",
               "kind": "gloss"
             }
           ]
@@ -681,7 +681,7 @@
         },
         {
           "verse": 3,
-          "text": "And I testify again to every man circumciding himself, that he is a debter to do the whole Law."
+          "text": "And I testify again to every man circumciding himself, that he is a debtor to do the whole Law."
         },
         {
           "verse": 4,
@@ -774,7 +774,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Here men think <i>(saith S. Augustine)</i> the Apostle denieth that we have free liberty of will: not understanding that this is said to them, if they will not hold fast the grace of faith conceived, by which only they can walk in the spirit, & not accomplish the concupiscences of the flesh. <i>in c. 5. Gal.</i>",
+              "text": "Here men think <i>(saith S. Augustine)</i> the Apostle denieth that we have free liberty of will: not understanding that this is said to them, if they will not hold fast the grace of faith conceived, by which only they can walk in the spirit, and not accomplish the concupiscences of the flesh. <i>in c.</i> 5. <i>Gal.</i>",
               "kind": "gloss"
             }
           ]
@@ -793,7 +793,7 @@
         },
         {
           "verse": 21,
-          "text": "envies, murders, ebrieties, commessations, and such like. Which I foretell you, as I have foretold you, that they which do <na>[1]</na> such things, shall not obtain the Kingdom of God.",
+          "text": "envies, murders, ebrieties, commessations, and such like. Which I foretell you, as I have foretold you, that they which do c <na>[1]</na> such things, shall not obtain the Kingdom of God.",
           "notes": [
             {
               "label": "1",
@@ -816,7 +816,7 @@
         },
         {
           "verse": 25,
-          "text": "<na>[1]</na> If we live in the spirit, in the spirit also let us walk.",
+          "text": "b <na>[1]</na> If we live in the spirit, in the spirit also let us walk.",
           "notes": [
             {
               "label": "1",
@@ -908,7 +908,7 @@
         },
         {
           "verse": 14,
-          "text": "<na>[1]</na> But <na>[2]</na> God forbid that I should glory, saving in the cross of our Lord <sc>Jesus</sc> Christ; by whom the world is crucified to me, and I to the world.",
+          "text": "b <na>[1]</na> But <na>[2]</na> God forbid that I should glory, saving in the cross of our Lord <sc>Jesus</sc> Christ; by whom the world is crucified to me, and I to the world.",
           "notes": [
             {
               "label": "1",

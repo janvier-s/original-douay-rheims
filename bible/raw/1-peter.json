@@ -13,7 +13,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Epistle In Cathedra S. Petri Rome. Ian. 18. & Antiochiæ Feb. 22.",
+              "text": "The Epistle In Cathedra S. Petri Rome. Ian. 18. and Antiochiæ Feb. 22.",
               "kind": "lectionary"
             }
           ]
@@ -64,7 +64,7 @@
         },
         {
           "verse": 10,
-          "text": "Of the which salvation the Prophets inquired & searched, which prophesied of the grace to come in you,"
+          "text": "Of the which salvation the Prophets inquired and searched, which prophesied of the grace to come in you,"
         },
         {
           "verse": 11,
@@ -108,7 +108,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c God will judge men according to every one's works, and not by faith only.",
+              "text": "God will judge men according to every one's works, and not by faith only.",
               "kind": "gloss"
             }
           ]
@@ -144,7 +144,7 @@
         },
         {
           "verse": 21,
-          "text": "which by him are faithful in God who raised him from the dead, & hath given him glory, that your faith and hope might be in God."
+          "text": "which by him are faithful in God who raised him from the dead, and hath given him glory, that your faith and hope might be in God."
         },
         {
           "verse": 22,
@@ -152,11 +152,11 @@
         },
         {
           "verse": 23,
-          "text": "born again not of corruptible seed, but incorruptible by the word of God who liveth & remaineth for ever."
+          "text": "born again not of corruptible seed, but incorruptible by the word of God who liveth and remaineth for ever."
         },
         {
           "verse": 24,
-          "text": "For all flesh is as grass: & all the glory thereof as the flower of grass. The grass is withered, and the flower thereof is fallen away.",
+          "text": "For all flesh is as grass: and all the glory thereof as the flower of grass. The grass is withered, and the flower thereof is fallen away.",
           "cross_refs": [
             {
               "text": "Esa. 40, 6."
@@ -204,7 +204,8 @@
             {
               "label": "1",
               "text": "a spiritual house,",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -231,12 +232,13 @@
         },
         {
           "verse": 8,
-          "text": "and a stone of offence, & a rock of scandal, to them that stumble at the word, neither do believe wherein also they are put.",
+          "text": "and a stone of offence, and a rock of scandal, to them that stumble at the word, neither do believe wherein also they are put.",
           "notes": [
             {
               "label": "1",
               "text": "whereto also they are ordained.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ],
           "xrefs": [
@@ -249,7 +251,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c The Protestants can no more gather of this, that all Christians be Priests: than, that all be kings: as is most plain Apoc. 1, 6. & 5, 10. Thou hast made us a Kingdom (or Kings) & Priests.",
+              "text": "The Protestants can no more gather of this, that all Christians be Priests: than, that all be kings: as is most plain Apoc. 1, 6. and 5, 10. Thou hast made us a Kingdom (or Kings) and Priests.",
               "kind": "gloss"
             }
           ]
@@ -268,7 +270,7 @@
         },
         {
           "verse": 11,
-          "text": "My dearest I beseech you as strangers & pilgrims, to refrain yourselves from carnal desires which war against the soul,",
+          "text": "My dearest I beseech you as strangers and pilgrims, to refrain yourselves from carnal desires which war against the soul,",
           "cross_refs": [
             {
               "text": "Gal. 5, 16."
@@ -308,7 +310,7 @@
             },
             {
               "label": "3",
-              "text": "c κτίσει.",
+              "text": "κτίσει.",
               "kind": "word"
             }
           ]
@@ -332,14 +334,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "c In this speech is often commended the unity of all Christians among themselves.",
+              "text": "In this speech is often commended the unity of all Christians among themselves.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 18,
-          "text": "Servants be subject in all fear to your masters, not only to the good & modest, but also to the wayward.",
+          "text": "Servants be subject in all fear to your masters, not only to the good and modest, but also to the wayward.",
           "has_annotation": true
         },
         {
@@ -362,12 +364,14 @@
             {
               "label": "2",
               "text": "you",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             },
             {
               "label": "3",
               "text": "us",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ],
           "xrefs": [
@@ -389,7 +393,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ὀυκ ἀντελοιδόρει.",
+              "text": "ὀυκ ἀντελοιδόρει.",
               "kind": "word"
             }
           ],
@@ -408,7 +412,7 @@
         },
         {
           "verse": 25,
-          "text": "For you were as sheep straying: but you be converted now to the Pastor & Bishop of your souls."
+          "text": "For you were as sheep straying: but you be converted now to the Pastor and Bishop of your souls."
         }
       ],
       "summary": "Now after their Baptism, what must be their meat: 4. and being come to Christ, how happy they be above their incredulous brethren, according to the Scriptures also. 11. Whereupon he beseecheth them to shine in good life among the Heathen, so to procure their conversion: 13. to be obedient subjects to higher Powers (how soever some misconster Christian liberty) 14. and servants to obey their Masters. 19. And so, doing well, though they suffer for it, it is very meritorious. 21. whereas Christ also not only gave them example, 24. but also by his death hath made them able to live justly."
@@ -450,7 +454,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "Against the proud, curious and costly attire of women, wherein this ill time of our exceedeth.",
+              "text": "Against the proud, curious and costly attire of women, wherein this ill time of ours exceedeth.",
               "kind": "gloss"
             }
           ]
@@ -474,7 +478,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "c ἧς",
+              "text": "ἧς",
               "kind": "word"
             }
           ]
@@ -502,7 +506,8 @@
             {
               "label": "2",
               "text": "in faith",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -520,7 +525,7 @@
         },
         {
           "verse": 10,
-          "text": "For he that will love life, and see good days, let him refrain his tongue from evil, & his lips that they speak not guile.",
+          "text": "For he that will love life, and see good days, let him refrain his tongue from evil, and his lips that they speak not guile.",
           "cross_refs": [
             {
               "text": "Ps. 33, 13."
@@ -529,7 +534,7 @@
         },
         {
           "verse": 11,
-          "text": "Let him decline from evil, and do good: let him enquire peace, & follow it:"
+          "text": "Let him decline from evil, and do good: let him enquire peace, and follow it:"
         },
         {
           "verse": 12,
@@ -541,7 +546,7 @@
         },
         {
           "verse": 14,
-          "text": "But & if you suffer ought for justice, blessed are ye. And the fear of them fear ye not, & be not troubled.",
+          "text": "But and if you suffer ought for justice, blessed are ye. And the fear of them fear ye not, and be not troubled.",
           "cross_refs": [
             {
               "text": "Mat. 5, 10."
@@ -579,7 +584,8 @@
             {
               "label": "1",
               "text": "those spirits",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -604,7 +610,8 @@
             {
               "label": "1",
               "text": "us",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -644,7 +651,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "It hath the same difficulty and sense that the other like words have before, Chap. 3. See the annotation there v. 19. and S. Aug. ep. 69. & Oecumenius upon this place.",
+              "text": "It hath the same difficulty and sense that the other like words have before, Chap. 3. See the annotation there v. 19. and S. Aug. ep. 69. and Oecumenius upon this place.",
               "kind": "gloss"
             }
           ]
@@ -661,7 +668,8 @@
             {
               "label": "2",
               "text": "is at hand.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -695,7 +703,7 @@
         },
         {
           "verse": 11,
-          "text": "If any man speak, as the words of God. If any man minister, as of the power, which God administereth. That in all things God may be honoured by Jesus Christ: to whom is glory & empire for ever and ever. Amen."
+          "text": "If any man speak, as the words of God. If any man minister, as of the power, which God administereth. That in all things God may be honoured by Jesus Christ: to whom is glory and empire for ever and ever. Amen."
         },
         {
           "verse": 12,
@@ -744,7 +752,7 @@
         },
         {
           "verse": 18,
-          "text": "And if the just man shall scarce be saved, where shall the impious & sinner appear?",
+          "text": "And if the just man shall scarce be saved, where shall the impious and sinner appear?",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -764,7 +772,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "The seniors therefore that are among you, I beseech, myself a fellow senior with them & a witness of the Passions of Christ, who am also partaker of that glory which is to be revealed in time to come:",
+          "text": "The seniors therefore that are among you, I beseech, myself a fellow senior with them and a witness of the Passions of Christ, who am also partaker of that glory which is to be revealed in time to come:",
           "has_annotation": true,
           "notes": [
             {
@@ -780,7 +788,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ἐπισκοποῦντες.",
+              "text": "ἐπισκοποῦντες.",
               "kind": "word"
             },
             {
@@ -851,7 +859,7 @@
         },
         {
           "verse": 12,
-          "text": "By Sylvanus, a faithful brother to you, as I think, I have briefly written: beseeching & testifying that this is the true grace of God, wherein you stand."
+          "text": "By Sylvanus, a faithful brother to you, as I think, I have briefly written: beseeching and testifying that this is the true grace of God, wherein you stand."
         },
         {
           "verse": 13,
@@ -865,23 +873,16 @@
             {
               "text": "Ro. 16, 16. 1. Cor. 16, 20. 2. Cor. 13, 12."
             }
-          ],
-          "notes": [
-            {
-              "label": "1",
-              "text": "Some of the English new translations turn it corruptly, Parishes: others, heritages: both, to avoid the most known, true, and common word in all Christian languages, to wit,",
-              "kind": "gloss"
-            }
           ]
         }
       ],
-      "summary": "He exhorteth Priests to feed their flocks, only for God's sake and reward of heaven, without all lordliness. 5. the lay to obey: all to be humble one towards another. 8. to be constant in the Catho. faith, considering it is not man, but that lion the Devil that persecuteth them, 9. as he doth the whole Church also, & that God will after a while make them secure in heaven."
+      "summary": "He exhorteth Priests to feed their flocks, only for God's sake and reward of heaven, without all lordliness. 5. the lay to obey: all to be humble one towards another. 8. to be constant in the Catho. faith, considering it is not man, but that lion the Devil that persecuteth them, 9. as he doth the whole Church also, and that God will after a while make them secure in heaven."
     }
   ],
   "intros": [
     {
       "title": "THE ARGUMENT OF BOTH THE EPISTLES OF S. PETER, THE FIRST, AND THE SECOND.",
-      "text": "OF S. Peter we read at large, both in the Gospels, and in the Acts of the Apostles: and namely, that Christ designed him, and also made him his vicar (as S. Matthew for that cause in the catalogue of the Apostles, called him Primus, the first , and all antiquity, Princeps Apostolorum, the Prince of the Apostles ) and that he accordingly executed that office after Christ's departure, planting the Church first among the Jews in Hierusalem and in all that country and coasts about, as Christ also himself before had preached to the Jews alone.\n\nBut preaching at length to the Gentiles also, according to Christ's commission (Mat. 28. v. 19.) and being now come to Rome, the head city of the Gentiles, from thence he writeth this Epistle to his Christian Jews, having care of them in his absence, no less than when he was present: and not to the Jews that were at home, (belike because they had S. James, or his successor S. Simon Cleophae, resident with them) but to them that were dispersed in Pontus, Galatia, Cappadocia, and Bithynia.\n\nAnd that he writeth it from Rome, himself signifieth saying: The Church that is in Babylon saluteth you . Where by Babylon he meaneth Rome, as all antiquity doth interpret him: not, that he so calleth the Church of Rome, but the heathen state of the Roman empire, which then, and 300 years after, unto the conversion of Constantinus the Emperor, did persecute the elect Church of Rome, in so much that the first 33 Bishops thereof unto S. Silvester, were all Martyrs.\n\nFor the matter whereof he writeth, himself doth signify it in these words: This lo the second Epistle I write to you, my dearest, in Which (Epistles ) I stir up by admonition, your sincere mind, that you may be mindful of those words &c. So he saith there of both together. And again of the first to the same purpose, in another place: I have briefly written, beseeching and testifying that this is the true grace of God, wherein you stand . For, there were at that time certain Seducers (as S. August. also hath told us) who went about to teach Only faith , as though good works were not necessary, nor meritorious. There were also great persecutions, to compel them with terror to deny Christ & all his religion. He therefore exhorteth them accordingly, neither for persecution, neither by seduction to forsake it: though in the first, his exhortation is more principally against persecution: and in the second, more principally against seduction. The first epistle is noted to be very like to S. Paul's epistle to the Ephesians, in words also, and so thick of Scriptures, as though he spake nothing else.\n\nThe time when the first was written, is uncertain: the second was written a little before his death, as is gathered by his words in the same. c. 1. v. 14.",
+      "text": "OF S. Peter we read at large, both in the Gospels, and in the Acts of the Apostles: and namely, that Christ designed him, and also made him his vicar (as S. Matthew for that cause in the catalogue of the Apostles, called him Primus, the first , and all antiquity, Princeps Apostolorum, the Prince of the Apostles ) and that he accordingly executed that office after Christ's departure, planting the Church first among the Jews in Hierusalem and in all that country and coasts about, as Christ also himself before had preached to the Jews alone.\n\nBut preaching at length to the Gentiles also, according to Christ's commission (Mat. 28. v. 19.) and being now come to Rome, the head city of the Gentiles, from thence he writeth this Epistle to his Christian Jews, having care of them in his absence, no less than when he was present: and not to the Jews that were at home, (belike because they had S. James, or his successor S. Simon Cleophae, resident with them) but to them that were dispersed in Pontus, Galatia, Cappadocia, and Bithynia.\n\nAnd that he writeth it from Rome, himself signifieth saying: The Church that is in Babylon saluteth you . Where by Babylon he meaneth Rome, as all antiquity doth interpret him: not, that he so calleth the Church of Rome, but the heathen state of the Roman empire, which then, and 300 years after, unto the conversion of Constantinus the Emperor, did persecute the elect Church of Rome, in so much that the first 33 Bishops thereof unto S. Silvester, were all Martyrs.\n\nFor the matter whereof he writeth, himself doth signify it in these words: This lo the second Epistle I write to you, my dearest, in Which (Epistles) I stir up by admonition, your sincere mind, that you may be mindful of those words etc. So he saith there of both together. And again of the first to the same purpose, in another place: I have briefly written, beseeching and testifying that this is the true grace of God, wherein you stand . For, there were at that time certain Seducers (as S. August. also hath told us) who went about to teach Only faith , as though good works were not necessary, nor meritorious. There were also great persecutions, to compel them with terror to deny Christ and all his religion. He therefore exhorteth them accordingly, neither for persecution, neither by seduction to forsake it: though in the first, his exhortation is more principally against persecution: and in the second, more principally against seduction. The first epistle is noted to be very like to S. Paul's epistle to the Ephesians, in words also, and so thick of Scriptures, as though he spake nothing else.\n\nThe time when the first was written, is uncertain: the second was written a little before his death, as is gathered by his words in the same. c. 1. v. 14.",
       "notes": [
         {
           "marker": 1,

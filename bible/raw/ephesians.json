@@ -6,12 +6,12 @@
   "intros": [
     {
       "title": "THE ARGUMENT OF THE EPISTLE OF S. PAUL TO THE EPHESIANS.",
-      "text": "OF S. Paul's first coming to Ephesus, and short abode there, we read Act. 18. And immediately Act. 19. of his returning thither according to his promise, what time he abode there three months, speaking to the Jews in the Synagogue. Act. 19. v. 8. and afterward apart from them (because they were obstinate) two years in a certain school, so that all that dwelt in Asia, heard the word of our Lord, Jews and Gentiles. Act. 19. v. 10. The whole time himself calleth three years, in his exhortation at Miletum to the Clergy of Ephesus. Act. 20. v. 31.\nAfter all this he writeth this Epistle unto them from Rome (as it is said) being then prisoner and in chains: and that as it seemeth, not the first time of his being in bonds there, whereof we read Act. 28: but the second time, whereof we read in the Ecclesiastical Stories afterward: because he saith in this Epistle c. 6. v. 21. Tychicus will certify you of all things, whom I have sent to you. Of whom again in the 2. to Tim. c. 4. v. 12. he saith: Tychicus I have sent to Ephesus. And the said 2. Epistle to Timothee (no doubt) was written very little before his death: for in it thus he saith: I am even now to be sacrificed, & the time of my resolution is at hand. 2. Tim. 4, 6.\n\nIn the three first chapters, he commendeth unto them the grace of God, in calling of the Gentiles no less than the Jews, and making one blessed Church of both. Wherein his intention is to move them to persevere (for otherwise they should be passing ungrateful) and specially not to be moved with his trouble, who was their Apostle: knowing (belike) that it would be a great tentation unto them, if they should hear soon after, that he were executed: therefore also arming them in the end of the Epistle, as it were in complete harness.\n\nIn the other three chapters he exhorteth them to good life, in all points, and all states, as it becometh Christians: and afore all other things, that they be most studious to continue in the unity of the Church, and obedience of the pastors thereof, whom Christ hath given to continue and to be our stay against all Heretics, from his Ascension, even to the full building up of his Church in the end of the world.",
+      "text": "OF S. Paul's first coming to Ephesus, and short abode there, we read Act. 18. And immediately Act. 19. of his returning thither according to his promise, what time he abode there three months, speaking to the Jews in the Synagogue. Act. 19. v. 8. and afterward apart from them (because they were obstinate) two years in a certain school, so that all that dwelt in Asia, heard the word of our Lord, Jews and Gentiles. Act. 19. v. 10. The whole time himself calleth three years, in his exhortation at Miletum to the Clergy of Ephesus. Act. 20. v. 31.\nAfter all this he writeth this Epistle unto them from Rome (as it is said) being then prisoner and in chains: and that as it seemeth, not the first time of his being in bonds there, whereof we read Act. 28: but the second time, whereof we read in the Ecclesiastical Stories afterward: because he saith in this Epistle c. 6. v. 21. Tychicus will certify you of all things, whom I have sent to you. Of whom again in the 2. to Tim. c. 4. v. 12. he saith: Tychicus I have sent to Ephesus. And the said 2. Epistle to Timothee (no doubt) was written very little before his death: for in it thus he saith: I am even now to be sacrificed, and the time of my resolution is at hand. 2. Tim. 4, 6.\n\nIn the three first chapters, he commendeth unto them the grace of God, in calling of the Gentiles no less than the Jews, and making one blessed Church of both. Wherein his intention is to move them to persevere (for otherwise they should be passing ungrateful) and specially not to be moved with his trouble, who was their Apostle: knowing (belike) that it would be a great tentation unto them, if they should hear soon after, that he were executed: therefore also arming them in the end of the Epistle, as it were in complete harness.\n\nIn the other three chapters he exhorteth them to good life, in all points, and all states, as it becometh Christians: and afore all other things, that they be most studious to continue in the unity of the Church, and obedience of the pastors thereof, whom Christ hath given to continue and to be our stay against all Heretics, from his Ascension, even to the full building up of his Church in the end of the world.",
       "default": true,
       "notes": [
         {
           "marker": "◦",
-          "text": "Eph. 3. v. 1. & 4. v. 1. Eph. 6. v. 20."
+          "text": "Eph. 3. v. 1. and 4. v. 1. Eph. 6. v. 20."
         },
         {
           "marker": "◦",
@@ -26,7 +26,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "Paul an Apostle of Jesus Christ by the will of God: to all the saints that are at Ephesus; & to the faithful in Christ Jesus."
+          "text": "Paul an Apostle of Jesus Christ by the will of God: to all the saints that are at Ephesus; and to the faithful in Christ Jesus."
         },
         {
           "verse": 2,
@@ -57,7 +57,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ἐχαρίτωσεν.",
+              "text": "ἐχαρίτωσεν.",
               "kind": "word"
             }
           ]
@@ -76,11 +76,11 @@
         },
         {
           "verse": 10,
-          "text": "in the dispensation of the fullness of times, to perfit all things in Christ, that are in heaven and in earth, in him.",
+          "text": "in the dispensation of the fullness of times, to perfect all things in Christ, that are in heaven and in earth, in him.",
           "notes": [
             {
               "label": "1",
-              "text": "c ἀνακεφαλαιώσασθαι.",
+              "text": "ἀνακεφαλαιώσασθαι.",
               "kind": "word"
             }
           ]
@@ -99,7 +99,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Some refer this to the grace of Baptism: but to many learned it seemeth that the Apostle alludeth to the giving of the Holy Ghost in the Sacrament of Confirmation, by signing the baptized with the sign of the Cross & holy Chrism. For that was the use in the Apostles' time, as elsewhere we have proved. Annot. Act. 8.",
+              "text": "Some refer this to the grace of Baptism: but to many learned it seemeth that the Apostle alludeth to the giving of the Holy Ghost in the Sacrament of Confirmation, by signing the baptized with the sign of the Cross and holy Chrism. For that was the use in the Apostles' time, as elsewhere we have proved. Annot. Act. 8.",
               "kind": "gloss"
             }
           ]
@@ -134,7 +134,7 @@
         },
         {
           "verse": 21,
-          "text": "above all Principality & Potestate & Power, and Domination, & every name that is named not only in this world, but also in that to come.",
+          "text": "above all Principality and Potestate and Power, and Domination, and every name that is named not only in this world, but also in that to come.",
           "has_annotation": true
         },
         {
@@ -195,7 +195,7 @@
         },
         {
           "verse": 7,
-          "text": "that he might shew in the worlds succeeding, the aboundant riches of his grace, in bounty upon us in Christ Jesus."
+          "text": "that he might shew in the worlds succeeding, the abundant riches of his grace, in bounty upon us in Christ Jesus."
         },
         {
           "verse": 8,
@@ -208,7 +208,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "It is said, not of works, as thine, of thy self being unto thee, but as those in which God hath made, formed, and created thee. Aug. de gr. & lib. arbit. c. 8. & seq.",
+              "text": "It is said, not of works, as thine, of thy self being unto thee, but as those in which God hath made, formed, and created thee. Aug. de gr. and lib. arbit. c. 8. and seq.",
               "kind": "gloss"
             }
           ]
@@ -249,7 +249,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c ἐν δόγμασι.",
+              "text": "ἐν δόγμασι.",
               "kind": "word"
             }
           ]
@@ -284,7 +284,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c συμπολῖται.",
+              "text": "συμπολῖται.",
               "kind": "word"
             }
           ]
@@ -347,23 +347,23 @@
         },
         {
           "verse": 9,
-          "text": "& to illuminate all men what is the dispensation of the sacrament hidden from worlds in God, who created all things:",
+          "text": "And to illuminate all men what is the dispensation of the sacrament hidden from worlds in God, who created all things:",
           "notes": [
             {
               "label": "1",
-              "text": "c This is, for ever before.",
+              "text": "This is, for ever before.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c ἀπὸ τῶν αἰώνων",
+              "text": "ἀπὸ τῶν αἰώνων",
               "kind": "word"
             }
           ]
         },
         {
           "verse": 10,
-          "text": "that the manifold wisdom of God, may be notified to the Princes & Potestates in the celestials by the Church,"
+          "text": "that the manifold wisdom of God, may be notified to the Princes and Potestates in the celestials by the Church,"
         },
         {
           "verse": 11,
@@ -371,7 +371,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c that is, the eternal præfinition",
+              "text": "that is, the eternal præfinition",
               "kind": "gloss"
             }
           ]
@@ -386,7 +386,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "b The Epistle upon the 16. Sunday after Pentecost.",
+              "text": "The Epistle upon the 16. Sunday after Pentecost.",
               "kind": "lectionary"
             }
           ]
@@ -409,12 +409,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "Christ dwelleth in us by his gifts, and we be just by those his gifts remaining and resident in us, & not by Christ's proper justice only, as the Heretics affirm.",
+              "text": "Christ dwelleth in us by his gifts, and we be just by those his gifts remaining and resident in us, and not by Christ's proper justice only, as the Heretics affirm.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c Not faith only must be in us, but charity which accomplisheth all virtues.",
+              "text": "Not faith only must be in us, but charity which accomplisheth all virtues.",
               "kind": "gloss"
             }
           ]
@@ -429,7 +429,7 @@
         },
         {
           "verse": 20,
-          "text": "And to him that is able to do all things more aboundantly than we desire or understand, according to the power that worketh in us:",
+          "text": "And to him that is able to do all things more abundantly than we desire or understand, according to the power that worketh in us:",
           "cross_refs": [
             {
               "text": "Ro. 16, 25."
@@ -467,7 +467,7 @@
         },
         {
           "verse": 4,
-          "text": "One body & one spirit: as you are called in one hope of your vocation.",
+          "text": "One body and one spirit: as you are called in one hope of your vocation.",
           "cross_refs": [
             {
               "text": "Ro. 12, 4. 1. Cor. 12, 4.",
@@ -482,7 +482,7 @@
         },
         {
           "verse": 6,
-          "text": "One God and Father of all, which is over all, and by all, & in all us.",
+          "text": "One God and Father of all, which is over all, and by all, and in all us.",
           "cross_refs": [
             {
               "text": "Malac. 2, 10."
@@ -520,7 +520,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c He meaneth specially of his descending to Hell.",
+              "text": "He meaneth specially of his descending to Hell.",
               "kind": "gloss"
             }
           ]
@@ -531,7 +531,7 @@
         },
         {
           "verse": 11,
-          "text": "And he gave, some Apostles, & some Prophets, & othersome Evangelists, & othersome Pastors & Doctors,",
+          "text": "And he gave, some Apostles, and some Prophets, and othersome Evangelists, and othersome Pastors and Doctors,",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -589,7 +589,7 @@
         },
         {
           "verse": 21,
-          "text": "if yet you have heard him, & have been taught in him, (as the truth is in Jesus.)"
+          "text": "if yet you have heard him, and have been taught in him, (as the truth is in Jesus.)"
         },
         {
           "verse": 22,
@@ -613,7 +613,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Apostle teacheth us not to apprehend Christ's justice by faith only, but to be renewed in ourselves truly, & to put on us the new man formed & created in justice and holiness of truth. By the which, free will also is proved to be in us, to work with God, or to consent unto him in our sanctification.",
+              "text": "The Apostle teacheth us not to apprehend Christ's justice by faith only, but to be renewed in ourselves truly, and to put on us the new man formed and created in justice and holiness of truth. By the which, free will also is proved to be in us, to work with God, or to consent unto him in our sanctification.",
               "kind": "gloss"
             }
           ]
@@ -796,7 +796,7 @@
         },
         {
           "verse": 19,
-          "text": "speaking to yourselves in Psalms & hymns, and spiritual canticles, chanting and singing in your hearts to our Lord:"
+          "text": "speaking to yourselves in Psalms and hymns, and spiritual canticles, chanting and singing in your hearts to our Lord:"
         },
         {
           "verse": 20,
@@ -887,7 +887,7 @@
         },
         {
           "verse": 32,
-          "text": "This is a great Sacrament. But I speak in Christ & in the Church.",
+          "text": "This is a great Sacrament. But I speak in Christ and in the Church.",
           "has_annotation": true
         },
         {
@@ -895,7 +895,7 @@
           "text": "Nevertheless you also every one, let each love his wife as himself: and let the wife fear her husband."
         }
       ],
-      "summary": "He continueth his exhortation to good life, 5. assuring them against all deceivers, that no committer of mortal sin shall be saved: considering that for such sins it is that the heathen shall be damned: 8. & that Christians must rather be the light of all others. 22. Then he cometh in particular and exhorteth husbands and wives to do their duty one towards the other, by the example of Christ and his obedient and beloved spouse the Church."
+      "summary": "He continueth his exhortation to good life, 5. assuring them against all deceivers, that no committer of mortal sin shall be saved: considering that for such sins it is that the heathen shall be damned: 8. and that Christians must rather be the light of all others. 22. Then he cometh in particular and exhorteth husbands and wives to do their duty one towards the other, by the example of Christ and his obedient and beloved spouse the Church."
     },
     {
       "chapter": 6,
@@ -906,7 +906,7 @@
         },
         {
           "verse": 2,
-          "text": "Honour thy father & thy mother (which is the first commandment in the promise)",
+          "text": "Honour thy father and thy mother (which is the first commandment in the promise)",
           "cross_refs": [
             {
               "text": "Col. 3, 20. Exo. 20, 12. Deu. 5, 16."
@@ -915,11 +915,11 @@
         },
         {
           "verse": 3,
-          "text": "that it may be well with thee, & thou mayest be long lived upon the earth."
+          "text": "that it may be well with thee, and thou mayest be long lived upon the earth."
         },
         {
           "verse": 4,
-          "text": "And you fathers, provoke not your children to anger: but bring them up in the discipline & correption of our Lord."
+          "text": "And you fathers, provoke not your children to anger: but bring them up in the discipline and correption of our Lord."
         },
         {
           "verse": 5,
@@ -944,7 +944,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c God leaveth no good work unrewarded.",
+              "text": "God leaveth no good work unrewarded.",
               "kind": "gloss"
             }
           ]
@@ -960,7 +960,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "b ἀνιέντες",
+              "text": "ἀνιέντες",
               "kind": "word"
             }
           ]
@@ -982,7 +982,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c πανοπλίαν.",
+              "text": "πανοπλίαν.",
               "kind": "word"
             }
           ]
@@ -1013,7 +1013,7 @@
         },
         {
           "verse": 15,
-          "text": "& having your feet shod to the preparation of the Gospel of peace:"
+          "text": "And having your feet shod to the preparation of the Gospel of peace:"
         },
         {
           "verse": 16,

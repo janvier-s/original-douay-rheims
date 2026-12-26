@@ -57,7 +57,7 @@
         },
         {
           "verse": 5,
-          "text": "The sons of Japheth: Gomer, and Magog, & Madai, and Javan, Thubal, Mosoch, Thiras."
+          "text": "The sons of Japheth: Gomer, and Magog, and Madai, and Javan, Thubal, Mosoch, Thiras."
         },
         {
           "verse": 6,
@@ -85,7 +85,7 @@
         },
         {
           "verse": 12,
-          "text": "Phetrusim also, and Casluim: from whom came Philisthiim, & Caphthorim."
+          "text": "Phetrusim also, and Casluim: from whom came Philisthiim, and Caphthorim."
         },
         {
           "verse": 13,
@@ -97,15 +97,15 @@
         },
         {
           "verse": 15,
-          "text": "& the Heveite, & the Aracite, & the Sinite."
+          "text": "And the Heveite, and the Aracite, and the Sinite."
         },
         {
           "verse": 16,
-          "text": "The Aradium also, and the Samarite, & the Hamathite."
+          "text": "The Aradium also, and the Samarite, and the Hamathite."
         },
         {
           "verse": 17,
-          "text": "The sons of Sem: Ælam, and Assur, and Arphaxad, and Lud, and Aram, & Hus, and Hul, and Gether, and Mosoch."
+          "text": "The sons of Sem: Ælam, and Assur, and Arphaxad, and Lud, and Aram, and Hus, and Hul, and Gether, and Mosoch."
         },
         {
           "verse": 18,
@@ -117,7 +117,7 @@
         },
         {
           "verse": 20,
-          "text": "And Jectan begat Elmodad, & Saleph, and Asarmoth, and Jare,"
+          "text": "And Jectan begat Elmodad, and Saleph, and Asarmoth, and Jare,"
         },
         {
           "verse": 21,
@@ -133,7 +133,14 @@
         },
         {
           "verse": 24,
-          "text": "Sem, Arphaxad, Sale,"
+          "text": "Sem, Arphaxad, Sale,",
+          "notes": [
+            {
+              "label": "b",
+              "text": "As before the right line of Adam to Noe, so here from his son Sem to Abram.",
+              "kind": "gloss"
+            }
+          ]
         },
         {
           "verse": 25,
@@ -148,8 +155,8 @@
           "text": "Abram, this is Abraham.",
           "notes": [
             {
-              "label": "b",
-              "text": "As before the right line of Adam to Noe, so here from his son Sem to Abram. For mystery sake God changed his name to Abraham. Gen. 17.",
+              "label": "c",
+              "text": "For mystery sake God changed his name to Abraham. Gen. 17.",
               "kind": "gloss"
             }
           ]
@@ -291,7 +298,7 @@
         },
         {
           "verse": 3,
-          "text": "The sons of Juda: Her, Onan, and Sela, these three were born to him of the Chananite the daughter of Sue. And Her the firstbegotten of Juda, was evil before our Lord, & he slew him."
+          "text": "The sons of Juda: Her, Onan, and Sela, these three were born to him of the Chananite the daughter of Sue. And Her the firstbegotten of Juda, was evil before our Lord, and he slew him."
         },
         {
           "verse": 4,
@@ -303,7 +310,7 @@
         },
         {
           "verse": 6,
-          "text": "The sons also of Zara: Zamri, & Ethan, and Eman, Chalcal also, and Dara, together five."
+          "text": "The sons also of Zara: Zamri, and Ethan, and Eman, Chalcal also, and Dara, together five."
         },
         {
           "verse": 7,
@@ -322,11 +329,11 @@
         },
         {
           "verse": 9,
-          "text": "And the sons of Hesron that were born to him: Jerameel, & Ram, & Calubi."
+          "text": "And the sons of Hesron that were born to him: Jerameel, and Ram, and Calubi."
         },
         {
           "verse": 10,
-          "text": "Moreover Ram begat Aminadab, & Aminadab begat Nahasson, the Prince of the children of Juda."
+          "text": "Moreover Ram begat Aminadab, and Aminadab begat Nahasson, the Prince of the children of Juda."
         },
         {
           "verse": 11,
@@ -350,7 +357,7 @@
         },
         {
           "verse": 16,
-          "text": "Whose sisters were Sarvia, & Abigail. The sons of Sarvia: Abisai, Joab, and Asael, three."
+          "text": "Whose sisters were Sarvia, and Abigail. The sons of Sarvia: Abisai, Joab, and Asael, three."
         },
         {
           "verse": 17,
@@ -377,7 +384,7 @@
         },
         {
           "verse": 21,
-          "text": "After these things Hesron went in to the daughter of Machir the father of Galaad, & took her, when he was threescore years old: who bare him Segub."
+          "text": "After these things Hesron went in to the daughter of Machir the father of Galaad, and took her, when he was threescore years old: who bare him Segub."
         },
         {
           "verse": 22,
@@ -389,7 +396,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "By sons, as often elsewhere, are understood nephews & other offspring.",
+              "text": "By sons, as often elsewhere, are understood nephews and other offspring.",
               "kind": "gloss"
             }
           ]
@@ -412,11 +419,11 @@
         },
         {
           "verse": 28,
-          "text": "And Onam had sons Semei, & Jada. And the sons of Semei: Nadab, and Abisur:"
+          "text": "And Onam had sons Semei, and Jada. And the sons of Semei: Nadab, and Abisur:"
         },
         {
           "verse": 29,
-          "text": "But the name of Abisur's wife, was Abihail, who bare him Ahobban, & Molid."
+          "text": "But the name of Abisur's wife, was Abihail, who bare him Ahobban, and Molid."
         },
         {
           "verse": 30,
@@ -468,7 +475,7 @@
         },
         {
           "verse": 42,
-          "text": "And the sons of Caleb the brother of Jerameel: Mesa his firstbegotten, he is the father of Ziph: & the sons of Maresa the father of Hebron."
+          "text": "And the sons of Caleb the brother of Jerameel: Mesa his firstbegotten, he is the father of Ziph: and the sons of Maresa the father of Hebron."
         },
         {
           "verse": 43,
@@ -537,7 +544,79 @@
           "text": "The kindreds also of the scribes dwelling in Jabes, singing and sounding, and abiding in tabernacles. These are the Cineites, which came from Heat of the father of the house of Rechab."
         }
       ],
-      "summary": "The names of Israel's twelve sons. 3: The genealogy of Juda, first in the right line to David, the seventh son of Isai: 16. then other genealogies of the same Juda."
+      "summary": "The names of Israel's twelve sons. 3: The genealogy of Juda, first in the right line to David, the seventh son of Isai: 16. then other genealogies of the same Juda.",
+      "articles": [
+        {
+          "title": "ANNOTATIONS.",
+          "text": "Because in divers holy Scriptures, and especially in these books of Paralipomenon, many difficulties occur concerning divers persons, and places; as also differences of numbers, and times; in reconciling whereof the holy Fathers and Doctors have much laboured, making sometimes large commentaries to satisfy themselves, and other diligent searchers of the truth, and to remove the obloquies of detractors from the authority of holy Scripture, whose learned explications of such obscurities if we should cite, it would be over long, and contrary to our purpose of brief Annotations; here once for often, we will present to the vulgar reader, certain clear and ordinary rules, by which the learned Divines do reconcile such apparent contradictions.\nFirst, it is evident by sundry examples, that many persons, places; and some other things had divers names, and so are sometimes called by one name, sometimes by another. Secondly (which is more common) many were called by the same names, and so must be distinguished by the differences of times, places, qualities, or other circumstances. Thirdly, in genealogies and other histories, children are not always called the sons, or daughters of their natural parents, but sometimes of legal fathers; and sometimes also of those that adopted them for their children; and sometimes of their grandfathers, or former progenitors. Fourthly, sometime for mystery sake, another number is expressed, being true in the mystical sense, differing from the precise number according to the history. As in the genealogy of Christ the Evangelist counteth thrice fourteen generations from Abraham to our Saviour, differing from the history of the old Testament. Fifthly, even in the history itself, sometimes holy Scripture counteth only the greater numbers, omitting the lesser, and in some other addeth also the odd numbers, Sixthly, the Scriptures speak often by tropes, as mentioning part for the whole, or the whole for the part; so by the figure Synecdoche, Christ is said to have been three days dead, that is, one whole day and part of other two. And some king living or reigning so many years and part of another, and his successor reigning the other part, each part is counted to each of them for a whole year, and so a year is added, more than is in the precise number. Seventhly, sometimes the sons reigned together with their fathers, as Joathan reigned his father Ozias yet living (4 Kings 15.) and so both their reigns are sometimes counted, sometimes their several years, as every one reigned alone. Eighthly. the times of vacancies, in the government of the Judges, reigns of kings, and the like, are sometimes omitted in calculation, sometimes adjoined to the predecessor, or successor. Ninthly, sometimes the holy Scripture mentioneth the only time that one lived or reigned well. as it were blotting out the rest with oblivion. So Saul is said to have reigned two years (1 Kings 13.) Who well and evil reigned much longer. Tenthly, by error in writing, words, names, and especially numbers may easily be changed, and cannot easily be corrected. By these or other like means, all the holy Scriptures may be defended, though none ought to presume by his private spirit, to understand and expound all Scriptures; which are hard not only by reason of their profound sense, surpassing man's natural capacity, but also for that in outward appearance, sometimes there seem to be contradictions; but indeed neither are, nor can be uttered by the Holy Ghost, the Spirit of truth, Inditer of the whole sacred Bible. And therefore we must rely upon God's Spirit, speaking in his spouse the Church, commended unto us by those Scriptures, whereof we are sufficiently assured.",
+          "notes": [
+            {
+              "marker": 1,
+              "text": "Differences of names, numbers, and times, found in holy scriptures, make them hard to be understood."
+            },
+            {
+              "marker": 2,
+              "text": "Divers means to reconcile seeming contradictions in holy scriptures."
+            },
+            {
+              "marker": 3,
+              "text": "1."
+            },
+            {
+              "marker": 4,
+              "text": "2."
+            },
+            {
+              "marker": 5,
+              "text": "Luke 3."
+            },
+            {
+              "marker": 6,
+              "text": "3."
+            },
+            {
+              "marker": 7,
+              "text": "4."
+            },
+            {
+              "marker": 8,
+              "text": "Matt. 1."
+            },
+            {
+              "marker": 9,
+              "text": "5."
+            },
+            {
+              "marker": 10,
+              "text": "6."
+            },
+            {
+              "marker": 11,
+              "text": "7."
+            },
+            {
+              "marker": 12,
+              "text": "8."
+            },
+            {
+              "marker": 13,
+              "text": "9."
+            },
+            {
+              "marker": 14,
+              "text": "10."
+            },
+            {
+              "marker": 15,
+              "text": "Not private but public spirit of the Church expounder of holy scripture."
+            },
+            {
+              "marker": 16,
+              "text": "2 Peter 1:20."
+            }
+          ]
+        }
+      ]
     },
     {
       "chapter": 3,
@@ -604,7 +683,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "S. Matthew omitteth this Joakim, and counteth Jechonias as the son of Josias. The same Jechonias was also otherwise called Joachin, 4. Reg. 24. v. 6. & 25. v. 27. S. Hierom. li. 1. in Matth.",
+              "text": "S. Matthew omitteth this Joakim, and counteth Jechonias as the son of Josias. The same Jechonias was also otherwise called Joachin, 4. Reg. 24. v. 6. and 25. v. 27. S. Hierom. li. 1. in Matth.",
               "kind": "gloss"
             }
           ]
@@ -635,7 +714,7 @@
         },
         {
           "verse": 22,
-          "text": "The son of Sechenias: Semeia, whose sons were Hattus, and Jegaal, and Baria, and Naaria, & Saphat, six in number.",
+          "text": "The son of Sechenias: Semeia, whose sons were Hattus, and Jegaal, and Baria, and Naaria, and Saphat, six in number.",
           "notes": [
             {
               "label": "b",
@@ -650,7 +729,7 @@
         },
         {
           "verse": 24,
-          "text": "The sons of Elioenai, Oduia, and Eliasub, & Pheleia, and Accub, and Johanan, and Dalaia, and Anani, seven."
+          "text": "The sons of Elioenai, Oduia, and Eliasub, and Pheleia, and Accub, and Johanan, and Dalaia, and Anani, seven."
         }
       ],
       "summary": "The sons of king David. 10. the line of the kings of Juda from Salomon to Josias. 15. With diverse generations of the same Josias."
@@ -680,7 +759,7 @@
         },
         {
           "verse": 6,
-          "text": "And Naara bare him Oozam, and Hepher, and Themani, & Ahasthari. These are the sons of Naara."
+          "text": "And Naara bare him Oozam, and Hepher, and Themani, and Ahasthari. These are the sons of Naara."
         },
         {
           "verse": 7,
@@ -692,7 +771,7 @@
         },
         {
           "verse": 9,
-          "text": "And Jabes was honorable above his brethren, and his mother called his name Jabes, saying: Because I bare him in sorrow."
+          "text": "And Jabes was honourable above his brethren, and his mother called his name Jabes, saying: Because I bare him in sorrow."
         },
         {
           "verse": 10,
@@ -700,7 +779,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "In joining a vow to his prayer he imitated holy Jacob. Gen. 28. And they both desired temporal things for the better serving of God, & advancing his glory; especially that they might be assisted with grace not to yield to tentations, nor sin of malice.",
+              "text": "In joining a vow to his prayer he imitated holy Jacob. Gen. 28. And they both desired temporal things for the better serving of God, and advancing his glory; especially that they might be assisted with grace not to yield to tentations, nor sin of malice.",
               "kind": "gloss"
             }
           ]
@@ -730,7 +809,7 @@
         },
         {
           "verse": 15,
-          "text": "And the sons of Caleb the son of Jephone, Hir, & Ela, and Naham. The sons also of Ela: Cenez."
+          "text": "And the sons of Caleb the son of Jephone, Hir, and Ela, and Naham. The sons also of Ela: Cenez."
         },
         {
           "verse": 16,
@@ -758,7 +837,7 @@
         },
         {
           "verse": 22,
-          "text": "And he that made the Sun to stand, and the men of Lying, and Secure, and Burning, which were Princes in Moab, & which returned into Lahem. And these are old words."
+          "text": "And he that made the Sun to stand, and the men of Lying, and Secure, and Burning, which were Princes in Moab, and which returned into Lahem. And these are old words."
         },
         {
           "verse": 23,
@@ -798,7 +877,7 @@
         },
         {
           "verse": 32,
-          "text": "Their towns also: Etam, & Æn, Rhemmon, and Thochen, and Asan, five cities."
+          "text": "Their towns also: Etam, and Æn, Rhemmon, and Thochen, and Asan, five cities."
         },
         {
           "verse": 33,
@@ -810,11 +889,11 @@
         },
         {
           "verse": 35,
-          "text": "and Joel, & Jehu the son of Josabia, the son of Saraia, the son of Asiel."
+          "text": "and Joel, and Jehu the son of Josabia, the son of Saraia, the son of Asiel."
         },
         {
           "verse": 36,
-          "text": "and Elioenai, & Jacoba, & Isuhaia, & Asaia, & Adiel, and Ismiel, & Banaia,"
+          "text": "and Elioenai, and Jacoba, and Isuhaia, and Asaia, and Adiel, and Ismiel, and Banaia,"
         },
         {
           "verse": 37,
@@ -834,7 +913,7 @@
         },
         {
           "verse": 41,
-          "text": "These therefore, whom before we described by name, came in the days of Ezechias the king of Juda: and they stroke their tabernacles, and the inhabitants that were found there, & clean destroyed them until this present day: and they dwelt for them, because they found there most fat pastures."
+          "text": "These therefore, whom before we described by name, came in the days of Ezechias the king of Juda: and they stroke their tabernacles, and the inhabitants that were found there, and clean destroyed them until this present day: and they dwelt for them, because they found there most fat pastures."
         },
         {
           "verse": 42,
@@ -903,11 +982,11 @@
         },
         {
           "verse": 12,
-          "text": "Johel the head, and Sapham the second: and Janai, & Saphat in Basan."
+          "text": "Johel the head, and Sapham the second: and Janai, and Saphat in Basan."
         },
         {
           "verse": 13,
-          "text": "And their brethren according to the houses of their kindreds, Michael, and Mosollam, and Sebe, and Jorai, and Jacan, and Zie, & Heber, seven."
+          "text": "And their brethren according to the houses of their kindreds, Michael, and Mosollam, and Sebe, and Jorai, and Jacan, and Zie, and Heber, seven."
         },
         {
           "verse": 14,
@@ -927,7 +1006,7 @@
         },
         {
           "verse": 18,
-          "text": "The children of Ruben, and of Gad, and the half tribe of Manasses, men of war, carrying shields, and swords, and bending the bow, and taught to battles, four and forty thousand and seven hundred threescore going forth to fight."
+          "text": "The children of Ruben, and of Gad, and of half the tribe of Manasses, men of war, carrying shields, and swords, and bending the bow, and taught to battles, four and forty thousand and seven hundred threescore going forth to fight."
         },
         {
           "verse": 19,
@@ -954,11 +1033,11 @@
         },
         {
           "verse": 23,
-          "text": "Also the children of the half tribe of Manasses possessed the land, from the coasts of Basan unto Baal, Hermon, and Sanir, & mount Hermon, for the number was great."
+          "text": "Also the children of the half tribe of Manasses possessed the land, from the coasts of Basan unto Baal, Hermon, and Sanir, and mount Hermon, for the number was great."
         },
         {
           "verse": 24,
-          "text": "And these were the Princes of the house of their kindred, Epher, & Jesi, and Eliel, & Esriel, and Jeremia, and Odoia, and Jediel, most valiant men and mighty, & renowned Princes in their families."
+          "text": "And these were the Princes of the house of their kindred, Epher, and Jesi, and Eliel, and Esriel, and Jeremia, and Odoia, and Jediel, most valiant men and mighty, and renowned Princes in their families."
         },
         {
           "verse": 25,
@@ -1043,7 +1122,7 @@
         },
         {
           "verse": 14,
-          "text": "Azarias begat Saraias, & Saraias begat Josedec."
+          "text": "Azarias begat Saraias, and Saraias begat Josedec."
         },
         {
           "verse": 15,
@@ -1091,7 +1170,7 @@
         },
         {
           "verse": 26,
-          "text": "& Elcana: The sons of Elcana: Sophai his son, Nahath his son,"
+          "text": "And Elcana: The sons of Elcana: Sophai his son, Nahath his son,"
         },
         {
           "verse": 27,
@@ -1115,7 +1194,7 @@
         },
         {
           "verse": 32,
-          "text": "& they ministered before the tabernacle of testimony, singing, until Salomon built the house of our Lord in Jerusalem: & they stood according to their order in the ministry."
+          "text": "And they ministered before the tabernacle of testimony, singing, until Salomon built the house of our Lord in Jerusalem: and they stood according to their order in the ministry."
         },
         {
           "verse": 33,
@@ -1183,7 +1262,7 @@
         },
         {
           "verse": 49,
-          "text": "But Aaron, and his sons burnt incense upon the altar of holocaust, and upon the altar of incense, for every work of Sancta Sanctorum: and to pray for Israel according to all things, which Moyses the servant of God commanded."
+          "text": "But Aaron, and his sons burnt incense upon the altar of holocaust, and upon the altar of incense, for every work of Sancta Sanctorum: and to pray for Israel according to all things, which Moyses the servant of God had commanded."
         },
         {
           "verse": 50,
@@ -1203,7 +1282,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "In Sadoc. (3. Reg. 2.) the high Priesthood was reduced to the line of Eleazar which by God's ordinance was translated to Heli of Ithamar's line: but still continued in the line of Aaron. The rest of Sadoch's line by Achimaas &c. to Josedech in the captivity appeareth before, v. 9. ad 15.",
+              "text": "In Sadoc. (3. Reg. 2.) the high Priesthood was reduced to the line of Eleazar which by God's ordinance was translated to Heli of Ithamar's line: but still continued in the line of Aaron. The rest of Sadoch's line by Achimaas etc. to Josedech in the captivity appeareth before, v. 9. ad 15.",
               "kind": "gloss"
             }
           ]
@@ -1230,7 +1309,7 @@
         },
         {
           "verse": 59,
-          "text": "Asan also and Bethsemes, & their suburbs."
+          "text": "Asan also and Bethsemes, and their suburbs."
         },
         {
           "verse": 60,
@@ -1246,7 +1325,7 @@
         },
         {
           "verse": 63,
-          "text": "And to the sons of Merari by their kindreds of the tribe of Ruben, and of the tribe of Gad, & of the tribe of Zabulon, they gave by lot twelve cities."
+          "text": "And to the sons of Merari by their kindreds of the tribe of Ruben, and of the tribe of Gad, and of the tribe of Zabulon, they gave by lot twelve cities."
         },
         {
           "verse": 64,
@@ -1254,11 +1333,11 @@
         },
         {
           "verse": 65,
-          "text": "and they gave by lot, of the tribe of the children of Juda, and of the tribe of the children of Simeon, & of the tribe of the children of Benjamin, these cities, which they called by their names,"
+          "text": "and they gave by lot, of the tribe of the children of Juda, and of the tribe of the children of Simeon, and of the tribe of the children of Benjamin, these cities, which they called by their names,"
         },
         {
           "verse": 66,
-          "text": "and to them, that were of the kindred of the sons of Caath, & the cities in their borders were of the tribe of Ephraim."
+          "text": "and to them, that were of the kindred of the sons of Caath, and the cities in their borders were of the tribe of Ephraim."
         },
         {
           "verse": 67,
@@ -1266,7 +1345,7 @@
         },
         {
           "verse": 68,
-          "text": "Jecmaan also with the suburbs thereof, & Bethhoron in like manner,"
+          "text": "Jecmaan also with the suburbs thereof, and Bethhoron in like manner,"
         },
         {
           "verse": 69,
@@ -1274,19 +1353,19 @@
         },
         {
           "verse": 70,
-          "text": "Moreover of the half tribe of Manasses Aner & the suburbs thereof, Balaam & the suburbs thereof: to wit, to them, which were left of the kindred of the sons of Caath."
+          "text": "Moreover of the half tribe of Manasses Aner and the suburbs thereof, Balaam and the suburbs thereof: to wit, to them, which were left of the kindred of the sons of Caath."
         },
         {
           "verse": 71,
-          "text": "And to the sons of Gersom of the kindred of the half tribe of Manasses, Gaulon in Basan, & the suburbs thereof, & Astaroth with the suburbs thereof."
+          "text": "And to the sons of Gersom of the kindred of the half tribe of Manasses, Gaulon in Basan, and the suburbs thereof, and Astaroth with the suburbs thereof."
         },
         {
           "verse": 72,
-          "text": "Of the tribe of Issachar, Cedes & the suburbs thereof, & Dabereth with the suburbs thereof,"
+          "text": "Of the tribe of Issachar, Cedes and the suburbs thereof, and Dabereth with the suburbs thereof,"
         },
         {
           "verse": 73,
-          "text": "Ramoth also & the suburbs thereof, & Anem with the suburbs thereof."
+          "text": "Ramoth also and the suburbs thereof, and Anem with the suburbs thereof."
         },
         {
           "verse": 74,
@@ -1294,7 +1373,7 @@
         },
         {
           "verse": 75,
-          "text": "Hucac also and the suburbs thereof, & Rohob with the suburbs thereof."
+          "text": "Hucac also and the suburbs thereof, and Rohob with the suburbs thereof."
         },
         {
           "verse": 76,
@@ -1328,7 +1407,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "Moreover the sons of Issachar: Thola, and Phua, Jasub & Simeron, four,"
+          "text": "Moreover the sons of Issachar: Thola, and Phua, Jasub and Simeron, four,"
         },
         {
           "verse": 2,
@@ -1352,7 +1431,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Gen. 46. this third son is called Asbel: & seven more are there recited. And so in the rest is much difference: but all may be reconciled by such rules as are noted. chap. 1.",
+              "text": "Gen. 46. this third son is called Asbel: and seven more are there recited. And so in the rest is much difference: but all may be reconciled by such rules as are noted. chap. 1.",
               "kind": "gloss"
             }
           ]
@@ -1375,11 +1454,11 @@
         },
         {
           "verse": 11,
-          "text": "All these the sons of Jadihel, Princes of their kindreds, most valiant men, seventeen thousand, & two hundred going forth to battle."
+          "text": "All these the sons of Jadihel, Princes of their kindreds, most valiant men, seventeen thousand, and two hundred going forth to battle."
         },
         {
           "verse": 12,
-          "text": "Sepham also, & Hapham, the sons of Hir: and Hasim the sons of Aher."
+          "text": "Sepham also, and Hapham, the sons of Hir: and Hasim the sons of Aher."
         },
         {
           "verse": 13,
@@ -1387,11 +1466,11 @@
         },
         {
           "verse": 14,
-          "text": "Moreover the son of Manasses, Ezriel: & his concubine the Syrian bare Machir the father of Galaad."
+          "text": "Moreover the son of Manasses, Ezriel: and his concubine the Syrian bare Machir the father of Galaad."
         },
         {
           "verse": 15,
-          "text": "And Machir took wives for his sons Happhim, & Saphan: & he had a sister named Maacha: the name of the second Salphaad, and to Salphaad were born daughters."
+          "text": "And Machir took wives for his sons Happhim, and Saphan: and he had a sister named Maacha: the name of the second Salphaad, and to Salphaad were born daughters."
         },
         {
           "verse": 16,
@@ -1403,7 +1482,7 @@
         },
         {
           "verse": 18,
-          "text": "And his sister Queen bare Goodlieman, & Abiezer, & Mohola.",
+          "text": "And his sister Queen bare Goodlieman, and Abiezer, and Mohola.",
           "notes": [
             {
               "label": "b",
@@ -1419,7 +1498,7 @@
         },
         {
           "verse": 19,
-          "text": "And the sons of Semida were, Ahin, & Sechem, and Leci, & Anion."
+          "text": "And the sons of Semida were, Ahin, and Sechem, and Leci, and Anion."
         },
         {
           "verse": 20,
@@ -1459,7 +1538,7 @@
         },
         {
           "verse": 29,
-          "text": "Also near the children of Manasses Bethsan & her daughters, Thanach and her daughters, Mageddo and her daughters: Dor & her daughters. In these dwelt the children of Joseph, the son of Israel."
+          "text": "Also near the children of Manasses Bethsan and her daughters, Thanach and her daughters, Mageddo and her daughters: Dor and her daughters. In these dwelt the children of Joseph, the son of Israel."
         },
         {
           "verse": 30,
@@ -1467,15 +1546,15 @@
         },
         {
           "verse": 31,
-          "text": "And the sons of Baria: Heber, & Melchiel: he is the father of Barsaith."
+          "text": "And the sons of Baria: Heber, and Melchiel: he is the father of Barsaith."
         },
         {
           "verse": 32,
-          "text": "And Heber begat Jephlat, & Somer, and Hotham, & Suaa their sister."
+          "text": "And Heber begat Jephlat, and Somer, and Hotham, and Suaa their sister."
         },
         {
           "verse": 33,
-          "text": "The sons of Jephlat: Phosech, & Chamaal, and Asoth: these be the sons of Jephlat."
+          "text": "The sons of Jephlat: Phosech, and Chamaal, and Asoth: these be the sons of Jephlat."
         },
         {
           "verse": 34,
@@ -1491,7 +1570,7 @@
         },
         {
           "verse": 37,
-          "text": "Bosor, and Hod, & Samma, Salusa, & Jethran, & Bera."
+          "text": "Bosor, and Hod, and Samma, Salusa, and Jethran, and Bera."
         },
         {
           "verse": 38,
@@ -1565,7 +1644,7 @@
         },
         {
           "verse": 14,
-          "text": "And Ahio, & Sesac, and Jerimoth,"
+          "text": "And Ahio, and Sesac, and Jerimoth,"
         },
         {
           "verse": 15,
@@ -1573,7 +1652,7 @@
         },
         {
           "verse": 16,
-          "text": "Michael also, and Jespha, & Joha the sons of Baria."
+          "text": "Michael also, and Jespha, and Joha the sons of Baria."
         },
         {
           "verse": 17,
@@ -1679,7 +1758,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "All Israel therefore was numbered: and the sum of them was written in the Book of the kings of Israel & Juda and they were transported into Babylon for their sin.",
+          "text": "All Israel therefore was numbered: and the sum of them was written in the Book of the kings of Israel and Juda and they were transported into Babylon for their sin.",
           "notes": [
             {
               "label": "a",
@@ -1778,15 +1857,15 @@
         },
         {
           "verse": 24,
-          "text": "By the four winds were the porters: that is to say, toward the East, and toward the West, & toward the North, & toward the South."
+          "text": "By the four winds were the porters: that is to say, toward the East, and toward the West, and toward the North, and toward the South."
         },
         {
           "verse": 25,
-          "text": "And their brethren dwelt in villages, & came upon their Sabbaths from time to time."
+          "text": "And their brethren dwelt in villages, and came upon their Sabbaths from time to time."
         },
         {
           "verse": 26,
-          "text": "To these four Levites was committed all the number of porters, & they were over the chambers, and treasures of the house of our Lord."
+          "text": "To these four Levites was committed all the number of porters, and they were over the chambers, and treasures of the house of our Lord."
         },
         {
           "verse": 27,
@@ -1842,15 +1921,15 @@
         },
         {
           "verse": 40,
-          "text": "And the son of Jonathas, Meribbaal: & Meribbaal begat Micha."
+          "text": "And the son of Jonathas, Meribbaal: and Meribbaal begat Micha."
         },
         {
           "verse": 41,
-          "text": "Moreover the sons of Micha, Phithon, & Melech, & Tharaa, and Ahaz."
+          "text": "Moreover the sons of Micha, Phithon, and Melech, and Tharaa, and Ahaz."
         },
         {
           "verse": 42,
-          "text": "And Ahaz begat Jara, & Jara begat Alamath, & Azmoth, & Zamri. And Zamri begat Mosa."
+          "text": "And Ahaz begat Jara, and Jara begat Alamath, and Azmoth, and Zamri. And Zamri begat Mosa."
         },
         {
           "verse": 43,
@@ -1907,11 +1986,11 @@
         },
         {
           "verse": 9,
-          "text": "And when they had spoiled him, and cut off his head, and stripped him of his armour, they sent into their land, that it should be carried about, & should be shewed in the temples of the idols, and to the people:"
+          "text": "And when they had spoiled him, and cut off his head, and stripped him of his armour, they sent into their land, that it should be carried about, and should be shewed in the temples of the idols, and to the people:"
         },
         {
           "verse": 10,
-          "text": "& his armour they dedicated in the temple of their god, and the head they nailed up in the temple of Dagon."
+          "text": "And his armour they dedicated in the temple of their god, and the head they nailed up in the temple of Dagon."
         },
         {
           "verse": 11,
@@ -1919,7 +1998,7 @@
         },
         {
           "verse": 12,
-          "text": "every one of the valiant men arose, and took the bodies of Saul and of his sons, and brought them into Jabes, & buried their bones under an oak, that was in Jabes, and they fasted seven days."
+          "text": "every one of the valiant men arose, and took the bodies of Saul and of his sons, and brought them into Jabes, and buried their bones under an oak, that was in Jabes, and they fasted seven days."
         },
         {
           "verse": 13,
@@ -1971,7 +2050,7 @@
         },
         {
           "verse": 6,
-          "text": "& he said: Every one that shall among the first strike the Jebusite, shall be the Prince & chief captain. Joab therefore the son of Sarvia went up first, and was made the Prince."
+          "text": "And he said: Every one that shall among the first strike the Jebusite, shall be the Prince and chief captain. Joab therefore the son of Sarvia went up first, and was made the Prince."
         },
         {
           "verse": 7,
@@ -2019,7 +2098,7 @@
         },
         {
           "verse": 18,
-          "text": "These three therefore went forward through the midst of the camp of the Philisthimes, and drew water of the cistern of Bethlehem, which was in the gate, & brought it to David to drink: who would not, but rather offered it to our Lord,"
+          "text": "These three therefore went forward through the midst of the camp of the Philisthimes, and drew water of the cistern of Bethlehem, which was in the gate, and brought it to David to drink: who would not, but rather offered it to our Lord,"
         },
         {
           "verse": 19,
@@ -2035,7 +2114,7 @@
         },
         {
           "verse": 22,
-          "text": "Banaias the son of Joiada a most valiant man, of Cabseel: who had done many facts, he stroke the two Ariel of Moab: & he went down, and slew the lion in the midst of the cistern in the time of snow.",
+          "text": "Banaias the son of Joiada a most valiant man, of Cabseel: who had done many facts, he stroke the two Ariel of Moab: and he went down, and slew the lion in the midst of the cistern in the time of snow.",
           "notes": [
             {
               "label": "a",
@@ -2152,7 +2231,7 @@
         },
         {
           "verse": 2,
-          "text": "drawing the bow, & hurling with both hands stones in slings, & shooting arrows directly: of the brethren of Saul of Benjamin."
+          "text": "drawing the bow, and hurling with both hands stones in slings, and shooting arrows directly: of the brethren of Saul of Benjamin."
         },
         {
           "verse": 3,
@@ -2160,11 +2239,11 @@
         },
         {
           "verse": 4,
-          "text": "Samaias also a Gabaonite the most valiant amongst the thirty and above the thirty. Jeremias, and Jeheziel, and Johanan, & Jezabad a Gaderothite."
+          "text": "Samaias also a Gabaonite the most valiant amongst the thirty and above the thirty. Jeremias, and Jeheziel, and Johanan, and Jezabad a Gaderothite."
         },
         {
           "verse": 5,
-          "text": "And Eluzai, and Jerimuth, and Baalia, & Samaria, and Saphatia an Haruphite."
+          "text": "And Eluzai, and Jerimuth, and Baalia, and Samaria, and Saphatia an Haruphite."
         },
         {
           "verse": 6,
@@ -2176,7 +2255,7 @@
         },
         {
           "verse": 8,
-          "text": "Yea and of Gaddi also there fled to David, when he lay hid in the desert most valiant men, & the best warriors, holding shield and spear: their faces as the faces of a lion, & swift as the roebucks on the mountains:"
+          "text": "Yea and of Gaddi also there fled to David, when he lay hid in the desert most valiant men, and the best warriors, holding shield and spear: their faces as the faces of a lion, and swift as the roebucks on the mountains:"
         },
         {
           "verse": 9,
@@ -2200,23 +2279,23 @@
         },
         {
           "verse": 14,
-          "text": "these of the children of Gad were the Princes of his army. The meanest was captain over an hundred soldiers, & the greatest, over a thousand."
+          "text": "these of the children of Gad were the Princes of his army. The meanest was captain over an hundred soldiers, and the greatest, over a thousand."
         },
         {
           "verse": 15,
-          "text": "These are they which passed Jordan the first month, when it used to flow over his banks: & they chased away all that dwelt in the valleys toward the east quarter and the west."
+          "text": "These are they which passed Jordan the first month, when it used to flow over his banks: and they chased away all that dwelt in the valleys toward the east quarter and the west."
         },
         {
           "verse": 16,
-          "text": "And there came also of Benjamin, & of Juda to the hold, wherein David abode."
+          "text": "And there came also of Benjamin, and of Juda to the hold, wherein David abode."
         },
         {
           "verse": 17,
-          "text": "And David went out to meet them, & said: If you be come peaceably to me for to help me, my heart be joined to you, but if you lie in wait against me for my adversaries, whereas I have no iniquity in my hands, the God of our fathers see, and judge."
+          "text": "And David went out to meet them, and said: If you be come peaceably to me for to help me, my heart be joined to you, but if you lie in wait against me for my adversaries, whereas I have no iniquity in my hands, the God of our fathers see, and judge."
         },
         {
           "verse": 18,
-          "text": "But the spirit came on Amasai the Prince among thirty, & he said: We are thine, o David, & with thee, o son of Isai: peace, peace be to thee, and peace to thy helpers, for thy God helpeth thee. David therefore received them, and appointed them Princes of the band."
+          "text": "But the spirit came on Amasai the Prince among thirty, and he said: We are thine, o David, and with thee, o son of Isai: peace, peace be to thee, and peace to thy helpers, for thy God helpeth thee. David therefore received them, and appointed them Princes of the band."
         },
         {
           "verse": 19,
@@ -2224,15 +2303,15 @@
         },
         {
           "verse": 20,
-          "text": "Therefore when he returned into Siceleg, there fled to him of Manasses, Ednas, and Jozabab, and Jedihel, and Michael, and Ednas, & Jozabad, and Eliu, and Salathi, the Princes of a thousand in Manasses."
+          "text": "Therefore when he returned into Siceleg, there fled to him of Manasses, Ednas, and Jozabab, and Jedihel, and Michael, and Ednas, and Jozabad, and Eliu, and Salathi, the Princes of a thousand in Manasses."
         },
         {
           "verse": 21,
-          "text": "These did aid David against the rovers: for they were all most valiant men, & were made commanders in the army."
+          "text": "These did aid David against the rovers: for they were all most valiant men, and were made commanders in the army."
         },
         {
           "verse": 22,
-          "text": "Yea & there came every day to David to help him, till it became a great number, as it were the army of God.",
+          "text": "Yea and there came every day to David to help him, till it became a great number, as it were the army of God.",
           "notes": [
             {
               "label": "a",
@@ -2287,7 +2366,7 @@
         },
         {
           "verse": 34,
-          "text": "And of Nephthali, commanders a thousand: & with them furnished with shield & spear, seven & thirty thousand."
+          "text": "And of Nephthali, commanders a thousand: and with them furnished with shield and spear, seven and thirty thousand."
         },
         {
           "verse": 35,
@@ -2295,15 +2374,15 @@
         },
         {
           "verse": 36,
-          "text": "And of Aser going forth to fight, & provoking in battle, forty thousand."
+          "text": "And of Aser going forth to fight, and provoking in battle, forty thousand."
         },
         {
           "verse": 37,
-          "text": "And beyond Jordan of the children of Ruben & of Gad, & the half part of the tribe of Manasses, furnished with armour of war, an hundred twenty thousand."
+          "text": "And beyond Jordan of the children of Ruben and of Gad, and the half part of the tribe of Manasses, furnished with armour of war, an hundred twenty thousand."
         },
         {
           "verse": 38,
-          "text": "All these men of war well appointed to fight, with perfect heart came into Hebron, to make David king over all Israel: yea & all the rest of Israel were of one heart, that David should be made king."
+          "text": "All these men of war well appointed to fight, with perfect heart came into Hebron, to make David king over all Israel: yea and all the rest of Israel were of one heart, that David should be made king."
         },
         {
           "verse": 39,
@@ -2325,7 +2404,7 @@
         },
         {
           "verse": 2,
-          "text": "and he said to all the assembly of Israel: If it please you, & if the word which I speak proceed from our Lord God, let us send to the rest of our brethren into all the countries of Israel, & to the Priests, & Levites, that dwell in the suburbs of the cities, that they may be gathered together unto us,"
+          "text": "and he said to all the assembly of Israel: If it please you, and if the word which I speak proceed from our Lord God, let us send to the rest of our brethren into all the countries of Israel, and to the Priests, and Levites, that dwell in the suburbs of the cities, that they may be gathered together unto us,"
         },
         {
           "verse": 3,
@@ -2341,7 +2420,7 @@
         },
         {
           "verse": 6,
-          "text": "And David went up, and every man of Israel to the hill of Caria thiarim which is in Juda, to fetch thence the Ark of our God sitting upon the Cherubim, where his name is invocated."
+          "text": "And David went up, and every man of Israel to the hill of Caria thiarim which is in Juda, to fetch thence the Ark of our Lord God sitting upon the Cherubim, where his name is invocated."
         },
         {
           "verse": 7,
@@ -2349,7 +2428,7 @@
         },
         {
           "verse": 8,
-          "text": "Moreover David, & all Israel played before our Lord with all their might in songs, and on harps, and psalteries, and timbrels, and cymbals, and trumpets."
+          "text": "Moreover David, and all Israel played before our Lord with all their might in songs, and on harps, and psalteries, and timbrels, and cymbals, and trumpets."
         },
         {
           "verse": 9,
@@ -2357,7 +2436,7 @@
         },
         {
           "verse": 10,
-          "text": "Our Lord therefore was angry against Oza, & stroke him, for that he had touched the Ark: and he died there before our Lord."
+          "text": "Our Lord therefore was angry against Oza, and stroke him, for that he had touched the Ark: and he died there before our Lord."
         },
         {
           "verse": 11,
@@ -2385,13 +2464,10 @@
         },
         {
           "verse": 14,
-          "text": "Therefore the Ark of God remained in the house of Obededom three months: & our Lord blessed his house, and all things that he had."
+          "text": "Therefore the Ark of God remained in the house of Obededom three months: and our Lord blessed his house, and all things that he had."
         }
       ],
-      "summary": "The Ark is brought from Abinadab's house, 8. David and others dancing before it. 9. Oza for touching it is strucken dead. 13. Whereupon David fearing to bring it to Jerusalem, it remaineth three months in the house of Obededom.",
-      "summary_continuation": {
-        "text": "Obededom."
-      }
+      "summary": "The Ark is brought from Abinadab's house, 8. David and others dancing before it. 9. Oza for touching it is strucken dead. 13. Whereupon David fearing to bring it to Jerusalem, it remaineth three months in the house of Obededom."
     },
     {
       "chapter": 14,
@@ -2450,7 +2526,7 @@
         },
         {
           "verse": 14,
-          "text": "And David consulted God again, and God said to him: Go not up after them, retire from them, & thou shalt come against them over against the pear-trees."
+          "text": "And David consulted God again, and God said to him: Go not up after them, retire from them, and thou shalt come against them over against the pear-trees."
         },
         {
           "verse": 15,
@@ -2458,7 +2534,7 @@
         },
         {
           "verse": 16,
-          "text": "David therefore did as God had commanded him, & stroke the camp of the Philisthians from Gabaon unto Gazera."
+          "text": "David therefore did as God had commanded him, and stroke the camp of the Philisthians from Gabaon unto Gazera."
         },
         {
           "verse": 17,
@@ -2472,7 +2548,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "He made also houses for himself in the city of David: and built a place for the Ark of God, and pitcht a tabernacle for it."
+          "text": "He made also houses for himself in the city of David: and built a place for the Ark of God, and pitched a tabernacle for it."
         },
         {
           "verse": 2,
@@ -2540,7 +2616,7 @@
         },
         {
           "verse": 18,
-          "text": "And with them their brethren: in the second order, Zacharias, & Ben, & Jaziel, and Semiramoth, and Jahiel, and Ani, Eliab, and Banaias, and Maasias, and Mathathias, and Eliphalu, and Macenias, and Obededom, and Jehiel, porters."
+          "text": "And with them their brethren: in the second order, Zacharias, and Ben, and Jaziel, and Semiramoth, and Jahiel, and Ani, Eliab, and Banaias, and Maasias, and Mathathias, and Eliphalu, and Macenias, and Obededom, and Jehiel, porters."
         },
         {
           "verse": 19,
@@ -2576,7 +2652,7 @@
         },
         {
           "verse": 27,
-          "text": "Moreover David was clothed with a robe of fine linen, & all the Levites that carried the Ark, and the singing men, and Chonenias the Prince of prophecy among the singers: and David also was clothed with an Ephod of linen.",
+          "text": "Moreover David was clothed with a robe of fine linen, and all the Levites that carried the Ark, and the singing men, and Chonenias the Prince of prophecy among the singers: and David also was clothed with an Ephod of linen.",
           "notes": [
             {
               "label": "a",
@@ -2624,7 +2700,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "That he also disposed certain offices to Levites was by special privilege, which was no prejudice to the high Priests authority, for superior power is proved by Gods institution, rather than by facts, either of good men, which do many things by way of dispensation, or of evil usurping without warrant, that to them pertaineth not. For it is clear that God instituted supreme spiritual power in the high Priest, Deut. 17. And all kings and temporal princes are to receive the law at the Priests hand, ibidem. v. 18. Eleazar the high Priest was appointed to consult our Lord for Iosue, Nu. 18. Finally by Gods ordinance, the law of truth was in the mouth of Priests. Malac. 2.",
+              "text": "That he also disposed certain offices of Levites was by special privilege, which was no prejudice to the high Priests authority, for superior power is proved by Gods institution, rather than by facts, either of good men, which do many things by way of dispensation, or of evil usurping without warrant, that to them pertaineth not. For it is clear that God instituted supreme spiritual power in the high Priest, Deut. 17. And all kings and temporal princes are to receive the law at the Priests hand, ibidem. v. 18. Eleazar the high Priest was appointed to consult our Lord for Iosue, Nu. 18. Finally by Gods ordinance, the law of truth was in the mouth of Priests. Malac. 2.",
               "kind": "gloss"
             }
           ]
@@ -2652,7 +2728,7 @@
         },
         {
           "verse": 9,
-          "text": "Chant to him, and sing to him: & tell ye all his marvelous things."
+          "text": "Chant to him, and sing to him: and tell ye all his marvelous things."
         },
         {
           "verse": 10,
@@ -2745,7 +2821,7 @@
         },
         {
           "verse": 31,
-          "text": "Let the heavens be glad, and the earth rejoice: and let them say among nations, Our Lord hath reigned."
+          "text": "Let the heavens be glad, and the earth rejoice: and let them say among the nations, Our Lord hath reigned."
         },
         {
           "verse": 32,
@@ -2774,7 +2850,7 @@
         },
         {
           "verse": 37,
-          "text": "He therefore left Asaph there before the Ark of the covenant of our Lord, and his brethren to minister in the presence of the Ark continually day by day, & in their courses."
+          "text": "He therefore left Asaph there before the Ark of the covenant of our Lord, and his brethren to minister in the presence of the Ark continually day by day, and in their courses."
         },
         {
           "verse": 38,
@@ -2824,7 +2900,7 @@
         },
         {
           "verse": 5,
-          "text": "For neither have I remained in house from the time, that I brought out Israel, until this day: but I have been always changing places of tabernacle, & in tent,"
+          "text": "For neither have I remained in house from the time, that I brought out Israel, until this day: but I have been always changing places of tabernacle, and in tent,"
         },
         {
           "verse": 6,
@@ -2844,11 +2920,11 @@
         },
         {
           "verse": 10,
-          "text": "since the days that I gave judges to my people Israel, & humbled all thine enemies. I therefore tell thee, that our Lord will build thee a house.",
+          "text": "since the days that I gave judges to my people Israel, and humbled all thine enemies. I therefore tell thee, that our Lord will build thee a house.",
           "notes": [
             {
               "label": "a",
-              "text": "That is continue and preserve thy seed, & family, as we see it performed even to the B. Virgin Marie and Christ of the house of David. Mat. 1. Luc. 2. 3.",
+              "text": "That is continue and preserve thy seed, and family, as we see it performed even to the B. Virgin Marie and Christ of the house of David. Mat. 1. Luc. 2. 3.",
               "kind": "gloss"
             }
           ]
@@ -2895,11 +2971,11 @@
         },
         {
           "verse": 21,
-          "text": "For what other is there, as thy people Israel, one nation in the earth, to the which God went, to deliver it and make it his people, and with his greatness & terrors cast out the nations before the face of it, which he delivered out of Ægypt?"
+          "text": "For what other is there, as thy people Israel, one nation in the earth, to the which God went, to deliver it and make it his people, and with his greatness and terrors cast out the nations before the face of it, which he delivered out of Ægypt?"
         },
         {
           "verse": 22,
-          "text": "And thou hast made thy people Israel to be thy people for ever, and thou Lord art made the God thereof."
+          "text": "And thou hast made thy people Israel to be thy people ever, and thou Lord art made the God thereof."
         },
         {
           "verse": 23,
@@ -2907,7 +2983,7 @@
         },
         {
           "verse": 24,
-          "text": "And let thy name remain and be magnified for ever: and let it be said: The Lord of hosts is God of Israel, & the house of David his servant permanent before him."
+          "text": "And let thy name remain and be magnified for ever: and let it be said: The Lord of hosts is God of Israel, and the house of David his servant permanent before him."
         },
         {
           "verse": 25,
@@ -2915,7 +2991,7 @@
         },
         {
           "verse": 26,
-          "text": "Now therefore Lord thou art God: & thou hast spoken to thy servant so great benefits."
+          "text": "Now therefore Lord thou art God: and thou hast spoken to thy servant so great benefits."
         },
         {
           "verse": 27,
@@ -2951,15 +3027,15 @@
         },
         {
           "verse": 4,
-          "text": "David therefore took a thousand chariots of his, & seven thousand horsemen, & twenty thousand footmen, & he hoghsinewed all the chariot horses, saving an hundred chariots, which he reserved to himself."
+          "text": "David therefore took a thousand chariots of his, and seven thousand horsemen, and twenty thousand footmen, and he hoghsinewed all the chariot horses, saving an hundred chariots, which he reserved to himself."
         },
         {
           "verse": 5,
-          "text": "And the Syrian also of Damascus came moreover, to give aid to Adarezer the king of Soba, but David stroke also of his two & twenty thousand men."
+          "text": "And the Syrian also of Damascus came moreover, to give aid to Adarezer the king of Soba, but David stroke also of his two and twenty thousand men."
         },
         {
           "verse": 6,
-          "text": "And he put soldiers in Damascus, that Syria also should serve him, & bring gifts. And our Lord holp him in all things, to the which he went."
+          "text": "And he put soldiers in Damascus, that Syria also should serve him, and bring gifts. And our Lord holp him in all things, to the which he went."
         },
         {
           "verse": 7,
@@ -2979,7 +3055,7 @@
         },
         {
           "verse": 11,
-          "text": "But all the vessel also of gold, and silver, and brass king David consecrated to our Lord, with the silver and gold, which he had taken out of all the nations, as well of Idumea, and Moab, and the children of Ammon, as of the Philisthiims & Amalec.",
+          "text": "But all the vessel also of gold, and silver, and brass king David consecrated to our Lord, with the silver and gold, which he had taken out of all the nations, as well of Idumea, and Moab, and the children of Ammon, as of the Philisthiims and Amalec.",
           "notes": [
             {
               "label": "b",
@@ -2998,7 +3074,7 @@
         },
         {
           "verse": 14,
-          "text": "David therefore reigned over all Israel, & did judgement and justice to all his people."
+          "text": "David therefore reigned over all Israel, and did judgement and justice to all his people."
         },
         {
           "verse": 15,
@@ -3049,7 +3125,7 @@
         },
         {
           "verse": 7,
-          "text": "And they hired two and thirty thousand chariots, & king Maacha with his people. Who when they were come, camped over against Medaba. The children of Ammon also being gathered together out of their cities, came to the battle."
+          "text": "And they hired two and thirty thousand chariots, and king Maacha with his people. Who when they were come, camped over against Medaba. The children of Ammon also being gathered together out of their cities, came to the battle."
         },
         {
           "verse": 8,
@@ -3089,7 +3165,7 @@
         },
         {
           "verse": 17,
-          "text": "Which when it was told David, he gathered together all Israel, and passed Jordan, and fell upon them, & directed his army against him, they fighting on the contrary part."
+          "text": "Which when it was told David, he gathered together all Israel, and passed Jordan, and fell upon them, and directed his army against him, they fighting on the contrary part."
         },
         {
           "verse": 18,
@@ -3136,7 +3212,7 @@
         },
         {
           "verse": 6,
-          "text": "But another battle also happened in Geth, wherein there was a very long man, having fingers and toes by six & six, that is, together four & twenty: who also was born of the stock of Rapha."
+          "text": "But another battle also happened in Geth, wherein there was a very long man, having fingers and toes by six and six, that is, together four and twenty: who also was born of the stock of Rapha."
         },
         {
           "verse": 7,
@@ -3181,7 +3257,7 @@
         },
         {
           "verse": 5,
-          "text": "And he gave David the number of them, whom he had surveyed: and all the number of Israel was found a thousand thousand & an hundred thousand men that drew sword: and of Juda four hundred seventy thousand men of war."
+          "text": "And he gave David the number of them, whom he had surveyed: and all the number of Israel was found a thousand thousand and an hundred thousand men that drew sword: and of Juda four hundred seventy thousand men of war."
         },
         {
           "verse": 6,
@@ -3208,7 +3284,7 @@
         },
         {
           "verse": 10,
-          "text": "Go, & speak to David, & tell him: Thus saith our Lord: I give thee the choice of three things, choose one which thou wilt, & I will do it to thee."
+          "text": "Go, and speak to David, and tell him: Thus saith our Lord: I give thee the choice of three things, choose one which thou wilt, and I will do it to thee."
         },
         {
           "verse": 11,
@@ -3216,7 +3292,7 @@
         },
         {
           "verse": 12,
-          "text": "either three years' famine: or three months to flee from thine enemies, and not to be able to escape their sword: or three days the sword of our Lord, and pestilence to be in the land, & the Angel of our Lord to kill in all the coasts of Israel: now therefore see what I shall answer him, that sent me."
+          "text": "either three years' famine: or three months to flee from thine enemies, and not to be able to escape their sword: or three days the sword of our Lord, and pestilence to be in the land, and the Angel of our Lord to kill in all the coasts of Israel: now therefore see what I shall answer him, that sent me."
         },
         {
           "verse": 13,
@@ -3232,7 +3308,7 @@
         },
         {
           "verse": 16,
-          "text": "And David lifting up his eyes, saw the Angel of our Lord standing between heaven & earth, and a sword drawn in his hand, turned against Jerusalem: and they fell as well he as the ancients clothed in hair clothes, flat on the earth."
+          "text": "And David lifting up his eyes, saw the Angel of our Lord standing between heaven and earth, and a sword drawn in his hand, turned against Jerusalem: and they fell as well he as the ancients clothed in hair clothes, flat on the earth."
         },
         {
           "verse": 17,
@@ -3290,7 +3366,7 @@
         },
         {
           "verse": 27,
-          "text": "And our Lord commanded the Angel: & he turned his sword into the scabbard."
+          "text": "And our Lord commanded the Angel: and he turned his sword into the scabbard."
         },
         {
           "verse": 28,
@@ -3326,7 +3402,7 @@
         },
         {
           "verse": 3,
-          "text": "David prepared also very much iron for the nails of the gates, and for the joinings and jointures: & of brass an innumerable weight."
+          "text": "David prepared also very much iron for the nails of the gates, and for the joinings and jointures: and of brass an innumerable weight."
         },
         {
           "verse": 4,
@@ -3377,7 +3453,7 @@
         },
         {
           "verse": 14,
-          "text": "Behold I in my poverty have prepared the charges of the house of our Lord, of gold an hundred thousand talents, and of silver a thousand thousand talents, but of brass, & of iron there is no weight, for the number is surpassed with the greatness: timber & stones I have prepared to all the charges."
+          "text": "Behold I in my poverty have prepared the charges of the house of our Lord, of gold an hundred thousand talents, and of silver a thousand thousand talents, but of brass, and of iron there is no weight, for the number is surpassed with the greatness: timber and stones I have prepared to all the charges."
         },
         {
           "verse": 15,
@@ -3431,7 +3507,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Aaron's sons being consecrated Priests according to God's ordinance, Levit. 8. & the Levites to do other offices about the tabernacle, Num. 3. & 4. King David (with Sadoc the highpriest, & other chief men. ch. 24. v. 6. ) disposed them by lots which should serve by courses, to sing & play on instruments, as well in the tabernacle now resting in Jerusalem, v. 26. as in the Temple when it should be built.",
+              "text": "Aaron's sons being consecrated Priests according to God's ordinance, Levit. 8. and the Levites to do other offices about the tabernacle, Num. 3. and 4. King David (with Sadoc the highpriest, and other chief men. ch. 24. v. 6. ) disposed them by lots which should serve by courses, to sing and play on instruments, as well in the tabernacle now resting in Jerusalem, v. 26. as in the Temple when it should be built.",
               "kind": "gloss"
             }
           ]
@@ -3518,7 +3594,7 @@
         },
         {
           "verse": 27,
-          "text": "According to the last precepts also of David the number of the children of Levi shall be numbered from twenty years & upward."
+          "text": "According to the last precepts also of David the number of the children of Levi shall be numbered from twenty years and upward."
         },
         {
           "verse": 28,
@@ -3568,7 +3644,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "They were called Princes of the Sanctuary in respect of Sacrifices, & other sacred functions.",
+              "text": "They were called Princes of the Sanctuary in respect of Sacrifices, and other sacred functions.",
               "kind": "gloss"
             },
             {
@@ -3644,7 +3720,7 @@
         },
         {
           "verse": 22,
-          "text": "And the son of Isaari Salemoth, & the son of Salemoth Jahath:"
+          "text": "And the son of Isaari Salemoth, and the son of Salemoth Jahath:"
         },
         {
           "verse": 23,
@@ -3683,10 +3759,7 @@
           "text": "And they also did cast lots against their brethren the sons of Aaron before David the king, and Sadoc, and Ahimelech, and the Princes of the Priestly and Levitical families, as well the elder as the younger. Lot divided all equally."
         }
       ],
-      "summary": "King David disposeth sixteen families of Eleazar, and eight of Ithamar, 7. by lots, 19. to serve in the Temple, according to their Priestly function, 20. likewise principal Levites in their offices.",
-      "summary_continuation": {
-        "text": "according to their Priestly function, 20. likewise principal Levites in their offices."
-      }
+      "summary": "King David disposeth sixteen families of Eleazar, and eight of Ithamar, 7. by lots, 19. to serve in the Temple, according to their Priestly function, 20. likewise principal Levites in their offices."
     },
     {
       "chapter": 25,
@@ -3717,15 +3790,15 @@
         },
         {
           "verse": 4,
-          "text": "Of Heman also: the sons of Heman Bocciau, Mathaniau, Oziel, Subuel, and Jerimoth, Hananias, Hanani, Eliatha, Geddelthi, and Romemthiezer, & Jesbacassa, Mellothi, Othir, Mahazioth:"
+          "text": "Of Heman also: the sons of Heman Bocciau, Mathaniau, Oziel, Subuel, and Jerimoth, Hananias, Hanani, Eliatha, Geddelthi, and Romemthiezer, and Jesbacassa, Mellothi, Othir, Mahazioth:"
         },
         {
           "verse": 5,
-          "text": "all these the sons of Heman the Seer of the king in the words of God, that he might exalt the horn: & God gave to Heman fourteen sons and three daughters."
+          "text": "all these the sons of Heman the Seer of the king in the words of God, that he might exalt the horn: and God gave to Heman fourteen sons and three daughters."
         },
         {
           "verse": 6,
-          "text": "All under their fathers were distributed to sing in the temple of our Lord, on cymbals, & psalteries, and harps, for the ministries of the house of our Lord near the king: to wit, Asaph, and Idithun, and Heman."
+          "text": "All under their fathers were distributed to sing in the temple of our Lord, on cymbals, and psalteries, and harps, for the ministries of the house of our Lord near the king: to wit, Asaph, and Idithun, and Heman."
         },
         {
           "verse": 7,
@@ -3817,7 +3890,7 @@
         },
         {
           "verse": 29,
-          "text": "The two & twentieth to Geddelthi, to his sons and his brethren twelve."
+          "text": "The two and twentieth to Geddelthi, to his sons and his brethren twelve."
         },
         {
           "verse": 30,
@@ -3863,7 +3936,7 @@
         },
         {
           "verse": 8,
-          "text": "All these of the sons of Obededom: they, & their sons, & their brethren most able to minister, sixty two of Obededom."
+          "text": "All these of the sons of Obededom: they, and their sons, and their brethren most able to minister, sixty two of Obededom."
         },
         {
           "verse": 9,
@@ -3965,7 +4038,7 @@
         },
         {
           "verse": 30,
-          "text": "Moreover the Hebronites Hasabias, and his brethren most able men, a thousand seven hundred were chief over Israel beyond Jordan against the West, in all the works of our Lord, & for the ministry of the king."
+          "text": "Moreover the Hebronites Hasabias, and his brethren most able men, a thousand seven hundred were chief over Israel beyond Jordan against the West, in all the works of our Lord, and for the ministry of the king."
         },
         {
           "verse": 31,
@@ -3976,7 +4049,7 @@
           "text": "and his brethren of stronger age, two thousand seven hundred Princes of families. And David the king made them overseers over the Rubenites and the Gaddites, and the half tribe of Manasses, for all the ministry of God, and the king."
         }
       ],
-      "summary": "Porters are designed by lots to watch at four gates of the temple: 20. others made keepers of the holy treasure, & vessels, 30. Officers also appointed in the two tribes and half over Jordan, for God's service and the king's."
+      "summary": "Porters are designed by lots to watch at four gates of the temple: 20. others made keepers of the holy treasure, and vessels, 30. Officers also appointed in the two tribes and half over Jordan, for God's service and the king's."
     },
     {
       "chapter": 27,
@@ -3987,7 +4060,7 @@
         },
         {
           "verse": 2,
-          "text": "Over the first company the first month Jesboam was chief the son of Zabdiel, and under him four & twenty thousand."
+          "text": "Over the first company the first month Jesboam was chief the son of Zabdiel, and under him four and twenty thousand."
         },
         {
           "verse": 3,
@@ -3995,7 +4068,7 @@
         },
         {
           "verse": 4,
-          "text": "The company of the second month had Dudia an Ahohite, & after him another named Macelloth, which governed part of four and twenty thousand."
+          "text": "The company of the second month had Dudia an Ahohite, and after him another named Macelloth, which governed part of four and twenty thousand."
         },
         {
           "verse": 5,
@@ -4031,11 +4104,11 @@
         },
         {
           "verse": 13,
-          "text": "The tenth, in the tenth month, Marai, & he a Netophathite of the stock of Zarahi: & in his company four and twenty thousand."
+          "text": "The tenth, in the tenth month, Marai, and he a Netophathite of the stock of Zarahi: and in his company four and twenty thousand."
         },
         {
           "verse": 14,
-          "text": "The eleventh in the eleventh month, Banaias, a Pharathonite of the children of Ephraim: & in his company four & twenty thousand."
+          "text": "The eleventh in the eleventh month, Banaias, a Pharathonite of the children of Ephraim: and in his company four and twenty thousand."
         },
         {
           "verse": 15,
@@ -4158,7 +4231,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "So Jacob prophesied, that the royal sceptre should come to the tribe of Juda, & therein remain till Christ. Gen. 49.",
+              "text": "So Jacob prophesied, that the royal sceptre should come to the tribe of Juda, and therein remain till Christ. Gen. 49.",
               "kind": "gloss"
             }
           ]
@@ -4177,14 +4250,14 @@
           "notes": [
             {
               "label": "b",
-              "text": "It is here evident, that Salomon was sometime the true servant and child of God, keeping his precepts & as certain, that he fell into great sins, & lost God's grace, & finally it is doubtful in what state he died. 3. Reg. 11. whereby is convinced their vain fancy that think, he who is once the child of God can never fall, nor become a wicked man.",
+              "text": "It is here evident, that Salomon was sometime the true servant and child of God, keeping his precepts and as certain, that he fell into great sins, and lost God's grace, and finally it is doubtful in what state he died. 3. Reg. 11. whereby is convinced their vain fancy that think, he who is once the child of God can never fall, nor become a wicked man.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 8,
-          "text": "Now then before all the assembly of Israel in the hearing of our God, keep ye, and search all the commandments of our Lord God: that you may possess the good land, & may leave it to your children after you for ever."
+          "text": "Now then before all the assembly of Israel in the hearing of our God, keep ye, and search all the commandments of our Lord God: that you may possess the good land, and may leave it to your children after you for ever."
         },
         {
           "verse": 9,
@@ -4192,7 +4265,7 @@
         },
         {
           "verse": 10,
-          "text": "Now therefore because our Lord hath chosen thee to build the house of the Sanctuary, take courage, and perfit it."
+          "text": "Now therefore because our Lord hath chosen thee to build the house of the Sanctuary, take courage, and perfect it."
         },
         {
           "verse": 11,
@@ -4232,17 +4305,14 @@
         },
         {
           "verse": 20,
-          "text": "David also said to Salomon his son: Deal manfully, and take courage, and do it: fear not, and be not dismayed: for our Lord my God will be with thee, and will not leave thee, nor forsake thee, till thou perfit all the work of the ministry of the house of our Lord."
+          "text": "David also said to Salomon his son: Deal manfully, and take courage, and do it: fear not, and be not dismayed: for our Lord my God will be with thee, and will not leave thee, nor forsake thee, till thou perfect all the work of the ministry of the house of our Lord."
         },
         {
           "verse": 21,
           "text": "Behold the divisions of the Priests and the Levites, for every ministry of the house of our Lord, assist thee, and are ready, and as well the Princes know, as the people, to do all thy precepts."
         }
       ],
-      "summary": "Again king David calling all his states together, with commemoration of God's singular favour in electing him, and Salomon, 8. exhorteth them all, and namely his son to serve God sincerely: 10. and to build the temple, describing in what form to make it.",
-      "summary_continuation": {
-        "text": "to serve God sincerely: 10. and to build the temple, describing in what form to make it."
-      }
+      "summary": "Again king David calling all his states together, with commemoration of God's singular favour in electing him, and Salomon, 8. exhorteth them all, and namely his son to serve God sincerely: 10. and to build the temple, describing in what form to make it."
     },
     {
       "chapter": 29,
@@ -4264,11 +4334,11 @@
         },
         {
           "verse": 3,
-          "text": "and above these things, which I have offered into the house of my God, I give of mine own peculiar goods, gold & silver unto the temple of my God, beside those things, which I have prepared for the holy house:",
+          "text": "and above these things, which I have offered into the house of my God, I give of mine own peculiar goods, gold and silver unto the temple of my God, beside those things, which I have prepared for the holy house:",
           "notes": [
             {
               "label": "a",
-              "text": "That which he had already vowed & prepared he counted not his own, and now giveth more to the building & furnishing of the Temple.",
+              "text": "That which he had already vowed and prepared he counted not his own, and now giveth more to the building and furnishing of the Temple.",
               "kind": "gloss"
             }
           ]
@@ -4303,7 +4373,7 @@
         },
         {
           "verse": 11,
-          "text": "Thine o Lord is the magnificence, and might, and glory, and victory: and to thee is the praise: for all things that be in heaven, and in the earth, are thine: thine o Lord is the Kingdom, & thou art over all Princes."
+          "text": "Thine o Lord is the magnificence, and might, and glory, and victory: and to thee is the praise: for all things that be in heaven, and in the earth, are thine: thine o Lord is the Kingdom, and thou art over all Princes."
         },
         {
           "verse": 12,
@@ -4323,7 +4393,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "As Abraham, Isaac, Jacob & others were strangers in respect of Chanaan: so both they, and also David, Salomon, and all men in this world, are pilgrims in respect of heaven. Heb. 13.",
+              "text": "As Abraham, Isaac, Jacob and others were strangers in respect of Chanaan: so both they, and also David, Salomon, and all men in this world, are pilgrims in respect of heaven. Heb. 13.",
               "kind": "gloss"
             }
           ]
@@ -4346,7 +4416,7 @@
         },
         {
           "verse": 20,
-          "text": "And David commanded the whole assembly: Bless ye our Lord God. And all the assembly blessed our Lord the God of their fathers: and they bowed themselves, & adored God, and then the king.",
+          "text": "And David commanded the whole assembly: Bless ye our Lord God. And all the assembly blessed our Lord the God of their fathers: and they bowed themselves, and adored God, and then the king.",
           "notes": [
             {
               "label": "c",
@@ -4378,7 +4448,7 @@
         },
         {
           "verse": 25,
-          "text": "Our Lord therefore magnified Salomon over all Israel: & gave him the glory of a Kingdom, such as no king of Israel had before him."
+          "text": "Our Lord therefore magnified Salomon over all Israel: and gave him the glory of a Kingdom, such as no king of Israel had before him."
         },
         {
           "verse": 26,
@@ -4386,11 +4456,11 @@
         },
         {
           "verse": 27,
-          "text": "And the days that he reigned over Israel, were forty years: in Hebron he reigned seven years, and in Jerusalem three & thirty years."
+          "text": "And the days that he reigned over Israel, were forty years: in Hebron he reigned seven years, and in Jerusalem three and thirty years."
         },
         {
           "verse": 28,
-          "text": "And he died in a good old age, full of days, and riches, & glory. And Salomon his son reigned for him."
+          "text": "And he died in a good age, full of days, and riches, and glory. And Salomon his son reigned for him."
         },
         {
           "verse": 29,

@@ -41,7 +41,7 @@
         },
         {
           "verse": 9,
-          "text": "For he that hath not theſe things ready, is blinde, and groping vvith his hand, hauing forgotten the purging of his old ſinnes."
+          "text": "For he that hath not theſe things ready, is blinde, and groping vvith his hād, hauing forgotten the purging of his old ſinnes."
         },
         {
           "verse": 10,
@@ -71,7 +71,7 @@
         },
         {
           "verse": 16,
-          "text": "For not hauing folovved vnlearned fables, haue vve made the povver and `preſence' of our Lord IESVS Chriſt knovven to you: but made beholders of his greateneſſe.",
+          "text": "For not hauing folovved vnlearned fables, haue vve made the povver and `preſence' of our Lord IESVS Chriſt knovven to you: but c made beholders of his greateneſſe.",
           "notes": [
             {
               "label": "1",
@@ -80,8 +80,9 @@
             },
             {
               "label": "2",
-              "text": "preſcience",
-              "kind": "gloss"
+              "text": "`preſcience",
+              "kind": "gloss",
+              "unmarked": true
             },
             {
               "label": "3",
@@ -105,7 +106,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "holy mount. You ſee that places are made holy by Chriſt's preſence, and that all places be not alike holy. See Annot. Act. 7, 33.",
+              "text": "holy mount. You ſee that places are made holy by Chriſts preſence, and that all places be not alike holy. See Annot. Act. 7, 33.",
               "kind": "gloss"
             }
           ]
@@ -136,7 +137,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "BVT there vvere alſo falſe-prophets in the people, as alſo in you there ſhal be lying maiſters vvhich ſhal bring in ſectes of perdition, and denie him that hath bought them, the Lord: bringing vpon them ſelues ſpeedie perdition.",
+          "text": "BVT there vvere alſo falſe-prophets in the people, as alſo in you there ſhal be lying maiſters vvhich ſhal bring in ſectes of perdition, & denie him that hath bought them, c the Lord: bringing vpon them ſelues ſpeedie perdition.",
           "cross_refs": [
             {
               "text": "1. Tim. 4. Iude."
@@ -163,18 +164,18 @@
         },
         {
           "verse": 3,
-          "text": "and in auarice ſhal they vvith feined vvordes make merchandiſe of you. vnto vvhom the iudgement novv long ſince ceaſeth not: and their perdition ſlumbereth not.",
+          "text": "and in auarice ſhal they c vvith feined vvordes make merchandiſe of you. vnto vvhom the iudgement novv long ſince ceaſeth not: and their perdition ſlumbereth not.",
           "notes": [
             {
               "label": "1",
-              "text": "Al the ſvveete vvordes of heretikes, ſpeaking much of the vvord of the Lord, the Goſpel, IESVS CHRIST &c. are but termes of art to bie and ſel poore mens ſoules.",
+              "text": "c Al the ſvveete vvordes of heretikes, ſpeaking much of the vvord of the Lord, the Goſpel, IESVS CHRIST &c. are but termes of art to bie and ſel poore mens ſoules.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 4,
-          "text": "For if God ſpared not Angels ſinning: but with the ropes of Hel being dravven dovvne into Hel deliuered them to be tormented, that they ſhould be reſerued vnto iudgement:"
+          "text": "For if God ſpared not Angels ſinning: but with the ropes of Hel being dravven dovvne into Hel deliuered them to be tormented, that they ſhould be reſerued vnto iudgemēt:"
         },
         {
           "verse": 5,
@@ -220,7 +221,7 @@
         },
         {
           "verse": 10,
-          "text": "and eſpecially them vvhich vvalke after the fleſh in concupiſcence of vncleanneſſe, and contemne dominion, bold, ſelf-pleaſers: they feare not to bring in ſectes, blaſpheming.",
+          "text": "and eſpecially them vvhich vvalke after the fleſh in concupiſcence of vncleanneſſe, and cōtemne dominion, bold, ſelf-pleaſers: they feare not to bring in ſectes, blaſpheming.",
           "notes": [
             {
               "label": "1",
@@ -231,12 +232,13 @@
         },
         {
           "verse": 11,
-          "text": "Vvhereas Angels being greater in ſtrength and povver, beare not the execrable iudgement againſt them.",
+          "text": "Vvhereas Angels being greater in ſtrength and povver, beare not the execrable iudgemēt againſt them.",
           "notes": [
             {
               "label": "1",
-              "text": "from our Lord",
-              "kind": "gloss"
+              "text": "* from our Lord",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -253,11 +255,11 @@
         },
         {
           "verse": 13,
-          "text": "receiuing the revvard of iniuſtice, eſteeming for a pleaſure the delightes of a day: bcoinquinations and ſpottes, flovving in delicacies, in their feaſtings rioting vvith you,",
+          "text": "receiuing the revvard of iniuſtice, eſteeming for a pleaſure the delightes of a day: b coinquinations and ſpottes, flovving in delicacies, in their feaſtings rioting vvith you,",
           "notes": [
             {
               "label": "1",
-              "text": "coinquinationes & maculæ,",
+              "text": "b coinquinationes & maculæ,",
               "kind": "gloss"
             }
           ]
@@ -301,7 +303,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "Vvho euer promiſed more libertie to their folovvers then Luther, Caluin, & the like, taking avvay penance, faſting, continencie or chaſtitie, keeping of vovves, neceſſitie of good vvorkes ( becauſe faith doeth al ) obedience to Eccleſiaſtical paſtors and Coūcels, and ſuch like? · Io. 8, 34. Ro. 6, 16.",
+              "text": "Vvho euer promiſed more libertie to their folovvers then Luther, Caluin, & the like, taking avvay penance, faſting, continencie or chaſtitie, keeping of vovves, neceſſitie of good vvorkes ( becauſe faith doeth al ) obedience to Eccleſiaſtical paſtors and Coūcels, and ſuch like?",
               "kind": "gloss"
             }
           ],
@@ -320,11 +322,11 @@
         },
         {
           "verse": 21,
-          "text": "For it vvas better for them not to knovv the vvay of iuſtice, then after the knovvledge, to turne backe from that holy commandement vvhich vvas deliuered to them."
+          "text": "For it vvas better for them not to knovv the vvay of iuſtice, then after the knovvledge, to turne backe from that holy cōmaundement vvhich vvas deliuered to them."
         },
         {
           "verse": 22,
-          "text": "For, that of the true prouerbe is chaunced to them, The dogge returned to his vomite: and, The ſovve vvaſhed into her vvallovving in the mire.",
+          "text": "For, that of the true prouerbe is chaunced to them, The dogge returned to his vomite: and, The ſovve vvaſhed c into her vvallovving in the mire.",
           "cross_refs": [
             {
               "text": "Pro. 26, 11."
@@ -349,7 +351,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "THIS loe the ſecond epiſtle I vvrite to you my deereſt, in vvhich I ſtirre vp by admonition your ſincere minde:",
+          "text": "THIS loe the ſecond epiſtle I vvrite to you my deereſt, c in vvhich I ſtirre vp by admonition your ſincere minde:",
           "notes": [
             {
               "label": "1",
@@ -367,13 +369,13 @@
           "text": "Knovving this firſt, that in the laſt daies ſhal come mockers in deceit, vvalking according to their ovvne concupiſcences,",
           "cross_refs": [
             {
-              "text": "2. Tim. 3, 1. Jude, 18."
+              "text": "2. Tim. 3, 1. Iude, 18."
             }
           ]
         },
         {
           "verse": 4,
-          "text": "ſaying, Vvhere is his promiſe or his comming? For ſince the time that the fathers ſlept, al things do ſo perſeuere from the beginning of creature."
+          "text": "ſaying, Vvhere is his promiſe or his cōming? For ſince the time that the fathers ſlept, al things do ſo perſeuêre from the beginning of creature."
         },
         {
           "verse": 5,
@@ -385,11 +387,11 @@
         },
         {
           "verse": 7,
-          "text": "But the heauens vvhich novv are, & the earth, are by the ſame word kept in ſtore, reſerued to fire vnto the day of iudgement & of the perdition of the impious men."
+          "text": "But the heauens vvhich novv are, & the earth, are by the ſame word kept in ſtore, reſerued to fire vnto the day of iudgemēt & of the perdition of the impious men."
         },
         {
           "verse": 8,
-          "text": "But this one thing be not ignorant of, my deereſt, that one day with our Lord is as a thouſand yeres, & a thouſand yeres as one day.",
+          "text": "But this one thing be not ignorāt of, my deereſt, that one day with our Lord is as a thouſand yeres, & a thouſand yeres as one day.",
           "cross_refs": [
             {
               "text": "Ps. 89, 4."
@@ -419,11 +421,11 @@
         },
         {
           "verse": 11,
-          "text": "Therfore vvhereas al theſe thinges are to be diſſolued: vvhat maner of men ought you to be in holy conuerſations and godlineſſe,"
+          "text": "Therfore vvhereas al theſe thinges are to be diſſolued: vvhat maner of men ought you to be in holy conuerſations and godlineſſes,"
         },
         {
           "verse": 12,
-          "text": "expecting and haſting vnto the comming of the day of our Lord, by vvhich the heauens burning ſhal be reſolued, and the elementes ſhal melt vvith the heate of fire?"
+          "text": "expecting and haſting vnto the cōming of the day of our Lord, by vvhich the heauens burning ſhal be reſolued, and the elementes ſhal melt vvith the heate of fire?"
         },
         {
           "verse": 13,
@@ -440,7 +442,7 @@
         },
         {
           "verse": 15,
-          "text": "and the longanimitie of our Lord, do ye account ſaluation, as alſo our moſt deere brother Paul according to the vviſedom giuen him hath vvritten to you:",
+          "text": "and the longanimitie of our Lord, do ye account ſaluation, as alſo our moſt deere brother Paul according to the vviſdom giuen him hath vvritten to you:",
           "cross_refs": [
             {
               "text": "Ro. 2, 4."
@@ -454,7 +456,7 @@
         },
         {
           "verse": 17,
-          "text": "You therefore brethren, foreknovving, take heede leſt ledde aſide by the errour of the vnwiſe you fal away from your owne ſtedfaſtnes."
+          "text": "You therfore brethrē, foreknovving, take heede leſt ledde aſide by the errour of the vnwiſe you fal away from your owne ſtedfaſtnes."
         },
         {
           "verse": 18,

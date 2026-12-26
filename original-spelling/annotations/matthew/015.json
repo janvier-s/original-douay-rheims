@@ -8,7 +8,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>1. Cor. 14</i>."
+          "text": "1. <i>Cor.</i> 14."
         }
       ]
     },
@@ -19,42 +19,45 @@
       "notes": [
         {
           "marker": 1,
-          "text": "The difference betwene the Iewish traditions here reprehended, and the Churches Apostolical traditions."
+          "text": "The difference betwene the Iewiſh traditions here reprehended, and the Churches Apoſtolical traditions."
         },
         {
           "marker": 2,
-          "text": "<i>2. Thes. 2, 15. 1. Cor. 11</i>."
+          "text": "2. <i>Theſ.</i> 2, 15. 1. <i>Cor.</i> 11."
         },
         {
           "marker": 3,
-          "text": "* <i>Act. 15</i>."
+          "text": "* <i>Act.</i> 15.",
+          "star": true
         },
         {
           "marker": 4,
-          "text": "a <i>Aug. Ser. de temp. 251. See 1. Cor. 16, 2</i>."
+          "text": "a <i>Aug. Ser. de tēp.</i> 251. <i>See</i> 1. <i>Cor.</i> 16, 2."
         },
         {
           "marker": 5,
-          "text": "<i>Epiph. hær. 75.</i>"
+          "text": "b <i>Epiph. hær.</i> 75"
         },
         {
           "marker": 6,
-          "text": "c <i>Hiero. ep. 54 ad Marcel. cont. Mont</i>."
+          "text": "c <i>Hiero. ep.</i> 54 <i>ad Marcel. cōt. Mont</i>."
         },
         {
           "marker": 7,
-          "text": "* <i>Luc. 2, 37 Tob. 12. Iudith c. 8 Esth. 4</i>."
+          "text": "* <i>Luc.</i> 2, 37 <i>Tob.</i> 12. <i>Iudith c.</i> 8 <i>Eſth.</i> 4. <i>Luc.</i> 10, 16",
+          "star": true
         },
         {
           "marker": 8,
-          "text": "* <i>Mat. 18, 17</i>."
+          "text": "* <i>Mat.</i> 18, 17.",
+          "star": true
         }
       ]
     },
     {
       "verse": 11,
       "title": "Not that which entereth.",
-      "text": " <mn>◦</mn> The Catholikes doe not abſtaine from certaine meates, for that they eſteeme any meate vncleane either by creation or by Iudaical obſeruation: but they abſtaine for chaſtiſment of their concupiſcences. <i>Aug. li. de mor. Ec. Cath. c. 33</i>.",
+      "text": " <mn>◦</mn> The Catholikes doe not abſtaine from certaine meates, for that they eſteeme any meate vncleane either by creation or by Iudaical obſeruation: but they abſtaine for chaſtiſment of their concupiſcences. <i>Aug. li. de mor. Ec. Cath. c.</i> 33.",
       "notes": [
         {
           "marker": "◦",
@@ -69,11 +72,11 @@
       "notes": [
         {
           "marker": 1,
-          "text": "Catholike abstinence."
+          "text": "Catholike abſtinence."
         },
         {
           "marker": 2,
-          "text": "<i>Gen. 3</i>."
+          "text": "<i>Gen.</i> 3."
         }
       ]
     }

@@ -12,18 +12,18 @@
         },
         {
           "marker": 2,
-          "text": "<i>Aug. ep. 119 c. 19.</i>"
+          "text": "<i>Aug. ep.</i> 119 <i>c.</i> 19."
         }
       ]
     },
     {
       "verse": 11,
       "title": "And marrieth another.",
-      "text": "That which S. Matthew uttered more obscurely, and is mistaken of some, as though he meant that for fornication a man might put away his wife and marry another, is here by this Evangelist (as also by S. Luke <mn>[1]</mn> ) put out of doubt, <mn>[2]</mn> generally avouching, that whosoever putteth away his wife and marrieth another, committeth advoutry, <i>Aug. li. 1. de adult. coniug. c. 11. & sequentibus</i>.",
+      "text": "That which S. Matthew uttered more obscurely, and is mistaken of some, as though he meant that for fornication a man might put away his wife and marry another, is here by this Evangelist (as also by S. Luke <mn>[1]</mn> ) put out of doubt, <mn>[2]</mn> generally avouching, that whosoever putteth away his wife and marrieth another, committeth advoutry, <i>Aug. li.</i> 1. <i>de adult. coniug. c.</i> 11. <i>and sequentibus</i>.",
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Lu. 16, 18.</i>"
+          "text": "<i>Lu.</i> 16, 18."
         },
         {
           "marker": 2,
@@ -46,7 +46,7 @@
     {
       "verse": 30,
       "title": "An hundred times so much.",
-      "text": "<mn>[1]</mn> Sometime God doth so bless men also in worldly benefits that have forsaken all for him, as S. Gregory, S. Augustine, and S. Paulinus do note: but the principal meaning is, <mn>[2]</mn> that he will give to such men in this life aboundance of grace and spiritual comfort and contentation and joy of conscience (as they feel which have experience) the which spiritual gifts exceed the temporal commodities more than an hundred fold. In so much that he that hath fully forsaken but small things for religion, would not forsake religion to have all the world.",
+      "text": "<mn>[1]</mn> Sometime God doth so bless men also in worldly benefits that have forsaken all for him, as S. Gregory, S. Augustine, and S. Paulinus: but the principal meaning is, <mn>[2]</mn> that he will give to such men in this life aboundance of grace and spiritual comfort and contentation and joy of conscience (as they feel which have experience) the which spiritual gifts exceed the temporal commodities more than an hundred fold. In so much that he that hath fully forsaken but small things for religion, would not forsake religion to have all the world.",
       "notes": [
         {
           "marker": 1,
@@ -54,7 +54,8 @@
         },
         {
           "marker": 2,
-          "text": "<i>Hiero. in 19. Mat.</i>"
+          "text": "<i>Hiero. in</i> 19. <i>Mat.</i>",
+          "star": true
         }
       ]
     }

@@ -11,7 +11,7 @@
     },
     {
       "title": "The Sum of the four Gospels.",
-      "text": "THE Gospels do tell historically the life of our Lord Jesus, shewing plainly, that he is Christ or the king of the Jews, whom until then, all the time of the Old Testament, they had expected: and withal, that they of their own mere malice and blindness (the iniquity beginning of the Seniors, but at the length the multitude also consenting) would not receive him, but ever sought his death: which for the Redemption of the world, he at length permitted them to compass, they deserving thereby most justly to be refused of him, and so his Kingdom or Church to be taken away from them, and given to the Gentiles. For the gathering of which Church after him, he chooseth Twelve, and appointeth one of them to be the chief of all, with instructions both to them and him accordingly.\n\nThe story hereof is written by four: who in Ezechiel and in the Apocalypse are likened to four living creatures, every one according as his book beginneth. S. Matthew to a Man, because he beginneth with the pedigree of Christ as he is man. S. Mark to a Lion, because he beginneth with the preaching of S. John Baptist, as it were the roaring of a lion in the wilderness. S. Luke to a Calf, because he beginneth with a priest of the Old Testament (to wit, Zacharie the father of S. John Baptist) which Priesthood was to sacrifice calves to God. S. John to an Eagle, because he beginneth with the Divinity of Christ, flying so high as more is not possible.\n\nThe first three do report at large what Christ did in Galilee, after the imprisonment of S. John Baptist. Wherefore S. John the Evangelist writing after them all, doth omit his doings in Galilee (save only one, which they had not written of, the wonderful bread which he told the Capharnaites he could and would give, Io. 6.) and reporteth first, what he did whiles John Baptist as yet was preaching and baptizing: then, after John's imprisoning, what he did in Jury every year about Easter. But of his Passion all four do write at large.\n\nWhere it is to be noted, that from his baptizing (which is thought to have been upon Twelfth-day, what time <i>he was beginning to be about 30 years old</i>, Luk. 3.) unto his passion, are numbered three months and three years, in which there were also 4. Easters.",
+      "text": "THE Gospels do tell historically the life of our Lord Jesus, shewing plainly, that he is Christ or the king of the Jews, whom until then, all the time of the Old Testament, they had expected: and withal, that they of their own mere malice and blindness (the iniquity beginning of the Seniors, but at the length the multitude also consenting) would not receive him, but ever sought his death: which for the Redemption of the world, he at length permitted them to compass, they deserving thereby most justly to be refused of him, and so his Kingdom or Church to be taken away from them, and given to the Gentiles. For the gathering of which Church after him, he chooseth Twelve, and appointeth one of them to be the chief of all, with instructions both to them and him accordingly.\n\nThe story hereof is written by four: who in Ezechiel and in the Apocalypse are likened to four living creatures, every one according as his book beginneth. S. Matthew to a Man, because he beginneth with the pedigree of Christ as he is man. S. Mark to a Lion, because he beginneth with the preaching of S. John Baptist, as it were the roaring of a lion in the wilderness. S. Luke to a Calf, because he beginneth with a priest of the Old Testament (to wit, Zacharie the father of S. John Baptist) which Priesthood was to sacrifice calves to God. S. John to an Eagle, because he beginneth with the Divinity of Christ, flying so high as more is not possible.\n\nThe first three do report at large what Christ did in Galilee, after the imprisonment of S. John Baptist. Wherefore S. John the Evangelist writing after them all, doth omit his doings in Galilee (save only one, which they had not written of, the wonderful bread which he told the Capharnaites he could and would give, Io. 6.) and reporteth first, what he did whiles John Baptist as yet was preaching and baptizing: then, after John's imprisoning, what he did in Jury every year about Easter. But of his Passion all four do write at large.\n\nWhere it is to be noted, that from his baptizing (which is thought to have been upon Twelfth-day, what time <i>he was beginning to be about</i> 30 <i>years old</i>, Luk. 3.) unto his passion, are numbered three months and three years, in which there were also 4. Easters.",
       "notes": [
         {
           "marker": 1,
@@ -48,7 +48,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>The</sc> <cr>[1]</cr> book of the <na>[2]</na> generation of <sc>Jesus</sc> Christ, the son of David, the son of Abraham.",
+          "text": "<na>[2]</na> <sc>The</sc> book of the <cr>[1]</cr> generation of <sc>Jesus</sc> Christ, the son of David, the son of Abraham.",
           "cross_refs": [
             {
               "text": "Luc. 3, 31."
@@ -57,8 +57,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "This Gospel is most solemnly sung in some Churches after Matins upon Christmas day. As also it is the Gospel of the <i>Conception, Nativity,</i> and <i>Presentation</i> of our B. Lady: because here is declared the pedigree of her also.",
-              "kind": "gloss"
+              "text": "This Gospel is most solemnly sung in holy Church at Matins upon Christmas day. As also it is the Gospel of the <i>Conception</i> and <i>Nativity</i> of our B. Lady: because here is declared the pedigree of her also.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -77,7 +77,7 @@
           "has_annotation": true,
           "cross_refs": [
             {
-              "text": "1 Par. 2, 5. Ruth. 4. 18."
+              "text": "1 Par. 2, 5. Ruth. 4, 18."
             }
           ]
         },
@@ -97,7 +97,7 @@
           "text": "And Jesse begat David the king. And <cr>[1]</cr> David the king begat Salomon of her that was the wife of Urias.",
           "cross_refs": [
             {
-              "text": "2. Reg. 12, 24."
+              "text": "2 Re. 12, 24."
             }
           ],
           "xrefs": [
@@ -197,17 +197,10 @@
         },
         {
           "verse": 19,
-          "text": "Whereupon Joseph her husband for that he was <cr>[1]</cr> a just man, & would not <na>[2]</na> put her to open shame: was minded secretly to dismiss her.",
+          "text": "Whereupon Joseph, for that he was a just man, and would not <cr>[1]</cr> put her to open shame: was minded secretly to dismiss her.",
           "cross_refs": [
             {
               "text": "Deu. 24, 1."
-            }
-          ],
-          "notes": [
-            {
-              "label": "2",
-              "text": "This word <i>just,</i> sounding that a man is <i>just</i> indeed, & not only so imputed, Protestants translate, <i>Righteous</i> in this and diverse other places.",
-              "kind": "gloss"
             }
           ]
         },
@@ -236,25 +229,25 @@
         },
         {
           "verse": 23,
-          "text": "<i>Behold a Virgin shall be with child, & bring forth a son, and they shall call his name Emmanuel,</i> <cr>[1]</cr> which being interpreted is, God with us.",
+          "text": "<i>Behold a Virgin shall be with child, and bring forth a son, and they shall call his name Emmanuel,</i> which being interpreted is, <i>God with us.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
-              "text": "Esa. 7. 14."
+              "text": "Esa. 7, 14."
             }
           ]
         },
         {
           "verse": 24,
-          "text": "And Joseph rising up from sleep, did as the Angel of our Lord commanded him, & took his wife."
+          "text": "And Joseph rising up from sleep, did as the Angel of our Lord commanded him, and took his wife."
         },
         {
           "verse": 25,
-          "text": "And he knew her not till she brought forth her first born Son: & called his name <sc>Jesus</sc>.",
+          "text": "And he knew her not till she brought forth her first born Son: and called his name <sc>Jesus</sc>.",
           "has_annotation": true
         }
       ],
-      "summary": "The pedigree of Jesus, to shew that he is Christ, promised to Abraham and David. 18. That he was conceived and born of a Virgin, as Esay prophesied of him. <na>[1]</na><na>[2]</na> Gen. 12. 22. 2. Reg. 7. Psal. 131.",
+      "summary": "The pedigree of Jesus, to shew that he is Christ, promised to Abraham and David. 18. That he was conceived and born of a Virgin, as Esay prophesied of him. <na>[1]</na><na>[2]</na>",
       "summary_notes": [
         {
           "marker": 1,
@@ -271,7 +264,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>When <cr>[1]</cr> Jesus</sc> therefore was <na>[2]</na> born in Bethlehem of Juda in the days of Herod the king, behold there came Sages from the East to Jerusalem,",
+          "text": "<na>[2]</na> <sc>When Jesus</sc> therefore was <cr>[1]</cr> born in Bethlehem of Juda in the days of Herod the king, behold there came Sages from the East to Jerusalem,",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -281,8 +274,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "The holy feast of the <i>Epiphany</i> called <i>Twelfth</i> -day the 6. of January. Upon which day this is the Gospel.",
-              "kind": "gloss"
+              "text": "The holy feast of the <i>Epiphany</i> called <i>Twelfth-day</i> the 6. of January. Upon which day this is the Gospel.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -293,7 +286,7 @@
         },
         {
           "verse": 3,
-          "text": "And Herod the king Hearing this, was troubled, & all Jerusalem with him."
+          "text": "And Herod the king Hearing this, was troubled, and all Jerusalem with him."
         },
         {
           "verse": 4,
@@ -306,7 +299,7 @@
         },
         {
           "verse": 6,
-          "text": "<cr>[1]</cr> <i>And thou Bethlehem the land of Juda, art not the least among the Princes of Juda: for out of thee shall come forth the Captain that shall rule my people Israel.</i>",
+          "text": "<i>And thou Bethlehem the land of Juda, art not the least among the Princes of Juda: for out of thee shall come forth the Captain that shall rule my people Israel.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mich. 5, 2."
@@ -319,7 +312,7 @@
         },
         {
           "verse": 8,
-          "text": "and sending them into Bethlehem, said: Go, & inquire diligently of the child; and when you shall find him, make report to me, that I also may come and adore him."
+          "text": "and sending them into Bethlehem, said: Go, and inquire diligently of the child; and when you shall find him, make report to me, that I also may come and adore him."
         },
         {
           "verse": 9,
@@ -331,7 +324,7 @@
         },
         {
           "verse": 11,
-          "text": "And entering into the house, they found the child with <sc>Marie</sc> his mother, & falling down adored him; and opening their treasures, they offered to him <cr>[1]</cr> gifts: gold, frankincense, and myrrh.",
+          "text": "And entering into the house, they found the child with <sc>Marie</sc> his mother, and falling down adored him; and opening their treasures, they offered to him <cr>[1]</cr> gifts: gold, frankincense, and myrrh.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -348,18 +341,18 @@
         },
         {
           "verse": 13,
-          "text": "<na>[1]</na> And after they were departed, Behold an Angel of our Lord appeared in sleep to Joseph, saying: Arise, & take the child and his mother, and fly into Ægypt; and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him.",
+          "text": "<na>[1]</na> And after they were departed, Behold an Angel of our Lord appeared in sleep to Joseph, saying: Arise, and take the child and his mother, and flee into Ægypt; and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him.",
           "notes": [
             {
               "label": "1",
               "text": "The Gospel of <i>Childermas</i> day.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
         {
           "verse": 14,
-          "text": "Who arose, & took the child and his mother by night, and retired into Ægypt: and he was there until the death of Herod:"
+          "text": "Who arose, and took the child and his mother by night, and retired into Ægypt: and he was there until the death of Herod:"
         },
         {
           "verse": 15,
@@ -376,13 +369,13 @@
         },
         {
           "verse": 16,
-          "text": "<na>[1]</na> Then Herod perceiving that he was deluded by the Sages, was exceeding angry; and sending murdered all the men children that were in Bethlehem, & in all the borders thereof, from two year old and under, according to the time which he had diligently sought out of the Sages.",
+          "text": "<na>[1]</na> Then Herod perceiving that he was deluded by the Sages, was exceeding angry; and sending murdered all the men children that were in Bethlehem, and in all the borders thereof, from two year old and under, according to the time which he had diligently sought out of the Sages.",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
-              "text": "The Martyrdom of the holy <i>innocents,</i> whose holy-day",
-              "kind": "gloss"
+              "text": "The Martyrdom of the holy <i>Innocents</i>, whose holy day is kept the 28 of December.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -392,7 +385,7 @@
         },
         {
           "verse": 18,
-          "text": "<i>A voice in Rama was heard, crying out & much wailing: Rachel bewailing her children, & would not be comforted, because they are not.</i> <cr>[1]</cr>",
+          "text": "<i>A voice in Rama was heard, crying out and much wailing: Rachel bewailing her children, and would not be comforted, because they are not.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Iere. 31, 15."
@@ -412,11 +405,11 @@
         },
         {
           "verse": 20,
-          "text": "saying: Arise, and take the child & his mother, and go into the land of Israel. For they are dead that sought the life of the child."
+          "text": "saying: Arise, and take the child and his mother, and go into the land of Israel. For they are dead that sought the life of the child."
         },
         {
           "verse": 21,
-          "text": "Who arose, & took the child and his mother, and came into the land of Israel."
+          "text": "Who arose, and took the child and his mother, and came into the land of Israel."
         },
         {
           "verse": 22,
@@ -434,7 +427,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr> in those days <na>[2]</na> cometh John the Baptist preaching in the desert of Jewry,",
+          "text": "<na>[2]</na> <sc>And</sc> in those days <cr>[1]</cr> cometh John the Baptist preaching in the desert of Jewry,",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -445,13 +438,13 @@
             {
               "label": "2",
               "text": "THE SECOND part of this Gospel, Of the Preparation that was made to the manifestation of Christ",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
         {
           "verse": 2,
-          "text": "& saying: Do penance: for the Kingdom of Heaven is at hand.",
+          "text": "And saying: Do penance: for the Kingdom of Heaven is at hand.",
           "has_annotation": true,
           "xrefs": [
             "Luc. 3, 3. · Es. 40, 3."
@@ -459,7 +452,7 @@
         },
         {
           "verse": 3,
-          "text": "For this is he that was spoken of by Esay the Prophet, saying: <cr>[1]</cr> <i>A voice of one crying in the desert, prepare ye the way of our Lord, make straight his paths.</i>",
+          "text": "For this is he that was spoken of by Esay the Prophet, saying: <i>A voice of one crying in the desert, prepare ye the way of our Lord, make straight his paths.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Esa. 40, 3."
@@ -468,7 +461,7 @@
         },
         {
           "verse": 4,
-          "text": "And the said John had his garment of camels' hair, and a girdle of a skin about his loins: and his meat was locusts & wild honey."
+          "text": "And the said John had his garment of camels' hair, and a girdle of a skin about his loins: and his meat was locusts and wild honey."
         },
         {
           "verse": 5,
@@ -476,7 +469,7 @@
         },
         {
           "verse": 6,
-          "text": "& were baptized of him in Jordan, confessing their sins.",
+          "text": "And were baptized of him in Jordan, confessing their sins.",
           "has_annotation": true
         },
         {
@@ -494,23 +487,23 @@
         },
         {
           "verse": 10,
-          "text": "For now the axe is put to the root of the trees. Every tree therefore that doth <na>[1]</na> not yield good fruit, shall be cut down, & cast into the fire.",
+          "text": "For now the axe is put to the root of the trees. Every tree therefore that doth <na>[1]</na> not yield good fruit, shall be cut down, and cast into the fire.",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
-              "text": "It is not only damnable, to do ill: but also, not to do good. <i>Aug. Ser. 6. de temp.</i>",
+              "text": "It is not only damnable, to do ill: but also, not to do good. <i>Aug. Ser.</i> 6. <i>de temp.</i>",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 11,
-          "text": "<cr>[1]</cr> I indeed baptize you in water unto penance, but he that shall come after me, is stronger than I, whose shoes I am not worthy to bear, he shall baptize you in the Holy Ghost & fire.",
+          "text": "<cr>[1]</cr> I indeed baptize you in water unto penance, but he that shall come after me, is stronger than I, whose shoes I am not worthy to bear, he shall baptize you in the Holy Ghost and fire.",
           "has_annotation": true,
           "cross_refs": [
             {
-              "text": "Mr. 1, 8. Lu. 3, 16. Io. 1, 26. Act. 11, 16. 19, 4."
+              "text": "* Mr. 1, 8. Lu. 3, 16. Io. 1, 26. Act. 11, 16. 19, 4."
             }
           ],
           "xrefs": [
@@ -536,7 +529,7 @@
         },
         {
           "verse": 16,
-          "text": "And <sc>Jesus</sc> being baptized, forthwith came out of the water: and lo the Heavens were opened to him: & he saw the Spirit of God descending as a dove, & coming upon him.",
+          "text": "And <sc>Jesus</sc> being baptized, forthwith came out of the water: and lo the Heavens were opened to him: and he saw the Spirit of God descending as a dove, and coming upon him.",
           "has_annotation": true
         },
         {
@@ -562,7 +555,7 @@
             {
               "label": "2",
               "text": "The Gospel upon the first Sunday in Lent.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -583,7 +576,7 @@
         },
         {
           "verse": 4,
-          "text": "Who answered and said: It is written, <cr>[1]</cr> <i>Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.</i>",
+          "text": "Who answered and said: It is written, <i>Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Deu. 8, 3."
@@ -596,7 +589,7 @@
         },
         {
           "verse": 6,
-          "text": "and said to him: If thou be the Son of God, cast thyself down, for it is written: <cr>[1]</cr> <i>That he will give his Angels charge of thee, & in their hands shall they hold thee up, lest perhaps thou knock thy foot against a stone.</i>",
+          "text": "and said to him: If thou be the Son of God, cast thyself down, for it is written: <i>That he will give his Angels charge of thee, and in their hands shall they hold thee up, lest perhaps thou knock thy foot against a stone.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -606,7 +599,7 @@
         },
         {
           "verse": 7,
-          "text": "<sc>Jesus</sc> said to him again: It is written, <cr>[1]</cr> <i>Thou shalt not tempt the Lord thy God.</i>",
+          "text": "<sc>Jesus</sc> said to him again: It is written, <i>Thou shalt not tempt the Lord thy God.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Deu. 6, 16."
@@ -623,7 +616,7 @@
         },
         {
           "verse": 10,
-          "text": "Then <sc>Jesus</sc> saith to him: Avaunt Satan; for it is written, <cr>[1]</cr> <i>The Lord thy God shalt thou adore, and him only shalt thou serve.</i>",
+          "text": "Then <sc>Jesus</sc> saith to him: Avaunt Satan; for it is written, <i>The Lord thy God shalt thou adore, and him only shalt thou serve.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -640,26 +633,23 @@
         },
         {
           "verse": 12,
-          "text": "<cr>[1]</cr> And <cr>[2]</cr> when <sc>Jesus</sc> had heard that John was delivered up, he retired into Galilee <na>[3]</na>:",
+          "text": "And <cr>[1]</cr> when <sc>Jesus</sc> had heard that John was delivered up, he retired into Galilee <na>[3]</na>:",
           "cross_refs": [
             {
-              "text": "Mr. 1, 14."
-            },
-            {
-              "text": "Luc. 4, 14."
+              "text": "Mr. 1, 14. Luc. 4, 14."
             }
           ],
           "notes": [
             {
               "label": "3",
               "text": "THE THIRD part of the Gospel, of Christ's manifesting him self by preaching, and that in Galilee.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
         {
           "verse": 13,
-          "text": "and leaving the city Nazareth, came and dwelt in Capharnaum a sea town, in the borders of Zabulon & Nephthali;",
+          "text": "and leaving the city Nazareth, came and dwelt in Capharnaum a sea town, in the borders of Zabulon and Nephthali;",
           "xrefs": [
             "Luc. 4, 14."
           ]
@@ -673,7 +663,7 @@
         },
         {
           "verse": 15,
-          "text": "<cr>[1]</cr> <i>Land of Zabulon & land of Nephthali, the way of the sea beyond Jordan of Galilee, of the Gentiles:</i>",
+          "text": "<i>Land of Zabulon and land of Nephthali, the way of the sea beyond Jordan of Galilee, of the Gentiles:</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Esa. 9, 1."
@@ -682,7 +672,7 @@
         },
         {
           "verse": 16,
-          "text": "<i>the people that sat in darkness, hath seen great light:</i> & to them that sat in a country of the shadow of death, <i>light is risen to them.</i>"
+          "text": "<i>the people that sat in darkness, hath seen great light:</i> and to them that sat in a country of the shadow of death, <i>light is risen to them.</i>"
         },
         {
           "verse": 17,
@@ -696,7 +686,7 @@
         },
         {
           "verse": 18,
-          "text": "<cr>[1]</cr> And <sc>Jesus</sc> <na>[2]</na> walking by the sea of Galilee, saw two brethren, Simon who is called Peter, and Andrew his brother, casting a net into the sea (for they were fishers)",
+          "text": "<na>[2]</na> And <sc>Jesus</sc> <cr>[1]</cr> walking by the sea of Galilee, saw two brethren, Simon who is called Peter, and Andrew his brother, casting a net into the sea (for they were fishers)",
           "cross_refs": [
             {
               "text": "Lu. 5, 1."
@@ -706,7 +696,7 @@
             {
               "label": "2",
               "text": "The Gospel upon S. Andrew's day.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -739,7 +729,7 @@
         },
         {
           "verse": 23,
-          "text": "And <sc>Jesus</sc> went round about all Galilee, teaching in their Synagogues, & preaching the Gospel of the Kingdom: and healing every malady, and every infirmity, in the people.",
+          "text": "And <sc>Jesus</sc> went round about all Galilee, teaching in their Synagogues, and preaching the Gospel of the Kingdom: and healing every malady, and every infirmity, in the people.",
           "has_annotation": true
         },
         {
@@ -776,7 +766,7 @@
             {
               "label": "1",
               "text": "THE EIGHT Beatitudes: which are a part of the Catechism. The Gospel upon Allhallows' day, and upon the feasts of many Martyrs.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -811,16 +801,16 @@
         },
         {
           "verse": 11,
-          "text": "Blessed are ye when they shall revile you, and persecute you, & speak all that naught is against you, untruly, for my sake:"
+          "text": "Blessed are ye when they shall revile you, and persecute you, and speak all that naught is against you, untruly, for my sake:"
         },
         {
           "verse": 12,
-          "text": "be glad & rejoice, for your reward is very great in Heaven. For so they persecuted the Prophets, that were before you.",
+          "text": "be glad and rejoice, for your reward is very great in Heaven. For so they persecuted the Prophets, that were before you.",
           "has_annotation": true
         },
         {
           "verse": 13,
-          "text": "<cr>[1]</cr> You are the <na>[2]</na> salt of the earth.",
+          "text": "<na>[2]</na> You are the <cr>[1]</cr> salt of the earth.",
           "cross_refs": [
             {
               "text": "Mr. 9, 50. Luc. 14, 34."
@@ -938,7 +928,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "This Prison is taken of very ancient Fathers, for Purgatory: namely <i>S. Cypr. ep. 52. ad Anton. nu. 6.</i>",
+              "text": "This Prison is taken of very ancient Fathers, for Purgatory: namely <i>S. Cypr. ep.</i> 52. <i>ad Anton. nu.</i> 6.",
               "kind": "gloss"
             }
           ]
@@ -962,7 +952,7 @@
         },
         {
           "verse": 30,
-          "text": "And if thy right eye scandalize thee, pluck it out, & cast it from thee. For it is expedient for thee that one of thy limbs perish, rather than thy whole body be cast into hell."
+          "text": "And if thy right eye scandalize thee, pluck it out, and cast it from thee. For it is expedient for thee that one of thy limbs perish, rather than thy whole body be cast into hell."
         },
         {
           "verse": 31,
@@ -993,7 +983,7 @@
           "text": "Again you have heard that it was said to them of old, <cr>[1]</cr> Thou shalt not commit perjury: but thou shalt perform thy oaths to our Lord.",
           "cross_refs": [
             {
-              "text": "Exo. 20, 7. Lev. 19, 11."
+              "text": "Exo. 20, 7. Leu. 19, 11."
             }
           ]
         },
@@ -1011,7 +1001,7 @@
         },
         {
           "verse": 37,
-          "text": "Let your talk be yea, yea: no, no: and that which is over & above these, is of evil."
+          "text": "Let your talk be yea, yea: no, no: and that which is over and above these, is of evil."
         },
         {
           "verse": 38,
@@ -1049,10 +1039,10 @@
         },
         {
           "verse": 43,
-          "text": "<cr>[1]</cr> You have heard that it was said, <na>[2]</na> Thou shalt love thy neighbour, & <na>[3]</na> hate thine enemy.",
+          "text": "<na>[2]</na> You have heard that it was said, <cr>[1]</cr> Thou shalt love thy neighbour, and <na>[3]</na> hate thine enemy.",
           "cross_refs": [
             {
-              "text": "Lev. 19, 18."
+              "text": "Leu. 19, 18."
             }
           ],
           "notes": [
@@ -1074,7 +1064,7 @@
         },
         {
           "verse": 45,
-          "text": "that you may be the children of your father which is in heaven, who maketh his sun to rise upon good & bad, and raineth upon just and <na>[1]</na> unjust.",
+          "text": "that you may be the children of your father which is in heaven, who maketh his sun to rise upon good and bad, and raineth upon just and <na>[1]</na> unjust.",
           "notes": [
             {
               "label": "1",
@@ -1096,7 +1086,7 @@
           "text": "Be you perfect therefore, as also your heavenly Father is perfect."
         }
       ],
-      "summary": "First, 3. he promiseth rewards, 13. and he layeth before the Apostles their offices. 17. Secondly, he protesteth unto us that we must keep the commandments, and that more exactly than the Scribes and Pharisees, whose justice was counted most perfit: but yet that it was unsufficient, he sheweth in the precepts of 21. Murder, 27. Adultery, 31. Divorce, 33. Swearing, 38. Revenge, 42. Usury, 43. Enemies. <na>[1]</na>",
+      "summary": "First, 3. he promiseth rewards, 13. and he layeth before the Apostles their office. 17. Secondly, he protesteth unto us that we must keep the commandments, and that more exactly than the Scribes and Pharisees, whose justice was counted most perfit: but yet that it was unsufficient, he sheweth in the precepts of 21. Murder, 27. Adultery, 31. Divorce, 33. Swearing, 38. Revenge, 42. Usury, 43. Enemies. <na>[1]</na>",
       "summary_notes": [
         {
           "marker": 1,
@@ -1134,7 +1124,7 @@
         },
         {
           "verse": 5,
-          "text": "And when ye <na>[1]</na> pray, you shall not be as the hypocrites, that love to stand and pray in the Synagogues & corners of the streets, that they may be seen of men: Amen I say to you, they have received their reward.",
+          "text": "And when ye <na>[1]</na> pray, you shall not be as the hypocrites, that love to stand and pray in the Synagogues and corners of the streets, that they may be seen of men: Amen I say to you, they have received their reward.",
           "has_annotation": true,
           "notes": [
             {
@@ -1169,7 +1159,7 @@
             {
               "label": "2",
               "text": "The PATER NOSTER.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -1245,7 +1235,7 @@
         },
         {
           "verse": 19,
-          "text": "<cr>[1]</cr> Heap not up to yourselves treasures on the earth: where the rust and moth do corrupt, & where thieves dig through and steal.",
+          "text": "<cr>[1]</cr> Heap not up to yourselves treasures on the earth: where the rust and moth do corrupt, and where thieves dig through and steal.",
           "cross_refs": [
             {
               "text": "Luc. 12, 33."
@@ -1279,7 +1269,7 @@
         },
         {
           "verse": 24,
-          "text": "<cr>[1]</cr> No man can <na>[2]</na> serve two masters. For either he will hate the one, and love the other: or he will sustain the one, and contemn the other. You cannot serve God and Mammon.",
+          "text": "<na>[2]</na> No man can <cr>[1]</cr> serve two masters. For either he will hate the one, and love the other: or he will sustain the one, and contemn the other. You cannot serve God and Mammon.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -1290,7 +1280,7 @@
             {
               "label": "2",
               "text": "The Gospel on the 14 Sunday after Pentecost.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -1381,12 +1371,12 @@
         },
         {
           "verse": 6,
-          "text": "Give not that which is holy to dogs: neither cast ye your pearls before swine, lest perhaps they tread them with their feet, & turning, all to tear you.",
+          "text": "Give not that which is holy to dogs: neither cast ye your pearls before swine, lest perhaps they tread them with their feet, and turning, all to tear you.",
           "has_annotation": true
         },
         {
           "verse": 7,
-          "text": "<cr>[1]</cr> Ask, and it shall be given you: seek, and you shall find, knock, & it shall be opened to you.",
+          "text": "<cr>[1]</cr> Ask, and it shall be given you: seek, and you shall find, knock, and it shall be opened to you.",
           "cross_refs": [
             {
               "text": "Lu. 11, 9."
@@ -1440,7 +1430,7 @@
         },
         {
           "verse": 14,
-          "text": "How narrow is the gate, and strait is the way that leadeth to life: & few there are that find it!"
+          "text": "How narrow is the gate, and strait is the way that leadeth to life: and few there are that find it!"
         },
         {
           "verse": 15,
@@ -1495,7 +1485,7 @@
         },
         {
           "verse": 24,
-          "text": "<cr>[1]</cr> Every one therefore that heareth these words, and doeth them, shall be likened to a wise man that built his house upon a rock,",
+          "text": "<cr>[1]</cr> Every one therefore that heareth these my words, and doeth them, shall be likened to a wise man that built his house upon a rock,",
           "cross_refs": [
             {
               "text": "Luc. 6, 47."
@@ -1512,7 +1502,7 @@
         },
         {
           "verse": 27,
-          "text": "and the rain fell, and the floods came, and the winds blew, and they beat against that house, and it fell, & the fall thereof was great."
+          "text": "and the rain fell, and the floods came, and the winds blew, and they beat against that house, and it fell, and the fall thereof was great."
         },
         {
           "verse": 28,
@@ -1569,7 +1559,7 @@
           "has_annotation": true,
           "cross_refs": [
             {
-              "text": "Lev. 14, 2."
+              "text": "Leu. 14, 2."
             }
           ],
           "xrefs": [
@@ -1578,7 +1568,7 @@
         },
         {
           "verse": 5,
-          "text": "<cr>[1]</cr> And <na>[2]</na> when he was entered into Capharnaum, there came to him a Centurion, beseeching him,",
+          "text": "<na>[2]</na> And <cr>[1]</cr> when he was entered into Capharnaum, there came to him a Centurion, beseeching him,",
           "cross_refs": [
             {
               "text": "Lu. 7, 1."
@@ -1587,8 +1577,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon the Thursday after Ashwednesday. And also in Mass for the sick.",
-              "kind": "gloss"
+              "text": "The Gospel upon the Thursday after Ashwednesday. And also in Mass for the sick. Lu. 7, 1.",
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -1605,7 +1595,7 @@
         },
         {
           "verse": 8,
-          "text": "And the Centurion making answer, said: Lord, I am not worthy that thou shouldest enter under my roof: but only say the word, & my boy shall be healed.",
+          "text": "And the Centurion making answer, said: Lord, I am not worthy that thou shouldest enter under my roof: but only say the word, and my boy shall be healed.",
           "has_annotation": true
         },
         {
@@ -1618,7 +1608,7 @@
         },
         {
           "verse": 11,
-          "text": "And I say to you that many shall come from the East and West, and shall sit down with Abraham, and Isaac, & Jacob in the Kingdom of Heaven:"
+          "text": "And I say to you that many shall come from the East and West, and shall sit down with Abraham, and Isaac, and Jacob in the Kingdom of Heaven:"
         },
         {
           "verse": 12,
@@ -1654,10 +1644,10 @@
         },
         {
           "verse": 17,
-          "text": "that it might be fulfilled, which was spoken, by Esay the Prophet, saying: <cr>[1]</cr> <i>He took our infirmities, and bare our diseases.</i>",
+          "text": "that it might be fulfilled, which was spoken, by Esay the Prophet, saying: <i>He took our infirmities, and bare our diseases.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Esa. 53, 4. 1. Pet. 2, 24. Lu. 9, 57."
+              "text": "Esa. 53, 4. 1. Pet. 2, 24."
             }
           ],
           "xrefs": [
@@ -1673,7 +1663,12 @@
         },
         {
           "verse": 19,
-          "text": "And a certain Scribe came, and said to him: Master, I will follow thee whithersoever thou shalt go."
+          "text": "And a <cr>[1]</cr> certain Scribe came, and said to him: Master, I will follow thee whithersoever thou shalt go.",
+          "cross_refs": [
+            {
+              "text": "Lu. 9, 57."
+            }
+          ]
         },
         {
           "verse": 20,
@@ -1698,7 +1693,7 @@
         },
         {
           "verse": 23,
-          "text": "<cr>[1]</cr> And <na>[2]</na> when he entered into the boat, his Disciples followed him:",
+          "text": "<na>[2]</na> And <cr>[1]</cr> when he entered into the boat, his Disciples followed him:",
           "cross_refs": [
             {
               "text": "Mar. 4, 36. Lu. 8, 22."
@@ -1708,7 +1703,7 @@
             {
               "label": "2",
               "text": "The Gospel on the 4. Sunday after the Epiphany.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -1746,7 +1741,7 @@
         },
         {
           "verse": 29,
-          "text": "And behold they cried saying: What is between us & thee <sc>Jesus</sc> the Son of God? art thou come hither to torment us before the time."
+          "text": "And behold they cried saying: What is between us and thee <sc>Jesus</sc> the Son of God? art thou come hither to torment us before the time."
         },
         {
           "verse": 30,
@@ -1834,7 +1829,7 @@
         },
         {
           "verse": 9,
-          "text": "<cr>[1]</cr> And <na>[2]</na> when <sc>Jesus</sc> passed forth from thence, he saw a man sitting in the custom-house, named Matthew; And he saith to him: Follow me. And he arose up, and followed him.",
+          "text": "<na>[2]</na> And <cr>[1]</cr> when <sc>Jesus</sc> passed forth from thence, he saw a man sitting in the custom-house, named Matthew; And he saith to him: Follow me. And he arose up, and followed him.",
           "cross_refs": [
             {
               "text": "Mar. 2, 14. Luc. 5, 27."
@@ -1843,8 +1838,9 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Matthew's day. Sept. 21.",
-              "kind": "lectionary"
+              "text": "The Gospel upon S. Matthew's day.",
+              "kind": "lectionary",
+              "table_text": "The Gospel upon S. Matthew's day. Sept. 21."
             }
           ]
         },
@@ -1862,7 +1858,7 @@
         },
         {
           "verse": 13,
-          "text": "But go your ways & learn what it is, <cr>[1]</cr> <i>I will mercy, & not sacrifice.</i> For I am not come to call the just, but sinners.",
+          "text": "But go your ways and learn what it is, <i>I will mercy, and not sacrifice.</i> For I am not come to call the just, but sinners. <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -1892,7 +1888,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Christ signifieth that the Church shall use fasting days after his Ascension. <i>Epiph. in Comp. fid. Cath. Aug. ep. 80.</i>",
+              "text": "Christ signifieth that the Church shall use fasting days after his Ascension. <i>Epiph. in Comp. fid. Cath. Aug. ep.</i> 80.",
               "kind": "gloss"
             }
           ]
@@ -1918,7 +1914,7 @@
             {
               "label": "2",
               "text": "The Gospel upon the 23. Sunday after Pentecost.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -1949,7 +1945,7 @@
         },
         {
           "verse": 23,
-          "text": "And when <sc>Jesus</sc> was come into the house of the Governor, & saw minstrels and the multitude keeping a stir,"
+          "text": "And when <sc>Jesus</sc> was come into the house of the Governor, and saw minstrels and the multitude keeping a stir,"
         },
         {
           "verse": 24,
@@ -2005,7 +2001,7 @@
           "text": "But <cr>[1]</cr> the Pharisees said: <na>[2]</na> In the prince of devils he casteth out devils.",
           "cross_refs": [
             {
-              "text": "Mat. 12, 24."
+              "text": "Mt. 12, 24."
             }
           ],
           "notes": [
@@ -2044,7 +2040,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> having called his twelve disciples together, <cr>[1]</cr> he gave them power over unclean spirits, that they should cast them out, & should cure all manner of disease, & all manner of infirmity.",
+          "text": "<sc>And</sc> having called his twelve disciples together, <cr>[1]</cr> he gave them power over unclean spirits, that they should cast them out, and should cure all manner of disease, and all manner of infirmity.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -2062,11 +2058,11 @@
         },
         {
           "verse": 3,
-          "text": "James of Zebedee, and John his brother, Philip and Barthlemew, Thomas and Matthew the publican, and James of Alphæus, and Thaddæus,"
+          "text": "James of Zebedee, and John his brother, Philip and Bartholomew, Thomas and Matthew the publican, and James of Alphæus, and Thaddæus,"
         },
         {
           "verse": 4,
-          "text": "Simon Cananæus, & Judas Iscariot, who also betrayed him."
+          "text": "Simon Cananæus, and Judas Iscariot, who also betrayed him."
         },
         {
           "verse": 5,
@@ -2214,14 +2210,7 @@
         },
         {
           "verse": 26,
-          "text": "<na>[1]</na> Therefore fear ye not them. For nothing is hid, that shall not be revealed: and secret, that shall not be known.",
-          "notes": [
-            {
-              "label": "1",
-              "text": "The Gospel for some Martyrs, not Bishops.",
-              "kind": "gloss"
-            }
-          ]
+          "text": "Therefore fear ye not them. For nothing is hid, that shall not be revealed: and secret, that shall not be known."
         },
         {
           "verse": 27,
@@ -2272,7 +2261,7 @@
         },
         {
           "verse": 34,
-          "text": "<cr>[1]</cr> Do not ye think <na>[2]</na> that I came to send peace into the earth: I came not to send peace, but the sword.",
+          "text": "<na>[2]</na> Do not ye think <cr>[1]</cr> that I came to send peace into the earth: I came not to send peace, but the sword.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -2282,8 +2271,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Augustine's day our Apostle's. Maij 26. And for some Martyrs not Bishops.",
-              "kind": "gloss"
+              "text": "The Gospel upon a Martyr's day that is not a Bishop.",
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -2335,7 +2324,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The reward for harbouring & helping any blessed just person suffering for his justice and conscience.",
+              "text": "The reward for harbouring and helping any blessed just person suffering for his justice and conscience.",
               "kind": "gloss"
             }
           ]
@@ -2353,17 +2342,14 @@
           ]
         }
       ],
-      "summary": "He giveth to the Twelve the power of Miracles, and so sendeth them to the lost sheep of the Jews. 5. with instructions accordingly: 10. and by occasion of the sending foretelleth of the persecutions after his Ascension, arming them and all other against the same, 40. and also exhorting the people to harbour his servants in such times of persecution.",
-      "summary_continuation": {
-        "text": "in such times of persecution."
-      }
+      "summary": "He giveth to the Twelve the power of Miracles, and so sendeth them to the lost sheep of the Jews. 5. with instructions accordingly: 10. and by occasion of the sending foretelleth of the persecutions after his Ascension, arming them and all other against the same, 40. and also exhorting the people to harbour his servants in such times of persecution."
     },
     {
       "chapter": 11,
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> it came to pass: when <sc>Jesus</sc> had done commanding his twelve Disciples, he passed from thence, to teach & preach in their cities."
+          "text": "<sc>And</sc> it came to pass: when <sc>Jesus</sc> had done commanding his twelve Disciples, he passed from thence, to teach and preach in their cities."
         },
         {
           "verse": 2,
@@ -2424,7 +2410,7 @@
         },
         {
           "verse": 10,
-          "text": "For this is he of whom it is written: <cr>[1]</cr> <i>Behold I send mine Angel before thy face, which shall prepare thy way before thee.</i>",
+          "text": "For this is he of whom it is written: <i>Behold I send mine Angel before thy face, which shall prepare thy way before thee.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mal. 3, 1."
@@ -2518,7 +2504,7 @@
         },
         {
           "verse": 21,
-          "text": "Woe be to thee Corozain, woe be to thee Beth-saida: for if in Tyre & Sidon had been wrought the miracles that have been wrought in you, they had done penance in haircloth & ashes long ago.",
+          "text": "Woe be to thee Corozain, woe be to thee Beth-saida: for if in Tyre and Sidon had been wrought the miracles that have been wrought in you, they had done penance in haircloth and ashes long ago.",
           "has_annotation": true
         },
         {
@@ -2535,7 +2521,7 @@
         },
         {
           "verse": 25,
-          "text": "<cr>[1]</cr> At that time <sc>Jesus</sc> answered and said: <na>[2]</na> I confess to thee O Father Lord of Heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them to little ones.",
+          "text": "<na>[2]</na> At that time <sc>Jesus</sc> answered and said: <cr>[1]</cr> I confess to thee O Father Lord of Heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them to little ones.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -2545,7 +2531,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Matthias' day Feb. 24. and upon S. Francis' day Octob. 4. and for many Martyrs, and upon S. Paul's day the first Eremite Ian. 15.",
+              "text": "The Gospel upon S. Matthias' day Feb. 24. and upon S. Francis' day Octob. 4. and for many Martyrs.",
               "kind": "lectionary"
             }
           ],
@@ -2575,10 +2561,7 @@
           "has_annotation": true
         }
       ],
-      "summary": "John the Baptist in prison also doing his diligence, sendeth some of his disciples to Christ: that as they heard, so they might also see his miracles with their eyes. 7 Afterward Christ declareth how worthy of credit John's testimony was: 16 and inveigheth against the Jews, who with neither of their manners of life could be won: 20 no nor with Christ's infinite miracles: 25 praying God's wisdom in this behalf, 27 and calling to himself all <i>such as feel their own burdens.</i>",
-      "summary_continuation": {
-        "text": "God's wisdom in this behalf, 27 and calling to himself all <i>such as feel their own burdens.</i>"
-      }
+      "summary": "John the Baptist in prison also doing his diligence, sendeth some of his disciples to Christ: that as they heard, so they might also see his miracles with their eyes. 7 Afterward Christ declareth how worthy of credit John's testimony was: 16 and inveigheth against the Jews, who with neither of their manners of life could be won: 20 no nor with Christ's infinite miracles: 25 praising God's wisdom in this behalf, 27 and calling to himself all such as feel their own burdens."
     },
     {
       "chapter": 12,
@@ -2616,7 +2599,7 @@
           "text": "how he entered into the house of God, and did eat the loaves of proposition, which it was not lawful for him to eat, nor for them that were with him, <cr>[1]</cr> but for Priests only?",
           "cross_refs": [
             {
-              "text": "Lev. 24, 9."
+              "text": "Leu. 24, 9."
             }
           ],
           "xrefs": [
@@ -2625,7 +2608,7 @@
         },
         {
           "verse": 5,
-          "text": "Or have ye not read in the <cr>[1]</cr> Law, that on Sabboth-days the Priests in the temple do break the Sabboth, & are without blame?",
+          "text": "Or have ye not read in the <cr>[1]</cr> Law, that on Sabboth-days the Priests in the temple do break the Sabboth, and are without blame?",
           "cross_refs": [
             {
               "text": "Nu. 28, 9."
@@ -2641,7 +2624,7 @@
         },
         {
           "verse": 7,
-          "text": "And if you did know what it is, <cr>[1]</cr> <i>I will mercy, and not </i> <na>[2]</na> <i>Sacrifice:</i> you would never have condemned the innocents.",
+          "text": "And if you did know what it is, <i>I will mercy, and not </i> <na>[2]</na> <i>Sacrifice:</i> you would never have condemned the innocents. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Ose. 6, 6."
@@ -2650,7 +2633,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "See the annotation chapter. <i>9, 13.</i>",
+              "text": "See the annotation chapter. 9, 13.",
               "kind": "gloss"
             }
           ],
@@ -2711,10 +2694,10 @@
         },
         {
           "verse": 18,
-          "text": "<cr>[1]</cr> <i>Behold my servant whom I have chosen, my beloved in whom my soul hath well liked. I will put my spirit upon him, and judgement to the Gentiles shall he shew.</i>",
+          "text": "<i>Behold my servant whom I have chosen, my beloved in whom my soul hath well liked. I will put my spirit upon him, and judgement to the Gentiles shall he shew.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Esa. 42, 1."
+              "text": "Es. 42, 1."
             }
           ]
         },
@@ -2724,7 +2707,7 @@
         },
         {
           "verse": 20,
-          "text": "<i>The reed bruised he shall not break, & smoking flax he shall not extinguish: till he cast forth judgement unto victory.</i>"
+          "text": "<i>The reed bruised he shall not break, and smoking flax he shall not extinguish: till he cast forth judgement unto victory.</i>"
         },
         {
           "verse": 21,
@@ -2802,14 +2785,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "It is a man's own free will and election, to be a good tree or an ill tree: to bring forth good fruits or bad. S. Augustine upon this place. <i>li. 2. c. 4. de actis cum Felic. Manichæo.</i>",
+              "text": "It is a man's own free will and election, to be a good tree or an ill tree: to bring forth good fruits or bad. S. Augustine upon this place. <i>li.</i> 2. <i>c.</i> 4. <i>de actis cum Felic. Manichæo.</i>",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 34,
-          "text": "You vipers' broods, how can you speak good things, whereas you are evil? For of the aboundance of the heart the mouth speaketh."
+          "text": "You vipers' broods, how can you speak good things, whereas you are evil? For of the abundance of the heart the mouth speaketh."
         },
         {
           "verse": 35,
@@ -2830,7 +2813,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon Imber Wednesday, the first week of Lent.",
+              "text": "The Gospel upon Wednesday the first week of Lent.",
               "kind": "lectionary"
             }
           ]
@@ -2902,16 +2885,16 @@
         },
         {
           "verse": 46,
-          "text": "<cr>[1]</cr> As he was yet speaking to the multitudes, <na>[2]</na> behold his mother and his brethren stood without, seeking to speak to him.",
+          "text": "<na>[2]</na> As he was yet speaking to the multitudes, <cr>[1]</cr> behold his mother and his brethren stood without, seeking to speak to him.",
           "cross_refs": [
             {
-              "text": "Mar. 3, 31. Luc. 8, 20."
+              "text": "Mar. 3, 31. Luc. 8. 20."
             }
           ],
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon the day of the Seven Brethren &c. Iulij 10.",
+              "text": "The Gospel upon the day of the Seven Brethren etc. Iulij 10.",
               "kind": "lectionary"
             }
           ],
@@ -2937,7 +2920,7 @@
           "text": "For whosoever shall do the will of my Father, that is in Heaven: he is my brother, and sister, and mother."
         }
       ],
-      "summary": "The blindness of the Pharisees about the Sabboth he reproveth by Scriptures, by reason, and by a miracle. 14. and his death being therefore sought by them, he meekly goeth out of the way, according as Esay had prophesied of him. 22. His casting out of devils also he defendeth against them, 31. and setteth forth the danger they stand in for their horrible blasphemy. 38. And because they ask yet for a sign, he sheweth how worthily they shall be damned, as foretelling how the devil shall possess their Nation, 46. and testifying that although he be of their blood, yet not they for this, but such as keep his commandments are dear unto him."
+      "summary": "The blindness of the Pharisees about the Sabboth he reproveth by Scriptures, by reason, and by a miracle. 14. and his death being therefore sought by them, he meekly goeth out of the way, according as Esay had prophesied of him. 22. His casting out of devils also he defendeth against them, 31. and setteth forth the danger they stand in for their horrible blasphemy. 38. And because they ask yet for a sign, he sheweth how worthily they shall be damned, 43. foretelling how the devil shall possess their Nation, 46. and testifying that although he be of their blood, yet not they for this, but such as keep his commandments are dear unto him."
     },
     {
       "chapter": 13,
@@ -2951,7 +2934,7 @@
         },
         {
           "verse": 2,
-          "text": "And <cr>[1]</cr> great multitudes were gathered together unto him, in so much that he went up into a boat & sat: and all the multitude stood in the shore;",
+          "text": "And <cr>[1]</cr> great multitudes were gathered together unto him, in so much that he went up into a boat and sat: and all the multitude stood in the shore;",
           "cross_refs": [
             {
               "text": "Mr. 4, 1. Lu. 8, 4."
@@ -3009,7 +2992,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "When God's word is preached, they properly have ears to hear, that have hearts to obey: and they hearing do not hear, which hear by sense of their body, and obey not by consent of their hearts. <i>Aug. de dono persev. c. 14.</i>",
+              "text": "When God's word is preached, they properly have ears to hear, that have hearts to obey: and they hearing do not hear, which hear by sense of their body, and obey not by consent of their hearts. <i>Aug. de dono persev. c.</i> 14.",
               "kind": "gloss"
             }
           ]
@@ -3061,7 +3044,7 @@
         },
         {
           "verse": 23,
-          "text": "But he that was sown upon good ground: this is he that heareth the word, and understandeth, and bringeth fruit, and yieldeth some an hundred-fold, and other threescore, and another thirty."
+          "text": "But he that was sown upon good ground: this is he that heareth the word, and understandeth, and bringeth fruit, and yieldeth some an hundred-fold, and another threescore, and another thirty."
         },
         {
           "verse": 24,
@@ -3103,7 +3086,7 @@
         },
         {
           "verse": 31,
-          "text": "<cr>[1]</cr> Another parable he proposed unto them, saying: <na>[2]</na> The Kingdom of Heaven is like to a mustard-seed, which a man took and sowed in his field.",
+          "text": "<na>[2]</na> Another parable he proposed unto them, saying: <cr>[1]</cr> The Kingdom of Heaven is like to a mustard-seed, which a man took and sowed in his field.",
           "cross_refs": [
             {
               "text": "Mar. 4, 30. Luc. 13, 18."
@@ -3135,7 +3118,7 @@
         },
         {
           "verse": 35,
-          "text": "that it might be fulfilled which was spoken by the Prophet saying: I will open my mouth in parables, <cr>[1]</cr> <i>I will utter things hidden from the foundation of the world.</i>",
+          "text": "that it might be fulfilled which was spoken by the Prophet saying: I will open my mouth in parables, <i>I will utter things hidden from the foundation of the world.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Psa. 77, 2."
@@ -3151,7 +3134,7 @@
         },
         {
           "verse": 37,
-          "text": "Who made answer & said to them: He that soweth the good seed, is the Son of man."
+          "text": "Who made answer and said to them: He that soweth the good seed, is the Son of man."
         },
         {
           "verse": 38,
@@ -3159,7 +3142,7 @@
         },
         {
           "verse": 39,
-          "text": "And the enemy that sowed them, is the devil. But the harvest, is <na>[1]</na> the end of the world. And the reapers, are the Angels.",
+          "text": "And the enemy that sowed them, is <na>[1]</na> the devil. But the harvest, is the end of the world. And the reapers, are the Angels.",
           "notes": [
             {
               "label": "1",
@@ -3178,7 +3161,7 @@
         },
         {
           "verse": 42,
-          "text": "and shall cast them into the furnace of fire: There shall be weeping & gnashing of teeth."
+          "text": "and shall cast them into the furnace of fire: There shall be weeping and gnashing of teeth."
         },
         {
           "verse": 43,
@@ -3190,8 +3173,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon S. Lucy's day Decemb. 13. And S. Anne Iulij, 26. And for some other Virgins & other holy women.",
-              "kind": "lectionary"
+              "text": "The Gospel for Virgins and other holy women.",
+              "kind": "lectionary",
+              "table_text": "The Gospel upon S. Lucy's day Decemb. 13. And S. Anne Iulij, 26. And for some other Virgins and other holy women."
             }
           ]
         },
@@ -3287,20 +3271,21 @@
         },
         {
           "verse": 2,
-          "text": "and said to his servants: This is John the Baptist: he is risen from the dead, & therefore virtues work in him.",
+          "text": "and said to his servants: This is John the Baptist: he is risen from the dead, and therefore virtues work in him.",
           "xrefs": [
             "Lu. 9, 7. 3, 19."
           ]
         },
         {
           "verse": 3,
-          "text": "For Herod apprehended John and bound him, & put him into prison because of Herodias, his <na>[1]</na> <alt>brother's</alt> wife.",
+          "text": "For Herod apprehended John and bound him, and put him into prison because of Herodias, his <na>[1]</na> <alt>brother's</alt> wife.",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
               "text": "brother Philip's",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -3434,7 +3419,7 @@
         },
         {
           "verse": 26,
-          "text": "And seeing him upon the sea walking, they were troubled saying: That it is a ghost: & for fear they cried out.",
+          "text": "And seeing him upon the sea walking, they were troubled saying: That it is a ghost: and for fear they cried out.",
           "has_annotation": true
         },
         {
@@ -3487,7 +3472,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "See before, chap. <i>9, 20.</i>",
+              "text": "See before, chap. 9, 20.",
               "kind": "gloss"
             }
           ]
@@ -3500,7 +3485,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>Then</sc> <cr>[1]</cr><na>[2]</na> came to him from Jerusalem Scribes and Pharisees, saying:",
+          "text": "<na>[2]</na> <sc>Then</sc> came to him from Jerusalem Scribes and Pharisees, saying: <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mr. 7, 1."
@@ -3530,13 +3515,13 @@
         },
         {
           "verse": 4,
-          "text": "<cr>[1]</cr> <i>Honour father and mother.</i> And: <cr>[2]</cr> <i>He that shall curse father or mother, dying let him die.</i>",
+          "text": "<i>Honour father and mother.</i> And: <i>He that shall curse father or mother, dying let him die.</i> <cr>[1]</cr> <cr>[2]</cr>",
           "cross_refs": [
             {
               "text": "Exo. 20, 12."
             },
             {
-              "text": "Lev. 20, 9."
+              "text": "Leu. 20, 9."
             }
           ],
           "xrefs": [
@@ -3549,7 +3534,7 @@
         },
         {
           "verse": 6,
-          "text": "And shall not honour his father or his mother: & you have made frustrate the commandment of God for your own tradition."
+          "text": "And shall not honour his father or his mother: and you have made frustrate the commandment of God for your own tradition."
         },
         {
           "verse": 7,
@@ -3560,7 +3545,7 @@
         },
         {
           "verse": 8,
-          "text": "<cr>[1]</cr> <i>This People honoureth me with their lips: but their heart is far from me.</i>",
+          "text": "<i>This People honoureth me with their lips: but their heart is far from me.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -3632,7 +3617,7 @@
         },
         {
           "verse": 22,
-          "text": "And behold <cr>[1]</cr> a woman of Chanaan came forth out of those coasts, & crying out, said to him: Have mercy upon me, O Lord the Son of David: my daughter is sore vexed of a devil.",
+          "text": "And behold <cr>[1]</cr> a woman of Chanaan came forth out of those coasts, and crying out, said to him: Have mercy upon me, O Lord the Son of David: my daughter is sore vexed of a devil.",
           "cross_refs": [
             {
               "text": "Mr. 7, 25."
@@ -3668,14 +3653,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "It were a strange case that Christ should commend in this woman a sole faith without good works, that is to say, a dead faith such as could not work by love, and which S. James doubted not to call the faith not of Christians but of Devils. <i>Aug. de Fid. & Op. c. 16.</i>",
+              "text": "It were a strange case that Christ should commend in this woman a sole faith without good works, that is to say, a dead faith such as could not work by love, and which S. James doubted not to call the faith not of Christians but of Devils. <i>Aug. de Fid. and Op. c.</i> 16.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 29,
-          "text": "And when <sc>Jesus</sc> was passed from thence, he came beside the sea of Galilee: & ascending into the mountain, sat there."
+          "text": "And when <sc>Jesus</sc> was passed from thence, he came beside the sea of Galilee: and ascending into the mountain, sat there."
         },
         {
           "verse": 30,
@@ -3690,7 +3675,7 @@
         },
         {
           "verse": 32,
-          "text": "And <cr>[1]</cr> <sc>Jesus</sc> called together his Disciples, and said: I pity the multitude because three days now they continue with me, & have not what to eat: and dismiss them fasting I will not, lest they faint in the way.",
+          "text": "And <cr>[1]</cr> <sc>Jesus</sc> called together his Disciples, and said: I pity the multitude because three days now they continue with me, and have not what to eat: and dismiss them fasting I will not, lest they faint in the way.",
           "cross_refs": [
             {
               "text": "Mr. 8, 1."
@@ -3703,7 +3688,7 @@
         },
         {
           "verse": 34,
-          "text": "And <sc>Jesus</sc> said to them: How many loaves have you? But they said: Seven, & a few little fishes."
+          "text": "And <sc>Jesus</sc> said to them: How many loaves have you? But they said: Seven, and a few little fishes."
         },
         {
           "verse": 35,
@@ -3711,7 +3696,7 @@
         },
         {
           "verse": 36,
-          "text": "And taking the Seven loaves & the fishes, and giving thanks, he brake, & gave it to his Disciples, and <na>[1]</na> the Disciples gave to the people.",
+          "text": "And taking the Seven loaves and the fishes, and giving thanks, he brake, and gave to his Disciples, and <na>[1]</na> the Disciples gave to the people.",
           "notes": [
             {
               "label": "1",
@@ -3726,21 +3711,21 @@
         },
         {
           "verse": 38,
-          "text": "And there were that did eat, four thousand men, beside children & women."
+          "text": "And there were that did eat, four thousand men, beside children and women."
         },
         {
           "verse": 39,
           "text": "And having dismissed the multitude, he went up into a boat, and came into the coasts of Magedan."
         }
       ],
-      "summary": "The Pharisees of Hierusalem coming so far to carp him, he chargeth with a tradition contrary to God's commandment. 10. And to the people he yieldeth the reason of that which they reprove: 15. and again to his Disciples, shewing the ground of the Pharisaical washing (to wit, that meats otherwise defile the soul) to be false. 21. then he goeth aside to hide himself among the Gentiles: where, in a woman he findeth such faith, that he is fain, lest the Gentiles should before the time extort the whole bread, as she had a crumb, to return to the Jews. 34. where (all contrary to those Pharisees) the common people seek wonderfully unto him, and he after he hath cured their diseased, feedeth 4000 of them with seven loaves."
+      "summary": "The Pharisees of Hierusalem coming so far to carp him, he chargeth with a tradition contrary to God's commandment. 10. And to the people he yieldeth the reason of that which they reproved: 15. and again to his Disciples, shewing the ground of the Pharisaical washing (to wit, that meats otherwise defile the soul) to be false. 21. then he goeth aside to hide himself among the Gentiles: where, in a woman he findeth such faith, that he is fain, lest the Gentiles should before the time extort the whole bread, as she had a crumb, to return to the Jews. 34. where (all contrary to those Pharisees) the common people seek wonderfully unto him, and he after he hath cured their diseased, feedeth 4000 of them with seven loaves."
     },
     {
       "chapter": 16,
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr> there came to him the Pharisees and Sadducees tempting: and they demanded him to shew them a sign from Heaven.",
+          "text": "<sc>And</sc> there came to him the Pharisees and Sadducees tempting: and they demanded him to shew them a sign from Heaven. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mar. 8, 12."
@@ -3752,7 +3737,7 @@
         },
         {
           "verse": 2,
-          "text": "<cr>[1]</cr> But he answered & said to them: When it is evening, you say: It will be fair-weather, for the element is red.",
+          "text": "But he answered and said to them: When it is evening, you say: It will be fair-weather, for the element is red. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Luc. 12, 54."
@@ -3761,7 +3746,7 @@
         },
         {
           "verse": 3,
-          "text": "And in the morning: This day there will be a tempest, for the element doth glow and lour. The face therefore of the element you have skill to discern: & the signs of times can you not?"
+          "text": "And in the morning: This day there will be a tempest, for the element doth glow and lour. The face therefore of the element you have skill to discern: and the signs of times can you not?"
         },
         {
           "verse": 4,
@@ -3789,7 +3774,7 @@
         },
         {
           "verse": 6,
-          "text": "<cr>[1]</cr> Who said to them: Look well and beware of the leaven of the Pharisees & Sadducees.",
+          "text": "Who said to them: Look well and beware of the leaven of the Pharisees and Sadducees. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Lu. 12, 1."
@@ -3825,7 +3810,7 @@
         },
         {
           "verse": 11,
-          "text": "Why do you not understand that I said not of bread to you: Beware of the leaven of the Pharisees, & Sadducees?"
+          "text": "Why do you not understand that I said not of bread to you: Beware of the leaven of the Pharisees, and Sadducees?"
         },
         {
           "verse": 12,
@@ -3833,7 +3818,7 @@
         },
         {
           "verse": 13,
-          "text": "<cr>[1]</cr> And <na>[2]</na> <sc>Jesus</sc> came into the quarters of Cæsarea Philippi: and he asked his Disciples, saying: whom say men that the Son of man is?",
+          "text": "<na>[2]</na> And <cr>[1]</cr> <sc>Jesus</sc> came into the quarters of Cæsarea Philippi: and he asked his Disciples, saying: whom say men that the Son of man is?",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -3843,7 +3828,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon SS. Peter and Paul's day Iun. 29. <i>And in Cathedra Petri Romæ, Ian. 18. & Antiochiæ Febr. 22. And Petri ad vincula Aug. 1.</i> And on the day of the creation and coronation of the Pope, and on the Anniversary thereof. And upon S. Leo his day April 11.",
+              "text": "The Gospel upon SS. Peter and Paul's day Iun. 29. <i>And in Cathedra Petri Romæ, Ian.</i> 18. <i>and Antiochiæ Febr.</i> 22. <i>And Petri ad vincula Aug.</i> 1. And on the day of the creation and coronation of the Pope, and on the Anniversary thereof.",
               "kind": "lectionary"
             }
           ],
@@ -3853,7 +3838,7 @@
         },
         {
           "verse": 14,
-          "text": "But they said: Some John the Baptist, & othersome Elias, and others Jeremie, or one of the Prophets.",
+          "text": "But they said: Some John the Baptist, and othersome Elias, and others Jeremie, or one of the Prophets.",
           "has_annotation": true,
           "xrefs": [
             "Luc. 9, 18."
@@ -3865,11 +3850,11 @@
         },
         {
           "verse": 16,
-          "text": "Simon Peter answered & said: Thou art Christ the Son of the living God."
+          "text": "Simon Peter answered and said: Thou art Christ the Son of the living God."
         },
         {
           "verse": 17,
-          "text": "And <sc>Jesus</sc> answering, said to him: Blessed art thou Simon Bar-Jona: because flesh & blood hath not revealed it to thee, but my Father which is in Heaven.",
+          "text": "And <sc>Jesus</sc> answering, said to him: Blessed art thou Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father which is in Heaven.",
           "has_annotation": true
         },
         {
@@ -3878,7 +3863,7 @@
           "has_annotation": true,
           "cross_refs": [
             {
-              "text": "Io. 1, 42. Io. 21, 15."
+              "text": "Io. 1, 42."
             }
           ],
           "notes": [
@@ -3894,8 +3879,13 @@
         },
         {
           "verse": 19,
-          "text": "<i>And I will give to thee the keys of the Kingdom of Heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in the Heavens: and whatsoever thou shalt loose in earth, it shall be loosed also in the Heavens.</i>",
+          "text": "<i>And I</i> <cr>[1]</cr> <i>will give to thee the keys of the Kingdom of Heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in the Heavens: and whatsoever thou shalt loose in earth, it shall be loosed also in the Heavens.</i>",
           "has_annotation": true,
+          "cross_refs": [
+            {
+              "text": "Io. 21, 15."
+            }
+          ],
           "xrefs": [
             "Io. 21, 15."
           ]
@@ -3906,7 +3896,7 @@
         },
         {
           "verse": 21,
-          "text": "From that time <sc>Jesus</sc> began to shew his Disciples, that he must go to Jerusalem, & suffer many things of the Ancients & Scribes and Chief-Priests, and be killed, and the third day rise again."
+          "text": "From that time <sc>Jesus</sc> began to shew his Disciples, that he must go to Jerusalem, and suffer many things of the Ancients and Scribes and Chief-Priests, and be killed, and the third day rise again."
         },
         {
           "verse": 22,
@@ -3918,7 +3908,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This word in Hebrew signifieth an adversary, as <i>3. Reg.</i>",
+              "text": "This word in Hebrew signifieth an adversary, as 3. <i>Reg.</i> 5, 4. and so it is taken here.",
               "kind": "gloss"
             }
           ]
@@ -3929,7 +3919,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "THE Gospel for a Martyr that is a bishop; And upon S. Laurence Eve.",
+              "text": "THE Gospel for a Martyr that is a bishop;",
               "kind": "lectionary"
             }
           ]
@@ -3955,13 +3945,6 @@
               "text": "Mar. 9, 1. Luc. 9, 27."
             }
           ],
-          "notes": [
-            {
-              "label": "1",
-              "text": "<i>Cyr. l. 8. c. 12. Com. in Io.</i>",
-              "kind": "gloss"
-            }
-          ],
           "xrefs": [
             "Mar. 9, 1 · Luc. 9, 27."
           ]
@@ -3974,7 +3957,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr><na>[2]</na> after six days <sc>Jesus</sc> taketh unto him Peter, and James, & John his brother, & bringeth them into a high mountain apart:",
+          "text": "<na>[2]</na> <sc>And</sc> after six days <sc>Jesus</sc> taketh unto him Peter, and James, and John his brother, and bringeth them into a high mountain apart: <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mr. 9, 2. Luc. 9, 28."
@@ -3983,8 +3966,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Transfiguration of our Lord, celebrated in the Church the 6. of Aug. The Gospel of the said feast, & of the 2. Sunday in Lent: and on Imber Saturday before.",
-              "kind": "gloss"
+              "text": "The Transfiguration of our Lord, celebrated in the Church the 6. of Aug. The Gospel of the said feast, and of the 2. Sunday in Lent: and on the Saturday before.",
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -3993,7 +3976,7 @@
         },
         {
           "verse": 2,
-          "text": "<cr>[1]</cr> And he was transfigured before them. And his face did shine as the sun: & his garments became white as snow.",
+          "text": "And he was transfigured before them. And his face did shine as the sun: and his garments became white as snow. <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -4089,12 +4072,12 @@
         },
         {
           "verse": 19,
-          "text": "Then came the Disciples to <sc>Jesus</sc> secretly, and said: Why could we not cast him out?",
+          "text": "Then came the Disciples to <sc>Jesus</sc> secretly, and said: Why could not we cast him out?",
           "has_annotation": true
         },
         {
           "verse": 20,
-          "text": "<sc>Jesus</sc> said to them, because of your incredulity: For, Amen I say to you, if you have faith as a mustard seed, you shall say to this mountain, Remove from thence thither, and it shall remove; and nothing shall be impossible to you.",
+          "text": "<sc>Jesus</sc> said to them, because of your incredulity: For, Amen I say to you, if you have faith as a mustard seed, you shall say to this mountain, Remove from hence thither, and it shall remove; and nothing shall be impossible to you.",
           "has_annotation": true
         },
         {
@@ -4158,7 +4141,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "AT <cr>[1]</cr><na>[2]</na> that hour the Disciples came to <sc>Jesus</sc>, saying: Who, thinkest thou, is the greater in the Kingdom of Heaven?",
+          "text": "<na>[2]</na> AT that hour the Disciples came to <sc>Jesus</sc>, saying: Who, thinkest thou, is the greater in the Kingdom of Heaven? <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -4275,7 +4258,7 @@
         },
         {
           "verse": 15,
-          "text": "<cr>[1]</cr> But <na>[2]</na> if thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother.",
+          "text": "<na>[2]</na> But <cr>[1]</cr> if thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother.",
           "cross_refs": [
             {
               "text": "Luc. 17, 3."
@@ -4339,7 +4322,7 @@
         },
         {
           "verse": 21,
-          "text": "Then came Peter unto him and said: <cr>[1]</cr> Lord, how often shall my brother offend against me, & I forgive him? Until seven times?",
+          "text": "Then came Peter unto him and said: <cr>[1]</cr> Lord, how often shall my brother offend against me, and I forgive him? Until seven times?",
           "cross_refs": [
             {
               "text": "Lu. 17, 4."
@@ -4369,7 +4352,7 @@
             {
               "label": "1",
               "text": "The Gospel upon the 21. Sunday after Pentecost.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -4379,7 +4362,7 @@
         },
         {
           "verse": 25,
-          "text": "And having not whence to repay it, his Lord commanded that he should be sold, and his wife and children, and all that he had, and it to be repayed."
+          "text": "And having not whence to repay it, his Lord commanded that he should be sold, and his wife and children, and all that he had, and it to be repaid."
         },
         {
           "verse": 26,
@@ -4399,7 +4382,7 @@
         },
         {
           "verse": 30,
-          "text": "And he would not: but went his way, and cast him into prison, till he repayed the debt."
+          "text": "And he would not: but went his way, and cast him into prison, till he repaid the debt."
         },
         {
           "verse": 31,
@@ -4415,7 +4398,7 @@
         },
         {
           "verse": 34,
-          "text": "And his Lord being angry delivered him to the tormenters, until he repayed all the debt."
+          "text": "And his Lord being angry delivered him to the tormentors, until he repaid all the debt."
         },
         {
           "verse": 35,
@@ -4429,7 +4412,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr> it came to pass, when <sc>Jesus</sc> had ended these words, he departed from Galilee, and came into the coasts of Jury beyond Jordan,",
+          "text": "<sc>And</sc> it came to pass, when <sc>Jesus</sc> had ended these words, he departed from Galilee, and came into the coasts of Jury beyond Jordan, <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mr. 10, 1."
@@ -4449,14 +4432,15 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel for Marriage, and upon S. Agatha's day. Feb. 5.",
-              "kind": "lectionary"
+              "text": "The Gospel for Marriage. And for S. Agatha Febr. 5.",
+              "kind": "lectionary",
+              "table_text": "The Gospel for Marriage, and upon S. Agatha's day. Feb. 5."
             }
           ]
         },
         {
           "verse": 4,
-          "text": "Who answering, said to them: Have ye not read, that he which did <cr>[1]</cr> <alt>make</alt> from the beginning, <na>[2]</na> <i>made them male & female?</i> And he said:",
+          "text": "Who answering, said to them: Have ye not read, that he which did <na>[2]</na> <alt>make</alt> from the beginning, <i>made them male and female?</i> And he said: <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Gen. 1, 27."
@@ -4466,7 +4450,8 @@
             {
               "label": "2",
               "text": "<i>make man</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ],
           "xrefs": [
@@ -4475,7 +4460,7 @@
         },
         {
           "verse": 5,
-          "text": "<cr>[1]</cr> <i>For this cause, man shall leave father & mother, & shall cleave to his wife, and they two shall be in one flesh.</i>",
+          "text": "<i>For this cause, man shall leave father and mother, and shall cleave to his wife, and they two shall be in one flesh.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Gen. 2, 24."
@@ -4545,7 +4530,7 @@
         },
         {
           "verse": 13,
-          "text": "Then <cr>[1]</cr> were little children presented to him, that he should impose hands upon them & pray. And the Disciples rebuked them.",
+          "text": "Then <cr>[1]</cr> were little children presented to him, that he should impose hands upon them and pray. And the Disciples rebuked them.",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -4582,7 +4567,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "I see not (saith S. Augustine) why Christ should say, if thou wilt have life everlasting, keep the commandments: if without observing of them, by only faith one might be saved. <i>Aug. de Fid. & op. c. 15.</i>",
+              "text": "I see not (saith S. Augustine) why Christ should say, if thou wilt have life everlasting, keep the commandments: if without observing of them, by only faith one might be saved. <i>Aug. de Fid. and op. c.</i> 15.",
               "kind": "gloss"
             }
           ],
@@ -4592,7 +4577,7 @@
         },
         {
           "verse": 18,
-          "text": "He saith to him, which? And <sc>Jesus</sc> said: <cr>[1]</cr> <i>Thou shalt not murder, Thou shalt not commit advoutry, Thou shalt not steal, Thou shalt not bear false witness.</i>",
+          "text": "He saith to him, which? And <sc>Jesus</sc> said: <i>Thou shalt not murder, Thou shalt not commit advoutry, Thou shalt not steal, Thou shalt not bear false witness.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Exo. 20, 13."
@@ -4604,10 +4589,10 @@
         },
         {
           "verse": 19,
-          "text": "<i>Honour thy father & thy mother, </i> <cr>[1]</cr> <i>Thou shalt love thy neighbour as thyself.</i>",
+          "text": "<i>Honour thy father and thy mother, </i> <cr>[1]</cr> <i>Thou shalt love thy neighbour as thyself.</i>",
           "cross_refs": [
             {
-              "text": "* Lev. 19, 18."
+              "text": "* Leu. 19, 18."
             }
           ],
           "xrefs": [
@@ -4620,7 +4605,7 @@
         },
         {
           "verse": 21,
-          "text": "<sc>Jesus</sc> said to him: If thou wilt be perfect, go, sell the things that thou hast, & give to the poor, and thou shalt have treasure in Heaven: and come, follow me.",
+          "text": "<sc>Jesus</sc> said to him: If thou wilt be perfect, go, sell the things that thou hast, and give to the poor, and thou shalt have treasure in Heaven: and come, follow me.",
           "has_annotation": true
         },
         {
@@ -4637,7 +4622,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "S. Mark expoundeth it thus, rich men trusting in their riches. <i>ca. 10, 24.</i>",
+              "text": "S. Mark expoundeth it thus, rich men trusting in their riches. <i>ca.</i> 10, 24.",
               "kind": "gloss"
             }
           ]
@@ -4653,13 +4638,13 @@
         },
         {
           "verse": 27,
-          "text": "<na>[1]</na> Then Peter answering, said to him: Behold we have left all things, & have followed thee: what therefore shall we have?",
+          "text": "<na>[1]</na> Then Peter answering, said to him: Behold we have left all things, and have followed thee: what therefore shall we have?",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon the Conversion of S. Paul. Ian. 25. Also within the Octave, and in a votive Mass of SS. Peter & Paul, and for holy abbots.",
-              "kind": "gloss"
+              "text": "The Gospel upon the Conversion of S. Paul Ian. 25. And in a votive Mass of SS. Peter and Paul, and for holy Abbots.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -4670,11 +4655,11 @@
         },
         {
           "verse": 29,
-          "text": "And every one that hath left house, or brethren, or sisters, or father, or mother, or <na>[1]</na> wife, or children, or lands for my name's sake: shall receive an hundred-fold, & shall possess life everlasting.",
+          "text": "And every one that hath left house, or brethren, or sisters, or father, or mother, or <na>[1]</na> wife, or children, or lands for my name's sake: shall receive an hundred-fold, and shall possess life everlasting.",
           "notes": [
             {
               "label": "1",
-              "text": "Hereof is gathered that the Apostles among other things left their wives also to follow Christ. Hiero. li. 1. adv. Iovin.",
+              "text": "Hereof is gathered that the Apostles among other things left their wives also to follow Christ. Hiero. li. 1. advers. Iovin.",
               "kind": "gloss"
             }
           ],
@@ -4695,7 +4680,7 @@
           ]
         }
       ],
-      "summary": "He answereth the tempting Pharisees, that the ease of a man with his wife shall be in the first institution it was) utterly indissoluble, though for one cause he may be divorced. 10. And thereupon to his Disciples he highly commendeth Single life for heaven. 13. He will have children come unto him. 16 He sheweth what is to be done to enter into life everlasting: 20. What also, for a rich man to be perfect: 27. As also what passing reward they shall have which follow that his counsel of perfection: 29. yea though it be but in some one piece. <na>[1]</na>",
+      "summary": "He answereth the tempting Pharisees, that the case of a man with his wife shall be (as in the first institution it was) utterly indissoluble, though for one cause he may be divorced. 10. And thereupon to his Disciples he highly commendeth Single life for heaven. 13. He will have children come unto him. 16 He sheweth what is to be done to enter into life everlasting: 20. What also, for a rich man to be perfect: 27. As also what passing reward they shall have which follow that his counsel of perfection: 29. yea though it be but in some one piece. <na>[1]</na>",
       "summary_notes": [
         {
           "marker": 1,
@@ -4732,11 +4717,11 @@
         },
         {
           "verse": 5,
-          "text": "And they went their way. And again he went forth about the sixth & the ninth hour: and did likewise."
+          "text": "And they went their way. And again he went forth about the sixth and the ninth hour: and did likewise."
         },
         {
           "verse": 6,
-          "text": "But about the eleventh hour he went forth and found other standing, & he saith to them: What stand you here all the day idle?"
+          "text": "But about the eleventh hour he went forth and found other standing, and he saith to them: What stand you here all the day idle?"
         },
         {
           "verse": 7,
@@ -4768,7 +4753,7 @@
         },
         {
           "verse": 12,
-          "text": "Saying: These last have continued one hour, and thou hast made them equal to us that have borne the burden of the day & the heats."
+          "text": "Saying: These last have continued one hour, and thou hast made them equal to us that have borne the burden of the day and the heats."
         },
         {
           "verse": 13,
@@ -4801,7 +4786,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon Wednesday the 2. week in Lent. And in a votive Mass of the holy Cross.",
+              "text": "The Gospel in a votive Mass of the holy Cross.",
               "kind": "lectionary"
             }
           ],
@@ -4828,7 +4813,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Jame's day. <i>Iul. 25.</i> And <i>S. John's ante portam Latinam Maij 6.</i>",
+              "text": "The Gospel upon S. Jame's day. <i>Iul.</i> 25. And <i>S. John's ante portam Latinam Maij</i> 6.",
               "kind": "lectionary"
             }
           ],
@@ -4838,7 +4823,7 @@
         },
         {
           "verse": 21,
-          "text": "Who said to her: What wilt thou? She saith to him: Say that these my two sons may sit, one at thy right hand, & one at thy left hand in thy Kingdom."
+          "text": "Who said to her: What wilt thou? She saith to him: Say that these my two sons may sit, one at thy right hand, and one at thy left hand in thy Kingdom."
         },
         {
           "verse": 22,
@@ -4861,7 +4846,7 @@
           "text": "And <sc>Jesus</sc> called them unto him, and said: <cr>[1]</cr> You know that the princes of the Gentiles <na>[2]</na> overrule them: and they that are the greater, exercise power against them.",
           "cross_refs": [
             {
-              "text": "Mr. 10, 41. Luc. 22, 25."
+              "text": "Mr. 10, 41. Lu. 22, 25."
             }
           ],
           "notes": [
@@ -4918,30 +4903,20 @@
         },
         {
           "verse": 34,
-          "text": "And <sc>Jesus</sc> having compassion on them, <na>[1]</na> touched their eyes. And immediately they saw, and followed him.",
-          "notes": [
-            {
-              "label": "1",
-              "text": "Our Saviour who always could, and often did cure the diseased, by his only will, or word, here gave sight to these blind men, by touching their eyes with his holy hand.",
-              "kind": "gloss"
-            }
-          ]
+          "text": "And <sc>Jesus</sc> having compassion on them, touched their eyes. And immediately they saw, and followed him."
         }
       ],
-      "summary": "To shew how through God's grace the Jews shall be overrun of the Gentiles, although they begin after, he bringeth a parable of men working sooner and later in the vineyard, but the later rewarded in the end even as the first. 17. He revealeth more to his Disciples touching his passion: 20. Bidding the ambitious two suitors to think rather of suffering with him: 24. And teaching us (in the rest of his Disciples) not to be grieved at our Ecclesiastical Superiors, considering they are (as he was himself) to toil for our Salvation. 29. Then going out of Jericho, he giveth sight unto two blind.",
-      "summary_continuation": {
-        "text": "Jericho, he giveth sight unto two blind."
-      }
+      "summary": "To shew how through God's grace the Jews shall be overrun of the Gentiles, although they begin after, he bringeth a parable of men working sooner and later in the vineyard, but the later rewarded in the end even as the first. 17. He revealeth more to his Disciples touching his passion: 20. Bidding the ambitious two suitors to think rather of suffering with him: 24. And teaching us (in the rest of his Disciples) not to be grieved at our Ecclesiastical Superiors, considering they are (as he was himself) to toil for our Salvation. 29. Then going out of Jericho, he giveth sight unto two blind."
     },
     {
       "chapter": 21,
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr><na>[2]</na> when they drew nigh to Jerusalem, and were come to Beth-phagee unto Mount-olivet, then <sc>Jesus</sc> sent two Disciples,",
+          "text": "<na>[2]</na> <sc>And</sc> when they drew nigh to Jerusalem, and were come to Beth-phagee unto Mount-olivet, then <sc>Jesus</sc> sent two Disciples, <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Mr. 11, 1. Luc. 19, 20. Io. 12, 15."
+              "text": "Mr. 11, 1. Lu. 19, 20. Io. 12, 15."
             }
           ],
           "notes": [
@@ -4957,13 +4932,13 @@
         },
         {
           "verse": 2,
-          "text": "<na>[1]</na> saying to them: Go ye into the town that is against you, and immediately you shall find an ass tied and a colt with her: loose them & bring them to me:",
+          "text": "<na>[1]</na> saying to them: Go ye into the town that is against you, and immediately you shall find an ass tied and a colt with her: loose them and bring them to me:",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
               "text": "PALM SUNDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -4983,7 +4958,7 @@
         },
         {
           "verse": 5,
-          "text": "<cr>[1]</cr> <i>Say ye to the daughter of Sion: Behold thy King cometh to thee, meek, & sitting upon an ass and a colt the foal of her that is used to the yoke.</i>",
+          "text": "<i>Say ye to the daughter of Sion: Behold thy King cometh to thee, meek, and sitting upon an ass and a colt the foal of her that is used to the yoke.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Esa. 62, 11. Zach. 9, 9."
@@ -5009,7 +4984,7 @@
         },
         {
           "verse": 9,
-          "text": "and the multitudes that went before and that followed, cried, saying: <cr>[1]</cr> <i>Hosanna to the Son of David: Blessed is he that cometh in the name of our Lord. Hosanna in the highest.</i>",
+          "text": "and the multitudes that went before and that followed, cried, saying: <i>Hosanna to the Son of David: Blessed is he that cometh in the name of our Lord. Hosanna in the highest.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -5026,7 +5001,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon Tuesday in the first week in Lent.",
+              "text": "The Gospel upon Tuesday the first week in Lent.",
               "kind": "lectionary"
             }
           ]
@@ -5040,7 +5015,7 @@
         },
         {
           "verse": 12,
-          "text": "And <cr>[1]</cr> <sc>Jesus</sc> entered into the temple of God, and cast out all that <na>[2]</na> sold and bought in the temple, and the tables of the bankers, & the chairs of them that sold pigeons he overthrew:",
+          "text": "And <cr>[1]</cr> <sc>Jesus</sc> entered into the temple of God, and cast out all that <na>[2]</na> sold and bought in the temple, and the tables of the bankers, and the chairs of them that sold pigeons he overthrew:",
           "cross_refs": [
             {
               "text": "Mr. 11, 15. Lu. 19, 45."
@@ -5059,7 +5034,7 @@
         },
         {
           "verse": 13,
-          "text": "and he saith to them: It is written, <cr>[1]</cr> <i>My house shall be called the house of prayer: but you have made it a den of thieves.</i>",
+          "text": "and he saith to them: It is written, <i>My house shall be called the house of prayer: but you have made it a den of thieves.</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -5076,11 +5051,11 @@
         },
         {
           "verse": 15,
-          "text": "And the chief Priests & Scribes seeing the marvelous things that he did, and the children crying in the temple, & saying, <i>Hosanna to the Son of David;</i> they had indignation,"
+          "text": "And the chief Priests and Scribes seeing the marvelous things that he did, and the children crying in the temple, and saying, <i>Hosanna to the Son of David;</i> they had indignation,"
         },
         {
           "verse": 16,
-          "text": "and said to him: Hearest thou what these say? And <sc>Jesus</sc> said to them: Very well. Have you never read: <cr>[1]</cr> <i>That out of the mouth of infants and sucklings thou hast perfited praise?</i>",
+          "text": "and said to him: Hearest thou what these say? And <sc>Jesus</sc> said to them: Very well. Have you never read: <i>That out of the mouth of infants and sucklings thou hast perfected praise?</i> <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -5102,7 +5077,7 @@
             {
               "label": "1",
               "text": "MONDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -5120,7 +5095,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Jews having the words of the law, and not the deeds, were the fig tree full of leaves, and void of fruit. <i>Aug. de verb. Do. Serm. 44.</i>",
+              "text": "The Jews having the words of the law, and not the deeds, were the fig tree full of leaves, and void of fruit. <i>Aug. de verb. Do. Serm.</i> 44.",
               "kind": "gloss"
             }
           ]
@@ -5131,7 +5106,7 @@
         },
         {
           "verse": 21,
-          "text": "<cr>[1]</cr> And <sc>Jesus</sc> answering said to them: Amen I say to you, <na>[2]</na> if you shall have faith, and stagger not, not only that of the figtree shall you do, but and if you shall say to this mountain, Take up and throw thyself into the sea, it shall be done.",
+          "text": "<na>[2]</na> And <sc>Jesus</sc> answering said to them: Amen I say to you, <cr>[1]</cr> if you shall have faith, and stagger not, not only that of the figtree shall you do, but and if you shall say to this mountain, Take up and throw thyself into the sea, it shall be done.",
           "cross_refs": [
             {
               "text": "Mt. 17, 20."
@@ -5140,8 +5115,8 @@
           "notes": [
             {
               "label": "2",
-              "text": "b TUESDAY.",
-              "kind": "gloss"
+              "text": "TUESDAY.",
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -5208,16 +5183,16 @@
         },
         {
           "verse": 33,
-          "text": "<cr>[1]</cr> An other parable hear ye: A man there was an householder who <na>[2]</na> planted a vineyard, and made a hedge round about it, and digged in it a press, and builded a tower, and let it out to husbandmen: and went forth into a strange country.",
+          "text": "<na>[2]</na> An other parable hear ye: A man there was an householder who <cr>[1]</cr> planted a vineyard, and made a hedge round about it, and digged in it a press, and builded a tower, and let it out to husbandmen: and went forth into a strange country.",
           "cross_refs": [
             {
-              "text": "Es. 5, 1. Mr. 12, 1. Lu. 20. 9."
+              "text": "Es. 5, 1. Mr. 12, 1. Lu. 20, 9."
             }
           ],
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon Friday the 2. week in Lent.",
+              "text": "The Gospel upon Friday the second week in Lent.",
               "kind": "lectionary"
             }
           ],
@@ -5247,7 +5222,7 @@
         },
         {
           "verse": 39,
-          "text": "And apprehending him they cast him forth out of the vineyard, & killed him."
+          "text": "And apprehending him they cast him forth out of the vineyard, and killed him."
         },
         {
           "verse": 40,
@@ -5259,10 +5234,10 @@
         },
         {
           "verse": 42,
-          "text": "<sc>Jesus</sc> saith to them: Have you never read in the Scriptures: <cr>[1]</cr> <i>The stone which the builders rejected, the same is made into the head of the corner? By our Lord was this done, and it is marvelous in our eyes.</i>",
+          "text": "<sc>Jesus</sc> saith to them: Have you never read in the Scriptures: <i>The stone which the builders rejected, the same is made into the head of the corner? By our Lord was this done, and it is marvelous in our eyes.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Psa. 117. 21."
+              "text": "Ps. 117, 22."
             }
           ],
           "xrefs": [
@@ -5294,24 +5269,21 @@
           "text": "And seeking to lay hands upon him, they feared the multitudes: because they held him as a Prophet."
         }
       ],
-      "summary": "Being now come to the place of his Passion, he entereth with humility and triumph together: 12. Sheweth his zeal for the house of God joined with great marvels. 15. And to the Rulers he boldly defendeth the acclamations of the children. 18. He curseth also that fruitless leafy tree: 23. avoucheth his power by the witness of John: 28. and foretelleth in two parables their reprobation (with the Gentiles' vocation) for their wicked deserts, 42. and consequently their irreparable damnation that shall <i>ensue thereof.</i> <na>[1]</na>",
-      "summary_continuation": {
-        "text": "consequently their irreparable damnation that shall <i>ensue thereof.</i> <na>[1]</na>",
-        "notes": [
-          {
-            "label": "1",
-            "text": "THE FIFTH part of this Gospel. Of the Holy Week of his Passion in Hierusalem.",
-            "kind": "head"
-          }
-        ]
-      }
+      "summary": "Being now come to the place of his Passion, he entereth with humility and triumph together: 12. Sheweth his zeal for the house of God joined with great marvels. 15. And to the Rulers he boldly defendeth the acclamations of the children. 18. He curseth also that fruitless leafy tree: 23. avoucheth his power by the witness of John: 28. and foretelleth his in two parables their reprobation (with the Gentiles' vocation) for their wicked deserts, 42. and consequently their irreparable damnation that shall ensue thereof. <na>[1]</na>",
+      "summary_notes": [
+        {
+          "marker": 1,
+          "text": "THE FIFTH part, of the Holy Week of his Passion in Hierusalem.",
+          "kind": "head"
+        }
+      ]
     },
     {
       "chapter": 22,
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And <na>[1]</na> Jesus</sc> answering, spake again in parables to them, saying:",
+          "text": "<na>[1]</na> <sc>And Jesus</sc> answering, spake again in parables to them, saying:",
           "notes": [
             {
               "label": "1",
@@ -5332,7 +5304,7 @@
         },
         {
           "verse": 4,
-          "text": "Again he sent other servants, saying: Tell them that were invited, Behold I have prepared my dinner; my beeves & fatlings are killed, and all things are ready: come ye to the marriage."
+          "text": "Again he sent other servants, saying: Tell them that were invited, Behold I have prepared my dinner; my beeves and fatlings are killed, and all things are ready: come ye to the marriage."
         },
         {
           "verse": 5,
@@ -5377,7 +5349,7 @@
         },
         {
           "verse": 13,
-          "text": "Then the king said to the waiters: Bind his hands and feet, and cast him into the utter darkness: there shall be weeping & gnashing of teeth."
+          "text": "Then the king said to the waiters: Bind his hands and feet, and cast him into the utter darkness: there shall be weeping and gnashing of teeth."
         },
         {
           "verse": 14,
@@ -5385,17 +5357,10 @@
         },
         {
           "verse": 15,
-          "text": "<cr>[1]</cr><na>[2]</na> Then the Pharisees departing, consulted among themselves for to entrap him in his talk.",
+          "text": "<cr>[1]</cr> Then the Pharisees departing, consulted among themselves for to entrap him in his talk.",
           "cross_refs": [
             {
               "text": "Mr. 12, 13. Lu. 20, 20."
-            }
-          ],
-          "notes": [
-            {
-              "label": "2",
-              "text": "The Gospel upon the 22. Sunday after Pentecost.",
-              "kind": "gloss"
             }
           ],
           "xrefs": [
@@ -5442,10 +5407,13 @@
         },
         {
           "verse": 23,
-          "text": "<cr>[1]</cr> That day there came to him the Sadducees, that say there is no resurrection, and asked him,",
+          "text": "<cr>[1]</cr> That day there came to him the Sadducees, that say there is no resurrection, <cr>[2]</cr> and asked him,",
           "cross_refs": [
             {
-              "text": "Mr. 12, 18. Lu. 20, 27. Act. 23, 6."
+              "text": "* Mr. 12, 18. Lu. 20, 27."
+            },
+            {
+              "text": "Act. 23, 6."
             }
           ],
           "xrefs": [
@@ -5454,7 +5422,7 @@
         },
         {
           "verse": 24,
-          "text": "saying: Master, Moyses said, <cr>[1]</cr> <i>If a man die not having a child, that his brother marry his wife, and raise up seed to his brother.</i>",
+          "text": "saying: Master, Moyses said, <i>If a man die not having a child, that his brother marry his wife, and raise up seed to his brother.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Deu. 25, 5."
@@ -5498,7 +5466,7 @@
         },
         {
           "verse": 32,
-          "text": "<cr>[1]</cr> <i>I am the God of Abraham, and the God of Isaac, and the God of Jacob?</i> He is not God of the dead, but of the living.",
+          "text": "<i>I am the God of Abraham, and the God of Isaac, and the God of Jacob?</i> He is not God of the dead, but of the living. <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -5542,7 +5510,7 @@
         },
         {
           "verse": 37,
-          "text": "<sc>Jesus</sc> said to him: <cr>[1]</cr> <i>Thou shalt love the Lord thy God from thy whole heart, and with thy whole soul, and with thy whole mind.</i>",
+          "text": "<sc>Jesus</sc> said to him: <i>Thou shalt love the Lord thy God from thy whole heart, and with thy whole soul, and with thy whole mind.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Deut. 6, 5."
@@ -5551,14 +5519,14 @@
         },
         {
           "verse": 38,
-          "text": "This is the greatest & the first commandment."
+          "text": "This is the greatest and the first commandment."
         },
         {
           "verse": 39,
-          "text": "And the second is like to this: <cr>[1]</cr> <i>Thou shalt love thy neighbour as thyself.</i>",
+          "text": "And the second is like to this: <i>Thou shalt love thy neighbour as thyself.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Lev. 19, 18."
+              "text": "Leu. 19, 18."
             }
           ],
           "xrefs": [
@@ -5595,7 +5563,7 @@
         },
         {
           "verse": 44,
-          "text": "<cr>[1]</cr> <i>The Lord said to my Lord, sit on my right hand, until I put thine enemies the foot-stool of thy feet?</i>",
+          "text": "<i>The Lord said to my Lord, sit on my right hand, until I put thine enemies the foot-stool of thy feet?</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Ps. 109. 1."
@@ -5621,7 +5589,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>Then <na>[1]</na> Jesus</sc> spake to the multitudes and to his Disciples,",
+          "text": "<na>[1]</na> <sc>Then Jesus</sc> spake to the multitudes and to his Disciples,",
           "notes": [
             {
               "label": "1",
@@ -5645,7 +5613,7 @@
         },
         {
           "verse": 4,
-          "text": "For <cr>[1]</cr> they bind heavy burdens & importable: & put them upon men's shoulders: but with a finger of their own they will not move them.",
+          "text": "For <cr>[1]</cr> they bind heavy burdens and importable: and put them upon men's shoulders: but with a finger of their own they will not move them.",
           "cross_refs": [
             {
               "text": "Luc. 11, 46. Act. 15, 10."
@@ -5654,7 +5622,7 @@
         },
         {
           "verse": 5,
-          "text": "But they do all their works for to be seen of men. For they make broad their <cr>[1]</cr> phylacteries, and enlarge their <na>[2]</na> fringes.",
+          "text": "But they do all their works for to be seen of men. For they make broad their <na>[2]</na> phylacteries, and enlarge their <cr>[1]</cr> fringes.",
           "cross_refs": [
             {
               "text": "Deu. 22, 12. Nu. 15, 38."
@@ -5723,7 +5691,7 @@
         },
         {
           "verse": 13,
-          "text": "But woe to you Scribes & Pharisees, hypocrites: because you shut the Kingdom of Heaven before men. For yourselves do not enter in: & those that are going in, you suffer not to enter.",
+          "text": "But woe to you Scribes and Pharisees, hypocrites: because you shut the Kingdom of Heaven before men. For yourselves do not enter in: and those that are going in, you suffer not to enter.",
           "has_annotation": true
         },
         {
@@ -5776,7 +5744,7 @@
         },
         {
           "verse": 23,
-          "text": "Woe to you Scribes and Pharisees, hypocrites: because you tithe mint, and anise, and cummin, and have left the weightier things of the law, judgement, and mercy, and faith. These things you ought to have done, & not to have omitted those."
+          "text": "Woe to you Scribes and Pharisees, hypocrites: because you tithe mint, and anise, and cummin, and have left the weightier things of the law, judgement, and mercy, and faith. These things you ought to have done, and not to have omitted those."
         },
         {
           "verse": 24,
@@ -5789,7 +5757,8 @@
             {
               "label": "1",
               "text": "<i>they are full.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -5808,7 +5777,7 @@
         },
         {
           "verse": 29,
-          "text": "Woe to you Scribes and Pharisees, Hypocrites: because you build the Prophets' sepulchres, and garnish the monuments of just men,",
+          "text": "Woe to you Scribes and Pharisees, ye Hypocrites: because you build the Prophets' sepulchres, and garnish the monuments of just men,",
           "has_annotation": true
         },
         {
@@ -5829,18 +5798,18 @@
         },
         {
           "verse": 34,
-          "text": "<na>[1]</na> Therefore behold I send unto you Prophets, and wise men, and Scribes, and of them you shall kill & crucify, and of them you shall scourge in your Synagogues, and persecute from city into city:",
+          "text": "<na>[1]</na> Therefore behold I send unto you Prophets, and wise men, and Scribes, and of them you shall kill and crucify, and of them you shall scourge in your Synagogues, and persecute from city into city:",
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon S. Steven's day Decemb. 26. And his Invention. Aug. 3.",
-              "kind": "gloss"
+              "text": "The Gospel upon S. Steven's day Decemb. 26.",
+              "kind": "lectionary"
             }
           ]
         },
         {
           "verse": 35,
-          "text": "that upon you may come all the just blood that was shed upon the earth, from the blood of <cr>[1]</cr> Abel the just, even unto the blood of <cr>[2]</cr> Zacharias the son of Barachias, whom you murdered between the temple & the altar.",
+          "text": "that upon you may come all the just blood that was shed upon the earth, from the blood of <cr>[1]</cr> Abel the just, even unto the blood of <cr>[2]</cr> Zacharias the son of Barachias, whom you murdered between the temple and the altar.",
           "cross_refs": [
             {
               "text": "Gen. 4, 8."
@@ -5893,7 +5862,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And <cr>[1]</cr> Jesus</sc> being gone out of the temple, went. And his Disciples came to shew him the buildings of the temple.",
+          "text": "<sc>And Jesus</sc> being gone out of the temple, went. And his Disciples came to shew him the buildings of the temple. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mr. 13, 1. Lu. 21, 5."
@@ -5915,8 +5884,8 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel for a votive Mass in time of war, & for many Martyrs.",
-              "kind": "gloss"
+              "text": "The Gospel for a votive Mass in time of war, and for many Martyrs.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -5928,7 +5897,7 @@
             {
               "label": "1",
               "text": "TUESDAY night.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -5939,7 +5908,7 @@
         },
         {
           "verse": 6,
-          "text": "For you shall hear of wars, & bruits of wars. See that ye be not troubled. For these things must be done, but the end is not yet."
+          "text": "For you shall hear of wars, and bruits of wars. See that ye be not troubled. For these things must be done, but the end is not yet."
         },
         {
           "verse": 7,
@@ -5968,7 +5937,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "There were in the people false Prophets, as among you also shall be lying Masters, which shall bring in Sects of perdition. <i>2. Pet. 2.</i>",
+              "text": "There were in the people false Prophets, as among you also shall be lying Masters, which shall bring in Sects of perdition. 2. <i>Pet.</i> 2.",
               "kind": "gloss"
             }
           ]
@@ -5989,7 +5958,7 @@
         },
         {
           "verse": 15,
-          "text": "<cr>[1]</cr> Therefore when you shall see <na>[2]</na> <i>the abomination of desolation,</i> which was spoken of by Daniel the Prophet, standing in the holy place (he that readeth, let him understand)",
+          "text": "<na>[2]</na> Therefore when you shall see <i>the abomination of desolation,</i> which was spoken of by Daniel the Prophet, standing in the holy place (he that readeth, let him understand) <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -6000,7 +5969,7 @@
             {
               "label": "2",
               "text": "The Gospel upon the last Sunday after Pentecost.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -6039,7 +6008,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Whosoever draweth Christ or his Church from the Communion and fellowship of all Nations Christened, to one corner, town, or Country, believe him not. <i>Aug. de unit. Ec. c. 3.</i>",
+              "text": "Whosoever draweth Christ or his Church from the Communion and fellowship of all Nations Christened, to one corner, town, or Country, believe him not. <i>Aug. de unit. Ec. c.</i> 3.",
               "kind": "gloss"
             }
           ]
@@ -6082,7 +6051,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This sign of the son of man, is the holy Cross, which then shall appear to the Jews to their confusion. <i>Chrys. in Mat. ho. 77.</i> It shall be no less confusion to Heretics that cannot abide the sign thereof.",
+              "text": "This sign of the son of man, is the holy Cross, which then shall appear to the Jews to their confusion. <i>Chrys. in Mat. ho.</i> 77. It shall be no less confusion to Heretics that cannot abide the sign thereof.",
               "kind": "gloss"
             }
           ],
@@ -6129,15 +6098,15 @@
         },
         {
           "verse": 39,
-          "text": "and knew not till the flood came, & took them all: so also shall the coming of the Son of man be."
+          "text": "and knew not till the flood came, and took them all: so also shall the coming of the Son of man be."
         },
         {
           "verse": 40,
-          "text": "Then two shall be in the field: one shall be taken, & one shall be left."
+          "text": "Then two shall be in the field: one shall be taken, and one shall be left."
         },
         {
           "verse": 41,
-          "text": "Two women grinding in the mill: one shall be taken, & one shall be left."
+          "text": "Two women grinding in the mill: one shall be taken, and one shall be left."
         },
         {
           "verse": 42,
@@ -6145,7 +6114,7 @@
         },
         {
           "verse": 43,
-          "text": "<cr>[1]</cr> But this know ye, that <na>[2]</na> if the good-man of the house did know what hour the thief would come, he would surely watch, and would not suffer his house to be broken up.",
+          "text": "<na>[2]</na> But this know ye, that <cr>[1]</cr> if the good-man of the house did know what hour the thief would come, he would surely watch, and would not suffer his house to be broken up.",
           "cross_refs": [
             {
               "text": "1. Thes. 5, 1."
@@ -6154,7 +6123,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Clement martyr his day Novemb. 23. And for some Confessors Bishops.",
+              "text": "The Gospel for a Confessor that is a Bishop. And for S. Clement martyr, Novemb. 23.",
               "kind": "lectionary"
             }
           ]
@@ -6181,15 +6150,15 @@
         },
         {
           "verse": 49,
-          "text": "and shall begin to strike his fellow-servants, and eateth, & drinketh with drunkards:"
+          "text": "and shall begin to strike his fellow-servants, and eateth, and drinketh with drunkards:"
         },
         {
           "verse": 50,
-          "text": "the Lord of that servant shall come in a day that he hopeth not, & an hour that he knoweth not,"
+          "text": "the Lord of that servant shall come in a day that he hopeth not, and an hour that he knoweth not,"
         },
         {
           "verse": 51,
-          "text": "and shall divide him, & appoint his portion with the hypocrites: there shall be weeping and gnashing of teeth."
+          "text": "and shall divide him, and appoint his portion with the hypocrites: there shall be weeping and gnashing of teeth."
         }
       ],
       "summary": "To his Disciples (by occasion of Hierusalem and the Temple's destruction) he foretelleth 4. what things shall be before the consummation of the world, as specially, 14. the Church's full preaching unto all nations: 15. then, what shall be in the very consummation, to wit, Antichrist with his passing great persecution and seduction, but for a short time: 29. then incontinent, the Day of judgement to our great comfort in those miseries under Antichrist. 35 As for the moment, to us it pertaineth not to know it, 37. but rather every man to watch, that we be not unprovided when he cometh to each one particularly by death."
@@ -6199,13 +6168,14 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>Then</sc> <na>[1]</na> shall the Kingdom of Heaven be like to ten virgins, which taking their lamps went forth to meet the bridegroom and the bride.",
+          "text": "<na>[1]</na> <sc>Then</sc> shall the Kingdom of Heaven be like to ten virgins, which taking their lamps went forth to meet the bridegroom and the bride.",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
-              "text": "The Gospel upon S. Catharine's day. Novemb. 25. And for some other holy Virgins.",
-              "kind": "lectionary"
+              "text": "The Gospel for holy Virgins.",
+              "kind": "lectionary",
+              "table_text": "The Gospel upon S. Catharine's day. Novemb. 25. And for some other holy Virgins."
             }
           ]
         },
@@ -6267,16 +6237,16 @@
         },
         {
           "verse": 14,
-          "text": "<cr>[1]</cr> For <na>[2]</na> even as a man going into a strange country, called his servants, and delivered them his goods.",
+          "text": "<na>[2]</na> For <cr>[1]</cr> even as a man going into a strange country, called his servants, and delivered them his goods.",
           "cross_refs": [
             {
-              "text": "Lu. 19, 12."
+              "text": "Luc. 19, 12."
             }
           ],
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel upon S. Nicolas' day Decemb. 6. and for some other Confessors Bishops.",
+              "text": "The Gospel for a Confessor that is a Bishop.",
               "kind": "lectionary"
             }
           ]
@@ -6299,11 +6269,11 @@
         },
         {
           "verse": 19,
-          "text": "But after much time the lord of those servants cometh, & made account with them."
+          "text": "But after much time the lord of those servants cometh, and made account with them."
         },
         {
           "verse": 20,
-          "text": "And there came he that had received the five talents, & offered other five talents, saying: Lord five talents thou didst deliver me, behold <na>[1]</na> I have gained other five besides.",
+          "text": "And there came he that had received the five talents, and offered other five talents, saying: Lord five talents thou didst deliver me, behold <na>[1]</na> I have gained other five besides.",
           "notes": [
             {
               "label": "1",
@@ -6318,11 +6288,11 @@
         },
         {
           "verse": 22,
-          "text": "And there came also he that had received the two talents, & said: Lord two talents thou didst deliver me: behold I have gained other two."
+          "text": "And there came also he that had received the two talents, and said: Lord two talents thou didst deliver me: behold I have gained other two."
         },
         {
           "verse": 23,
-          "text": "His lord said to him: Well-fare thee good & faithful servant: because thou hast been faithful over a few things, I will place thee over many things, enter into the joy of thy lord."
+          "text": "His lord said to him: Well-fare thee good and faithful servant: because thou hast been faithful over a few things, I will place thee over many things, enter into the joy of thy lord."
         },
         {
           "verse": 24,
@@ -6334,7 +6304,7 @@
         },
         {
           "verse": 26,
-          "text": "And his lord answering, said to him: <na>[1]</na> Naughty and slothful servant, thou didst know that I reap where I sow not, & gather where I strawed not:",
+          "text": "And his lord answering, said to him: <na>[1]</na> Naughty and slothful servant, thou didst know that I reap where I sow not, and gather where I strawed not:",
           "notes": [
             {
               "label": "1",
@@ -6396,7 +6366,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This Kingdom then is prepared for those only that do good works: as Christ also signifieth elsewhere, saying that it is not in his power to give it otherwise. <i>See the annot. c. 20. 23.</i>",
+              "text": "This Kingdom then is prepared for those only that do good works: as Christ also signifieth elsewhere, saying that it is not in his power to give it otherwise. <i>See the annot. c.</i> 20. 23.",
               "kind": "gloss"
             }
           ]
@@ -6432,16 +6402,16 @@
         },
         {
           "verse": 42,
-          "text": "For I was an hungred, & you gave me not to eat, I was a thirst, & you gave me not to drink.",
+          "text": "For I was an hungred, and you gave me not to eat, I was a thirst, and you gave me not to drink.",
           "has_annotation": true
         },
         {
           "verse": 43,
-          "text": "I was a stranger, and you took me not in: naked, and you covered me not: sick, & in prison, and you did not visit me."
+          "text": "I was a stranger, and you took me not in: naked, and you covered me not: sick, and in prison, and you did not visit me."
         },
         {
           "verse": 44,
-          "text": "Then they also shall answer him, saying: Lord, when did we see thee an hungred, or a thirst, or a stranger, or naked, or sick, or in prison, & did not minister to thee?"
+          "text": "Then they also shall answer him, saying: Lord, when did we see thee an hungred, or a thirst, or a stranger, or naked, or sick, or in prison, and did not minister to thee?"
         },
         {
           "verse": 45,
@@ -6459,17 +6429,17 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr><na>[2]</na> it came to pass, when <sc>Jesus</sc> had ended all these words, he said to his Disciples:",
+          "text": "<na>[2]</na> <sc>And</sc> it came to pass, when <sc>Jesus</sc> had ended all these words, he said to his Disciples: <cr>[1]</cr>",
           "cross_refs": [
             {
-              "text": "Mr. 14, 1. Luc. 22, 1."
+              "text": "Mr. 14, 1. Lu. 22, 1."
             }
           ],
           "notes": [
             {
               "label": "2",
               "text": "The Passion according to S. Matthew in these two Chapters, is the Gospel at Mass upon Palm Sunday.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -6487,7 +6457,7 @@
             {
               "label": "1",
               "text": "TENEBRÆ-Wednesday.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -6560,7 +6530,7 @@
         },
         {
           "verse": 15,
-          "text": "& said to them: What will you give me, and I will deliver him unto you? But they appointed unto him thirty pieces of silver.",
+          "text": "And said to them: What will you give me, and I will deliver him unto you? But they appointed unto him thirty pieces of silver.",
           "xrefs": [
             "Lu. 22, 3"
           ]
@@ -6571,7 +6541,7 @@
         },
         {
           "verse": 17,
-          "text": "<cr>[1]</cr> And <na>[2]</na> the first day of the Azymes the Disciples came to <sc>Jesus</sc> saying: Where wilt thou that we prepare for thee to eat the Pasch?",
+          "text": "<na>[2]</na> And <cr>[1]</cr> the first day of the Azymes the Disciples came to <sc>Jesus</sc> saying: Where wilt thou that we prepare for thee to eat the Pasch?",
           "cross_refs": [
             {
               "text": "Mr. 14, 12. Lu. 22, 7."
@@ -6581,7 +6551,7 @@
             {
               "label": "2",
               "text": "MAUNDY Thursday.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -6645,7 +6615,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "See the margent note <i>Mar. 14, 23.</i>",
+              "text": "See the margent note <i>Mar.</i> 14, 23.",
               "kind": "gloss"
             }
           ]
@@ -6667,13 +6637,13 @@
             {
               "label": "1",
               "text": "THURSDAY night.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
         {
           "verse": 31,
-          "text": "<cr>[1]</cr> Then <sc>Jesus</sc> saith to them: All you shall be scandalized in me in this night. For it is written: <na>[2]</na> <i>I will strike the Pastor, and the sheep of the flock shall be dispersed.</i>",
+          "text": "<na>[2]</na> Then <sc>Jesus</sc> saith to them: All you shall be scandalized in me in this night. For it is written: <i>I will strike the Pastor, and the sheep of the flock shall be dispersed.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Zach. 13, 7."
@@ -6683,7 +6653,7 @@
             {
               "label": "2",
               "text": "The Nocturne of Matins in the Church's service, answereth to this night part of our Saviour's Passion, and so consequently the other Canonical hours to the rest.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -6734,7 +6704,7 @@
         },
         {
           "verse": 41,
-          "text": "Watch ye, & pray that ye enter not into tentation. The Spirit indeed is prompt, but the flesh weak.",
+          "text": "Watch ye, and pray that ye enter not into tentation. The Spirit indeed is prompt, but the flesh weak.",
           "has_annotation": true
         },
         {
@@ -6866,7 +6836,7 @@
         },
         {
           "verse": 67,
-          "text": "Then did they spit on his face, and buffeted him, & other smote his face with the palms of their hands,"
+          "text": "Then did they spit on his face, and buffeted him, and other smote his face with the palms of their hands,"
         },
         {
           "verse": 68,
@@ -6900,8 +6870,8 @@
           "notes": [
             {
               "label": "1",
-              "text": "To this time the LAUDES do answer in the Church's service.",
-              "kind": "gloss"
+              "text": "To this time the LAUDES do answer in the Churches service.",
+              "kind": "head"
             }
           ]
         },
@@ -6918,7 +6888,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr><na>[2]</na> when morning was come; all the chief Priests and ancients of the people consulted together against <sc>Jesus</sc>, that they might put him to death.",
+          "text": "<na>[2]</na> <sc>And</sc> when morning was come; all the chief Priests and ancients of the people consulted together against <sc>Jesus</sc>, that they might put him to death. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Mr. 15, 1. Lu. 23, 1. Io. 18, 28."
@@ -6928,7 +6898,7 @@
             {
               "label": "2",
               "text": "PRIME, or Hora prima, in the Church's Service.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -6942,7 +6912,7 @@
             {
               "label": "1",
               "text": "GOOD FRIDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -6981,7 +6951,7 @@
         },
         {
           "verse": 9,
-          "text": "Then was fulfilled that which was spoken by Jeremie the Prophet, saying: <cr>[1]</cr> <i>And they took the thirty pieces of silver, the price of the priced, whom they did price of the children of Israel.</i>",
+          "text": "Then was fulfilled that which was spoken by Jeremie the Prophet, saying: <i>And they took the thirty pieces of silver, the price of the priced, whom they did price of the children of Israel.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Zach. 11, 12."
@@ -7018,7 +6988,7 @@
             {
               "label": "1",
               "text": "HORA TERTIA in the Church's Service.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7106,7 +7076,7 @@
             {
               "label": "1",
               "text": "HORA SEXTA in the Church's Service.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7116,7 +7086,7 @@
         },
         {
           "verse": 35,
-          "text": "And after they had crucified him; they divided his garments, casting lots; that it might be fulfilled which was spoken by the Prophet, saying: <cr>[1]</cr> <i>They divided my garments among them; and upon my vesture they did cast lots.</i>",
+          "text": "And after they had crucified him; they divided his garments, casting lots; that it might be fulfilled which was spoken by the Prophet, saying: <i>They divided my garments among them; and upon my vesture they did cast lots.</i> <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Ps. 21, 19."
@@ -7183,7 +7153,7 @@
         },
         {
           "verse": 48,
-          "text": "And incontinent one of them running, took a sponge, & filled it with vinegar; and put it on a reed, and gave him to drink."
+          "text": "And incontinent one of them running, took a sponge, and filled it with vinegar; and put it on a reed, and gave him to drink."
         },
         {
           "verse": 49,
@@ -7200,7 +7170,7 @@
             {
               "label": "1",
               "text": "HORA NONA in the Church's Service.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7231,7 +7201,7 @@
             {
               "label": "1",
               "text": "HORA VESPERARUM, or, Evensong.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7241,23 +7211,23 @@
         },
         {
           "verse": 59,
-          "text": "<na>[1]</na> And Joseph taking the body, wrapt it in clean sindon,",
+          "text": "<na>[1]</na> And Joseph taking the body, wrapped it in clean sindon,",
           "has_annotation": true,
           "notes": [
             {
               "label": "1",
               "text": "HORA COMPLETORII, or, Complin.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
         {
           "verse": 60,
-          "text": "& laid it in his own new monument, which he had hewed out in a rock. And he rolled a great stone to the door of the monument, & went his way."
+          "text": "And laid it in his own new monument, which he had hewed out in a rock. And he rolled a great stone to the door of the monument, and went his way."
         },
         {
           "verse": 61,
-          "text": "And there was there Marie Magdalene, & the other Marie, sitting over against the sepulchre."
+          "text": "And there was there Marie Magdalene, and the other Marie, sitting over against the sepulchre."
         },
         {
           "verse": 62,
@@ -7266,7 +7236,7 @@
             {
               "label": "1",
               "text": "SATURDAY called Sabbatum sanctum.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7276,7 +7246,7 @@
         },
         {
           "verse": 64,
-          "text": "Command therefore the sepulchre to be kept until the third day; lest perhaps his Disciples come, and steal him, & say to the people, he is risen from the dead: and the last error shall be worse than the first."
+          "text": "Command therefore the sepulchre to be kept until the third day; lest perhaps his Disciples come, and steal him, and say to the people, he is risen from the dead: and the last error shall be worse than the first."
         },
         {
           "verse": 65,
@@ -7287,17 +7257,14 @@
           "text": "And they departing, made the sepulchre sure; sealing up the stone, with watchmen."
         }
       ],
-      "summary": "The chief of the Jews accuse him to Pilate the Gentile (his betrayer, and the Judge, and the Judge's wife, testifying in the mean time manifoldly his innocency:) 20. and persuade the common people also not only to prefer the murderer Barabbas, but also to cry, CRUCIFIGE: (All, to the reprobation of their whole nation, and nothing but fulfulling the Scriptures.) 27. After many illusions, 31. he is crucified by the Gentiles. 38. which the Jews seeing, do triumph as if they had now the victory. 45. But even then by many wonderful works he declareth his might, to their confusion 57. Finally being buried, they to make all sure, set soldiers to keep <i>his sepulcher.</i>",
-      "summary_continuation": {
-        "text": "being buried, they to make all sure, set soldiers to keep <i>his sepulcher.</i>"
-      }
+      "summary": "The chief of the Jews accuse him to Pilate the Gentile (his betrayer, and the Judge, and the Judge's wife, testifying in the mean time manifoldly his innocency:) 20. and persuade the common people also not only to prefer the murderer Barabbas, but also to cry, CRUCIFIGE: (All, to the reprobation of their whole nation, and nothing but fulfilling the Scriptures.) 27. After many illusions, 31. he is crucified by the Gentiles. 38. which the Jews seeing, do triumph as if they had now the victory. 45. But even then by many wonderful works he declareth his might, to their confusion 57. Finally being buried, they to make all sure, set soldiers to keep his sepulcher."
     },
     {
       "chapter": 28,
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>And</sc> <cr>[1]</cr><na>[2]</na><na>[3]</na> in the evening of the Sabboth which dawneth on the first of the Sabboth, came Marie Magdalene, and the other Marie to see the sepulchre.",
+          "text": "<na>[2]</na> <na>[3]</na> <sc>And</sc> in the evening of the Sabboth which dawneth on the first of the Sabboth, came Marie Magdalene, and the other Marie to see the sepulchre. <cr>[1]</cr>",
           "has_annotation": true,
           "cross_refs": [
             {
@@ -7307,13 +7274,13 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Gospel for the night Mass of Christ's Resurrection, which is now used to be said on Easter eve.",
-              "kind": "gloss"
+              "text": "The Gospel for the night Mass of Christ's Resurrection, which is now used to be said on Easter eve in the morning.",
+              "kind": "lectionary"
             },
             {
               "label": "3",
               "text": "EASTER day.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -7341,7 +7308,7 @@
           "text": "He is not here, for he is risen, <cr>[1]</cr> as he said. Come, and see the place where our Lord was laid.",
           "cross_refs": [
             {
-              "text": "Mt. 24, 32."
+              "text": "Mt. 26, 32."
             }
           ],
           "xrefs": [
@@ -7412,7 +7379,7 @@
             {
               "label": "1",
               "text": "The Gospel in the feast of the B. Trinity.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },

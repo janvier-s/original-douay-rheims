@@ -70,7 +70,7 @@
         },
         {
           "verse": 10,
-          "text": "And I beseech you, brethren, by the name of our Lord Jesus Christ, that you all say one thing, and that there be no schisms among you: but that you be perfect in one sense, & in one knowledge."
+          "text": "And I beseech you, brethren, by the name of our Lord Jesus Christ, that you all say one thing, and that there be no schisms among you: but that you be perfect in one sense, and in one knowledge."
         },
         {
           "verse": 11,
@@ -78,11 +78,11 @@
         },
         {
           "verse": 12,
-          "text": "And I mean this, for that every one of you saith, I certes am Paul's, & I Apollo's, but I Cephas', and I Christ's.",
+          "text": "And I mean this, for that every one of you saith, I certes am Paul's, and I Apollo's, but I Cephas', and I Christ's.",
           "notes": [
             {
               "label": "1",
-              "text": "The beginning of all Schisms is over much admiring & addicting men's selves to their own particular Masters.",
+              "text": "The beginning of all Schisms is over much admiring and addicting men's selves to their own particular Masters.",
               "kind": "gloss"
             }
           ]
@@ -143,7 +143,7 @@
         },
         {
           "verse": 24,
-          "text": "but to the called Jews & Greeks, Christ the power of God and the wisdom of God."
+          "text": "but to the called Jews and Greeks, Christ the power of God and the wisdom of God."
         },
         {
           "verse": 25,
@@ -174,7 +174,7 @@
         },
         {
           "verse": 30,
-          "text": "And of him you are in Christ Jesus, who is made unto us wisdom from God, & justice, & sanctification, and redemption:",
+          "text": "And of him you are in Christ Jesus, who is made unto us wisdom from God, and justice, and sanctification, and redemption:",
           "has_annotation": true
         },
         {
@@ -191,7 +191,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The 1. part. Of Schisms that were about their baptizers & preachers."
+          "text": "The 1. part. Of Schisms that were about their baptizers and preachers."
         }
       ]
     },
@@ -276,7 +276,7 @@
           "text": "For who hath known the sense of our Lord that may instruct him? But we have the sense of Christ.",
           "cross_refs": [
             {
-              "text": "Esa. 40, 14."
+              "text": "Esa. 40, 13."
             },
             {
               "text": "Esa. 40, 13",
@@ -311,12 +311,13 @@
         },
         {
           "verse": 4,
-          "text": "For when one saith, I certes am Paul's, & another, I Apollos; are you not men? What is Apollo then? and what is Paul?",
+          "text": "For when one saith, I certes am Paul's, and another, I Apollos; are you not men? What is Apollo then? and what is Paul?",
           "notes": [
             {
               "label": "1",
               "text": "carnal",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -343,12 +344,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "c A marvelous dignity of spiritual pastors, that they be not only the instruments or ministers of Christ (as Castal. noteth Beza falsely translateth Administri, for Coadjutores ), but indeed God's coadjutors in the work of our Salvation.",
+              "text": "A marvelous dignity of spiritual pastors, that they be not only the instruments or ministers of Christ (as Castal. noteth Beza falsely translateth Administri, for Coadjutores ), but indeed God's coadjutors in the work of our Salvation.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c συνεργοὶ",
+              "text": "συνεργοὶ",
               "kind": "word"
             }
           ]
@@ -454,7 +455,7 @@
         },
         {
           "verse": 5,
-          "text": "Therefore judge not before the time; until our Lord do come, who also will lighten the hidden things of darkness, & will manifest the counsels of the hearts: & then the praise shall be to every man of God."
+          "text": "Therefore judge not before the time; until our Lord do come, who also will lighten the hidden things of darkness, and will manifest the counsels of the hearts: and then the praise shall be to every man of God."
         },
         {
           "verse": 6,
@@ -462,7 +463,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Lo when he named himself, and Apollo, & Cephas: he meant other seditious and factious preachers whose names he spared.",
+              "text": "Lo when he named himself, and Apollo, and Cephas: he meant other seditious and factious preachers whose names he spared.",
               "kind": "gloss"
             }
           ]
@@ -473,7 +474,7 @@
         },
         {
           "verse": 8,
-          "text": "Now you are filled, now are you become rich: without us you reign; & I would to God you did reign, that we also might reign with you."
+          "text": "Now you are filled, now are you become rich: without us you reign; and I would to God you did reign, that we also might reign with you."
         },
         {
           "verse": 9,
@@ -481,13 +482,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "a The Epistle upon S. James' day, Iul. 25.",
+              "text": "The Epistle upon S. James' day, Iul. 25.",
               "kind": "lectionary"
             },
             {
               "label": "2",
-              "text": "b The Epistle upon SS. Simon and Jude's eve, Octob. 27. And for some Confessors, not Bishops.",
-              "kind": "lectionary"
+              "text": "The Epistle for a Confessor that is not a Bishop.",
+              "kind": "lectionary",
+              "table_text": "The Epistle upon SS. Simon and Jude's eve, Octob. 27. And for some Confessors, not Bishops."
             }
           ]
         },
@@ -517,7 +519,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c So may S. Augustine our Apostle say to us English men.",
+              "text": "So may S. Augustine our Apostle say to us English men.",
               "kind": "gloss"
             }
           ]
@@ -614,7 +616,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c Either this Epistle in the words before, or some other.",
+              "text": "Either this Epistle in the words before, or some other.",
               "kind": "gloss"
             }
           ]
@@ -630,7 +632,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c A notorious wilful corruption in the Bible 1562: translating in the verse before, Idolaters ; and here, worshipper of images: the Apostles word being one, εἰδωλολάτρης, Idolater.",
+              "text": "A notorious wilful corruption in the Bible 1562: translating in the verse before, Idolaters ; and here, worshipper of images: the Apostles word being one, εἰδωλολάτρης, Idolater.",
               "kind": "gloss"
             }
           ]
@@ -649,7 +651,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The second part of the Epistle: of the incestuous fornicator; & lawing before Infidels."
+          "text": "The second part of the Epistle: of the incestuous fornicator; and lawing before Infidels."
         }
       ]
     },
@@ -658,7 +660,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "Dare any of you having a matter against another, to be judged before the unjust, & not before the saints?"
+          "text": "Dare any of you having a matter against another, to be judged before the unjust, and not before the saints?"
         },
         {
           "verse": 2,
@@ -685,7 +687,7 @@
         },
         {
           "verse": 6,
-          "text": "But brother with brother contendeth in judgement: & that before infidels?",
+          "text": "But brother with brother contendeth in judgement: and that before infidels?",
           "has_annotation": true
         },
         {
@@ -703,12 +705,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "c For this, the English Bible 1562 falsely translateth,",
+              "text": "For this, the English Bible 1562 falsely translateth, worshippers of images.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c εἰδωλολάτραι",
+              "text": "εἰδωλολάτραι",
               "kind": "word"
             }
           ]
@@ -727,7 +729,7 @@
         },
         {
           "verse": 13,
-          "text": "The meat to the belly, & the belly to the meats: but God will destroy both it and them: and the body not to fornication, but to our Lord, & our Lord to the body."
+          "text": "The meat to the belly, and the belly to the meats: but God will destroy both it and them: and the body not to fornication, but to our Lord, and our Lord to the body."
         },
         {
           "verse": 14,
@@ -781,7 +783,7 @@
         },
         {
           "verse": 2,
-          "text": "But because of fornication let every man have his own wife, & let every woman have her own husband.",
+          "text": "But because of fornication let every man have his own wife, and let every woman have her own husband.",
           "has_annotation": true
         },
         {
@@ -791,7 +793,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c debitum reddat.",
+              "text": "debitum reddat.",
               "kind": "gloss"
             }
           ]
@@ -812,8 +814,9 @@
             },
             {
               "label": "2",
-              "text": "to fasting & prayer:",
-              "kind": "gloss"
+              "text": "to fasting and prayer:",
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -845,7 +848,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c uri. πυροῦσθαι.",
+              "text": "uri. πυροῦσθαι.",
               "kind": "word"
             }
           ]
@@ -913,7 +916,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c libertus",
+              "text": "libertus",
               "kind": "gloss"
             }
           ]
@@ -924,7 +927,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "You must not serve men so that you obey & please them more than God.",
+              "text": "You must not serve men so that you obey and please them more than God.",
               "kind": "gloss"
             }
           ]
@@ -936,7 +939,8 @@
             {
               "label": "1",
               "text": "one, brethren,",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -948,7 +952,7 @@
             {
               "label": "1",
               "text": "The Epistle for holy Virgins not Martyrs.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -996,11 +1000,11 @@
         },
         {
           "verse": 34,
-          "text": "And the woman unmarried & the virgin, thinketh on the things that pertain to our Lord: that she may be holy both in body and in spirit. But she that is married, thinketh on the things that pertain to the world, how she may please her husband."
+          "text": "And the woman unmarried and the virgin, thinketh on the things that pertain to our Lord: that she may be holy both in body and in spirit. But she that is married, thinketh on the things that pertain to the world, how she may please her husband."
         },
         {
           "verse": 35,
-          "text": "And this I speak to your profit: not to cast a snare upon you, but to that which is honest, & that may give you power without impediment to attend upon our Lord."
+          "text": "And this I speak to your profit: not to cast a snare upon you, but to that which is honest, and that may give you power without impediment to attend upon our Lord."
         },
         {
           "verse": 36,
@@ -1029,7 +1033,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c The state of widowhood more blessed, than the state of matrimony.",
+              "text": "The state of widowhood more blessed, than the state of matrimony.",
               "kind": "gloss"
             }
           ]
@@ -1202,7 +1206,7 @@
         },
         {
           "verse": 10,
-          "text": "Or for us certes doth he say it? For they are written for us. Because he that eateth, ought to eat in hope: and he that treadeth, in hope to receive fruit."
+          "text": "Or for us certes doth he say it? For they are written for us. Because he that eareth, ought to ear in hope: and he that treadeth, in hope to receive fruit."
         },
         {
           "verse": 11,
@@ -1223,12 +1227,12 @@
           "notes": [
             {
               "label": "2",
-              "text": "c The English Bible (1562) here and in the next chapter, saith thrice for altar, temple: most falsely & heretically, against holy altars, which about the time of that translation were digged down in England.",
+              "text": "The English Bible (1562) here and in the next chapter, saith thrice for altar, temple: most falsely and heretically, against holy altars, which about the time of that translation were digged down in England.",
               "kind": "gloss"
             },
             {
               "label": "3",
-              "text": "c τῷ θυσιαςηρίῳ,",
+              "text": "τῷ θυσιαςηρίῳ,",
               "kind": "word"
             }
           ]
@@ -1243,7 +1247,7 @@
         },
         {
           "verse": 16,
-          "text": "For & if I evangelize, it is no glory to me: for necessity lieth upon me: for woe is to me if I evangelize not.",
+          "text": "For and if I evangelize, it is no glory to me: for necessity lieth upon me: for woe is to me if I evangelize not.",
           "has_annotation": true
         },
         {
@@ -1315,7 +1319,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "For I will not have you ignorant, brethren, that our fathers were all under the cloud, & all passed through the sea,",
+          "text": "For I will not have you ignorant, brethren, that our fathers were all under the cloud, and all passed through the sea,",
           "cross_refs": [
             {
               "text": "Exo. 13, 21."
@@ -1381,7 +1385,7 @@
             {
               "label": "2",
               "text": "The Epistle upon the 9. Sunday after Pentecost.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -1455,11 +1459,12 @@
             {
               "label": "1",
               "text": "Tentation hath not apprehended",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             },
             {
               "label": "2",
-              "text": "c ἔκβασιν",
+              "text": "ἔκβασιν",
               "kind": "word"
             }
           ]
@@ -1550,7 +1555,7 @@
         },
         {
           "verse": 32,
-          "text": "Be without offence to the Jews & to the Gentiles, & to the Church of God:"
+          "text": "Be without offence to the Jews and to the Gentiles, and to the Church of God:"
         },
         {
           "verse": 33,
@@ -1573,7 +1578,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c In the Greek, Traditions, παραδόσεις.",
+              "text": "In the Greek, Traditions, παραδόσεις.",
               "kind": "gloss"
             }
           ]
@@ -1644,7 +1649,8 @@
             {
               "label": "1",
               "text": "churches",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -1670,7 +1676,7 @@
         },
         {
           "verse": 20,
-          "text": "When you come therefore together in one, it is not now to eat our Lord's supper.",
+          "text": "When you come therefore together in one, is it not now to eat our Lord's supper.",
           "has_annotation": true
         },
         {
@@ -1693,8 +1699,8 @@
           "notes": [
             {
               "label": "3",
-              "text": "a The Epistle upon CORPUS Christi day.",
-              "kind": "gloss"
+              "text": "The Epistle upon CORPUS Christi day.",
+              "kind": "lectionary"
             },
             {
               "label": "2",
@@ -1705,7 +1711,7 @@
         },
         {
           "verse": 24,
-          "text": "and giving thanks brake, and said: Take ye & eat, This is my Body Which Shall be Delivered For You. This do ye for the commemoration of me.",
+          "text": "and giving thanks brake, and said: Take ye and eat, This is my Body Which Shall be Delivered For You. This do ye for the commemoration of me.",
           "has_annotation": true
         },
         {
@@ -1809,7 +1815,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "All these Gifts be those which the learned call Gratias gratis datas: which be bestowed often even upon ill livers, which have not the other graces of God whereby their persons should be grateful, just & holy in his sight.",
+              "text": "All these Gifts be those which the learned call Gratias gratis datas: which be bestowed often even upon ill livers, which have not the other graces of God whereby their persons should be grateful, just and holy in his sight.",
               "kind": "gloss"
             }
           ]
@@ -1838,19 +1844,20 @@
           "notes": [
             {
               "label": "2",
-              "text": "A marvelous union betwixt Christ & his church, & a great comfort to all Catholics being members thereof, that the Church and He, the head & the body, make & be called one Christ. Aug. de unit. Ec.",
+              "text": "A marvelous union betwixt Christ and his church, and a great comfort to all Catholics being members thereof, that the Church and He, the head and the body, make and be called one Christ. Aug. de unit. Ec.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 13,
-          "text": "For in one Spirit were we all baptized into one, whether Jews, or Gentiles, or bondmen, or free: & in one Spirit we were all made to drink.",
+          "text": "For in one Spirit were we all baptized into one, whether Jews, or Gentiles, or bondmen, or free: and in one Spirit we were all made to drink.",
           "notes": [
             {
               "label": "1",
               "text": "one body,",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -1893,11 +1900,11 @@
         },
         {
           "verse": 23,
-          "text": "and such as we think to be the baser members of the body, upon them we put more aboundant honour: and those that are our unhonest parts, have more aboundant honesty."
+          "text": "and such as we think to be the baser members of the body, upon them we put more abundant honour: and those that are our unhonest parts, have more abundant honesty."
         },
         {
           "verse": 24,
-          "text": "And our honest parts need nothing: but God hath tempered the body, giving to it that wanted, the more aboundant honour,"
+          "text": "And our honest parts need nothing: but God hath tempered the body, giving to it that wanted, the more abundant honour,"
         },
         {
           "verse": 25,
@@ -1914,8 +1921,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "b The Epistle upon S. Bartholomew's day. Augu. 24.",
-              "kind": "lectionary"
+              "text": "The Epistle upon S. Bartholomew's day. Augu. 24.",
+              "kind": "lectionary",
+              "table_only": true
             }
           ]
         },
@@ -1938,7 +1946,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "S. Augustine ep. 137. giveth the same reason, why miracles & cures be done at the memories or bodies of some Saints more than at others: & by the same Saints in one place of their memories rather than at other places.",
+              "text": "S. Augustine ep. 137. giveth the same reason, why miracles and cures be done at the memories or bodies of some Saints more than at others: and by the same Saints in one place of their memories rather than at other places.",
               "kind": "gloss"
             }
           ]
@@ -1973,7 +1981,7 @@
         },
         {
           "verse": 2,
-          "text": "And if I should have prophecy, and knew all mysteries, and all knowledge, & if I should have all faith so that I could remove mountains, and have not charity, I am nothing.",
+          "text": "And if I should have prophecy, and knew all mysteries, and all knowledge, and if I should have all faith so that I could remove mountains, and have not charity, I am nothing.",
           "notes": [
             {
               "label": "1",
@@ -2009,7 +2017,7 @@
         },
         {
           "verse": 9,
-          "text": "For in part we know, & in part we prophesy."
+          "text": "For in part we know, and in part we prophesy."
         },
         {
           "verse": 10,
@@ -2037,7 +2045,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Charity is of all the three the greatest. How then doth only faith, being inferior to it, save & justify, and not Charity?",
+              "text": "Charity is of all the three the greatest. How then doth only faith, being inferior to it, save and justify, and not Charity?",
               "kind": "gloss"
             }
           ]
@@ -2060,7 +2068,7 @@
         },
         {
           "verse": 3,
-          "text": "For he that prophecieth, speaketh to men unto edification, & exhortation, & consolation."
+          "text": "For he that prophecieth, speaketh to men unto edification, and exhortation, and consolation."
         },
         {
           "verse": 4,
@@ -2090,7 +2098,7 @@
         },
         {
           "verse": 10,
-          "text": "There are (for example) so many kinds of tongues in this world, & none is without voice."
+          "text": "There are (for example) so many kinds of tongues in this world, and none is without voice."
         },
         {
           "verse": 11,
@@ -2120,12 +2128,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "c By this word are meant all rude unlearned men, but specially the simple which were yet unchristened, as the Catechumens, which came in to those spiritual exercises, as also infidels did at their pleasures.",
+              "text": "By this word are meant all rude unlearned men, but specially the simple which were yet unchristened, as the Catechumens, which came in to those spiritual exercises, as also infidels did at their pleasures.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c idiotæ",
+              "text": "idiotæ",
               "kind": "gloss"
             }
           ]
@@ -2141,7 +2149,8 @@
             {
               "label": "1",
               "text": "with tongues more than you all.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -2232,7 +2241,7 @@
         },
         {
           "verse": 35,
-          "text": "But if they list learn any thing, let them ask their own husbands at home. For it is a foul thing for a woman to speak in the Church."
+          "text": "But if they learn any thing, let them ask their own husbands at home. For it is a foul thing for a woman to speak in the Church."
         },
         {
           "verse": 36,
@@ -2255,7 +2264,7 @@
           "text": "But let all things be done honestly and according to order among you."
         }
       ],
-      "summary": "Against their vain childishness, that thought it a goodly matter to be able to speak (by miracle) strange languages in the Church, preferring their languages before prophesying, that is opening of mysteries: he declareth that this gift of languages is inferior to the gift of prophecy. 26. Giving order also how both gifts are to be used; to wit, the Prophet to submit himself to other Prophets: & the Speaker of languages not to publish his inspiration, unless there be an Interpreter. 34. Provided always, that women speak not at all in the Church.",
+      "summary": "Against their vain childishness, that thought it a goodly matter to be able to speak (by miracle) strange languages in the Church, preferring their languages before prophesying, that is opening of mysteries: he declareth that this gift of languages is inferior to the gift of prophecy. 26. Giving order also how both gifts are to be used; to wit, the Prophet to submit himself to other Prophets: and the Speaker of languages not to publish his inspiration, unless there be an Interpreter. 34. Provided always, that women speak not at all in the Church.",
       "summary_notes": [
         {
           "marker": 1,
@@ -2265,7 +2274,7 @@
       "articles": [
         {
           "title": "A MORE AMPLE DECLARATION OF THE sense of this 14. Chapter.",
-          "text": "This then being the scope and direct drift of the Apostle, as is most clear by his whole discourse, and by the record of all antiquity: let the godly, grave, and discreet Reader take a taste in this one point, of the Protestants' deceitful dealing, abusing the simplicity of the popular, by perverse application of God's holy word, upon some small similitude and equivocation of certain terms, against the approved godly use and truth of the universal Church, for the service in the Latin or Greek tongue: which they ignorantly, or rather willfully, pretend to be against this discourse of S. Paul touching strange tongues. Know therefore, first, that here is no word written or meant of any other tongues but such as men spake in the Primitive Church by miracle, and that nothing is meant of those tongues which were the common languages of the world or of the Faithful, understood of the learned and civil people in every great city, and in which the Scriptures of the Old or new Testament were written, as, the Hebrew, Greek, and Latin. For though these also, might be given by miracles & without study, yet being known to the Jews, Romans, or Greeks in every place, they be not counted among the differences of barbarous and strange tongues here spoken of, which could not be interpreted commonly, but by the miraculous gift also of interpretation. And therefore this Apostle (as the Evangelists also and others did their books) wrote his Epistles in Greek to the Romans and to all other Churches. Which when he wrote, though he penned them not in the vulgar language peculiar to every people, yet he wrote them not in Tongue, that is, in any strange tongue not intelligible without the gift of interpretation, whereof he speaketh here: but in a notable known and learned speech interpretable of thousands in every country. No more did S. Augustine our Apostle , speaking in Latin, & bringing in the Scriptures and Service in Latin, preach and pray in Tongues according to the Apostle's meaning here. For the Latin was not, nor is not, in any part of the West, either miraculous or strange, though it be not the National tongue of any one country this day. And therefore S. Bede saith, (li. 1. hist. Angl. c. 1.) that being then four diverse vulgar languages in our country, the Latin was made common to them all. And indeed of the two (though in truth neither sort be forbidden by this passage of S. Paul) the barbarous languages of every several province in respect of the whole Church of Christ, are rather the strange Tongues here spoken of, than the common Latin tongue, which is universally of all the West Church more or less learned, and pertaineth much more to unity and orderly conjunction of all Nations in one faith, Service, and worship of God, than if it were in the sundry barbarous speeches of every Province. Wherein all Christians that travel about this part of the world or the Indies either, where soever they come, shall find the selfsame Mass, Matins, and Service, as they had at home. Where now, if we go to Germany, or the Germans or Genevians come to us, each others Service shall be thought strange and barbarous. Yea and the Service of our own language within a few hundreth years (or rather every age) shall wholly become barbarous and unknown to ourselves, our tongue (as all vulgar) doth so often change.\n\n And for edification, that is, for increase of faith, true knowledge, and good life, the experience of a few years hath given all the world a full demonstration whether our forefathers were not as wise, as faithful, as devout, as fearful to break God's laws, and as likely to be saved, as we are in all our tongues, translations, and English prayers. Much vanity, curiosity, contempt of Superiors, disputes, emulations, contentions, Schisms, horrible errors, profanation and divulgation of the secret Mysteries of the dreadful Sacraments, which of purpose were hidden from the vulgar (as S. Denys Eccl. Hier. c. 1. and S. Basil de Sp. Sanct. c. 27. testify) are fallen by the same; but virtue or sound knowledge none at all.\n\nWherein this also is a gross illusion and untruth, that the force and efficacy of the Sacraments, Sacrifice, and common prayer, dependeth upon the people's understanding, hearing, or knowledge: the principal efficacy of such things and of the whole ministry of the Church, consisting specially of the very virtue of the work, and the public office of the Priests, who be appointed in Christ's behalf to dispose these Mysteries to our most good: the infant, innocent, idiot and unlearned, taking no less fruit of Baptism and all other divine offices, meet for every one's condition, than the learnedst Clerk in the Realm: and more, if they be more humble, charitable, devout, and obedient, than the other, having less of these qualities and more learning.\n\n Which we say not, as though it were inconvenient for the people to be well instructed in the meaning of the Sacraments and holy ceremonies and Service of the Church (for, that to their comfort and necessary knowledge, both by preaching, Catechizing, and reading of good Catholic books, Christian people do learn in all Nations much more in those countries where the Service is in Latin, than in our Nation, God knoweth:) But we say that there be other ways to instruct them, and the same less subject to danger and disorder, than to turn it into vulgar tongues. We say, the simple people and many one that think themselves somebody, understand as little of the sense of diverse Psalms, Lessons, and Orations in the vulgar tongue, as if they were in Latin: yea and often take them in a wrong, perverse, and pernicious sense, which lightly they could not have done in Latin. We say, that such as would learn in devotion and humility, may and must rather with diligence learn the tongue that such Divine things be written in, or use other diligence in hearing sermons and instructions, than for a few men's not necessary knowledge, the holy universal order of God's Church should be altered. For if in the kingdom of England only, it be not convenient, necessary, nor almost possible, to accommodate their Service book to every province and people of diverse tongues: how much less should the whole Church so do, consisting of so many differences? Neither doth the Apostle in all this Chapter appoint any such thing to be done, but admonisheth them to pray and labour for the grace of understanding and interpretation, or to get others to interpret or expound unto them. And that much more may we do concerning the Service in Latin, which is no strange nor miraculously gotten or understood tongue, but common to the most and chief churches of the world, and hath been, since the Apostles' time, daily with all diligence throughout all these parts of Christendom, expounded in every house, school, church, and pulpit: and is so well known for every necessary part of the divine Service, that by the diligence of parents, Masters, and Curates, every Catholic of age almost, can tell the sense of every ceremony of the Mass, what to answer, when to say Amen at the Priest's benediction, when to confess, when to adore, when to stand, when to kneel, when to receive, what to receive, when to come, when to depart, and all other duties of praying and serving, sufficient to salvation. And thus is it evident that S. Paul speaketh not of the common tongues of the Church's Service.\n\nSecondly, it is as certain, that he meaneth not nor writeth any word in this place of the Church's public Service, prayer, or ministration of the holy Sacrament, wherein the Office of the Church specially consisteth: but only of a certain exercise of mutual conference, wherein one did open to another and to the assembly, miraculous gifts and graces of the Holy Ghost, and such Canticles, Psalms, secret Mysteries, sorts of Languages, and other Revelations, as it pleased God to give unto certain both men and women in that first beginning of his Church. In doing of this, the Corinthians committed many disorders, turning God's gifts to pride and vanity, and namely that gift of tongues: which being indeed the least of all gifts, yet most puffed up the havers, and now also doth commonly puff up the professors of such knowledge, according as S. Augustine writeth thereof. This exercise and the disorder thereof was not in the Church (for anything we can read in antiquity) these fourteen hundreth years: and therefore neither the use nor abuse, nor S. Paul's reprehension or redressing thereof, can concern any whit the Service of the Church. Furthermore this is evident, that the Corinthians had their Service in Greek at this same time, and it was not done in these miraculous tongues. Nothing is meant then of the Church Service. Again the public Service had but one language: in this exercise they spake in many tongues. In the public Service every man had not his own special tongue, his special Interpretation, special Revelation, proper Psalms: but in this they had. Again, the public Service had in it the ministration of the holy Sacrament principally: which was not done in this time of conference. For into this exercise were admitted Catechumens and Infidels and whosoever would: in this women, before S. Paul's order, did speak and prophesy: so did they never in the Ministration of the Sacrament. With many other plain differences, that by no means the Apostle's words can be rightly and truly applied to the Corinthians' Service then, or ours now. Therefore it is either great ignorance of the Protestants, or great guilefulness, so untruly and perversely to apply them.\n\n Neither is here any thing meant of the private prayers which devout persons of all sorts and sexes have ever used, specially in Latin, as well upon their Primers as Beads. For, the private prayers here spoken of, were psalms or hymns and sonnets newly inspired to them by God, and in this conference or prophesying, uttered to one another's comfort, or to themselves and God only. But the prayers, psalms, and holy words of the Christian people used privately, are not composed by them, nor diversly inspired to themselves, nor now to be approved or examined in the assemblies: but they are such as were given and written by the Holy Ghost, and prescribed by Christ and his Church for the faithful to use, namely the Pater noster, the Ave Maria , and the Creed , our Lady's Matins , the Litanies , and the like. Therefore the Apostle prescribeth nothing here thereof, condemneth nothing therein, toucheth the same nothing at all. But the devout people in their ancient right may and ought still use their Latin primers, beads, and prayers, as ever before. Which the wisdom of the Church for great causes hath better liked and allowed of, than that they should be in vulgar tongues, though she wholly forbiddeth not, but sometimes granteth to have them translated, and would gladly have all faithful people in order and humility learn, as they may, the contents of their prayers: and hath commanded also in some Councels, that such as cannot learn distinctly in Latin (specially the Pater noster & the Creed ) should be taught them in the vulgar tongue. And therefore as we doubt not but it is acceptable to God, & available in all necessities, & more agreeable to the use of all Christian people ever since their conversion, to pray in Latin, than in the vulgar, though every one in particular understand not what he saith: so it is plain that such pray with as great consolation of spirit, with as little tediousness, with as great devotion and affection, and oftentimes more, than the other: and always more than any Schismatic or Heretic in his known language. Such holy Orations be in manner consecrated and sanctified in and by the Holy Ghost that first inspired them; and there is a reverence and Majesty in the Church's tongue dedicated in our Saviour's Cross, and giveth more force and value to them said in the Church's obedience, than to others. The children cried Hosanna to our Saviour, and were allowed, though they knew not what they said. It is well near a thousand years that our people which could nothing else but barbarum frendere , did sing Alleluia , and not, Praise ye the Lord ; and longer ago since the poor husband-men sang the same at the plough in other Countries. Hiero. to. 1. ep. 58. And sursum corda , and Kyrie eleison , and the Psalms of David sung in Latin in the Service of the Primitive Church, have the ancient and flat testimonies of S. Cyprian, S. Augustine, S. Hierom and other Fathers. Grego. li. 7. ep. 63. Cypr. exp. orat. Do. nu. 13. August. c. 13. de dono persever. & de bono vid. c. 16. and ep. 178. Hiero. praefat. in Psal. ad Sophron. Aug. de Catechez. rud. c. 9. de Doct. Chr. li. 2. c. 13. See ep. 10. August. of S. Hierom's Latin translation read in the Churches of Africa. Prayers are not made to teach, make learned, or increase knowledge, though by occasion they sometimes instruct us: but their special use is, to offer our hearts, desires, and wants to God, and to shew that we hang of him in all things: and this every Catholic doth for his condition, whether he understand the words of his prayer or not. The simple sort cannot understand all Psalms, nor scarce the learned, no though they be translated or read in known tongues: men must not cease to use them for all that, when they are known to contain God's holy praises. The simple people when they desire anything specially at God's hand, are not bound to know, neither can they tell, to what petition or part of the pater noster their demand pertaineth, though it be in English never so much. They cannot tell no more what is, Thy kingdom come , than Adveniat regnum tuum , nor whether their petition for their sick children or any other necessity, pertain to this part, or to Fiat voluntas tua , or Ne nos inducas , or to what other part else. It is enough that they can tell, this holy Oration to be appointed to us, to call upon God in all our desires, more than this, is not necessary. And the translation of such holy things often breedeth manifold danger and irreverence in the vulgar (as to think God is author of sin, when they read, Lead us not into tentation ) and seldom any edification at all. For, though when the prayers be turned and read in English, the people knoweth the words, yet they are not edified to the instruction of their mind and understanding, except they knew the sense of the words also and meaning of the Holy Ghost. For if any man think that S. Paul speaking of edification of man's mind or understanding, meaneth the understanding of the words only, he is foully deceived. For, what is a child of five or six years old edified or increased in knowledge by his Pater noster in English? It is the sense therefore, which every man cannot have, neither in English nor Latin, the knowledge whereof properly and rightly edifieth to instruction. And the knowledge of the words only, often edifieth never a whit, and sometimes buildeth to error and destruction: as it is plain in all Heretics and many curious persons besides. Finally both the one and the other without charity and humility maketh the Heretics and Schismatics with all their English and what other tongues and intelligence so ever, to be as sonans & cymbalum tinniens , sounding brass and a tinkling cymbal.\n\nTo conclude, for praying either publicly or privately in Latin which is the common sacred tongue of the greatest part of the Christian world, this is thought by the wisest & godliest to be most expedient, and is certainly seen to be nothing repugnant to S. Paul. If any yet will be contentious in the matter, we must answer them with this same Apostle, The Church of God hath no such custom. and with this notable saying of S. Augustine , ep. 118. c. 5. Any thing that the whole Church doth practise and observe throughout the world, to dispute thereof as though it were not to be done, is most insolent madness.",
+          "text": "This then being the scope and direct drift of the Apostle, as is most clear by his whole discourse, and by the record of all antiquity: let the godly, grave, and discreet Reader take a taste in this one point, of the Protestants' deceitful dealing, abusing the simplicity of the popular, by perverse application of God's holy word, upon some small similitude and equivocation of certain terms, against the approved godly use and truth of the universal Church, for the service in the Latin or Greek tongue: which they ignorantly, or rather willfully, pretend to be against this discourse of S. Paul touching strange tongues. Know therefore, first, that here is no word written or meant of any other tongues but such as men spake in the Primitive Church by miracle, and that nothing is meant of those tongues which were the common languages of the world or of the Faithful, understood of the learned and civil people in every great city, and in which the Scriptures of the Old or new Testament were written, as, the Hebrew, Greek, and Latin. For though these also, might be given by miracles and without study, yet being known to the Jews, Romans, or Greeks in every place, they be not counted among the differences of barbarous and strange tongues here spoken of, which could not be interpreted commonly, but by the miraculous gift also of interpretation. And therefore this Apostle (as the Evangelists also and others did their books) wrote his Epistles in Greek to the Romans and to all other Churches. Which when he wrote, though he penned them not in the vulgar language peculiar to every people, yet he wrote them not in Tongue, that is, in any strange tongue not intelligible without the gift of interpretation, whereof he speaketh here: but in a notable known and learned speech interpretable of thousands in every country. No more did S. Augustine our Apostle , speaking in Latin, and bringing in the Scriptures and Service in Latin, preach and pray in Tongues according to the Apostle's meaning here. For the Latin was not, nor is not, in any part of the West, either miraculous or strange, though it be not the National tongue of any one country this day. And therefore S. Bede saith, (li. 1. hist. Angl. c. 1.) that being then four diverse vulgar languages in our country, the Latin was made common to them all. And indeed of the two (though in truth neither sort be forbidden by this passage of S. Paul) the barbarous languages of every several province in respect of the whole Church of Christ, are rather the strange Tongues here spoken of, than the common Latin tongue, which is universally of all the West Church more or less learned, and pertaineth much more to unity and orderly conjunction of all Nations in one faith, Service, and worship of God, than if it were in the sundry barbarous speeches of every Province. Wherein all Christians that travel about this part of the world or the Indies either, where soever they come, shall find the selfsame Mass, Matins, and Service, as they had at home. Where now, if we go to Germany, or the Germans or Genevians come to us, each others Service shall be thought strange and barbarous. Yea and the Service of our own language within a few hundreth years (or rather every age) shall wholly become barbarous and unknown to ourselves, our tongue (as all vulgar) doth so often change.\n\n And for edification, that is, for increase of faith, true knowledge, and good life, the experience of a few years hath given all the world a full demonstration whether our forefathers were not as wise, as faithful, as devout, as fearful to break God's laws, and as likely to be saved, as we are in all our tongues, translations, and English prayers. Much vanity, curiosity, contempt of Superiors, disputes, emulations, contentions, Schisms, horrible errors, profanation and divulgation of the secret Mysteries of the dreadful Sacraments, which of purpose were hidden from the vulgar (as S. Denys Eccl. Hier. c. 1. and S. Basil de Sp. Sanct. c. 27. testify) are fallen by the same; but virtue or sound knowledge none at all.\n\nWherein this also is a gross illusion and untruth, that the force and efficacy of the Sacraments, Sacrifice, and common prayer, dependeth upon the people's understanding, hearing, or knowledge: the principal efficacy of such things and of the whole ministry of the Church, consisting specially of the very virtue of the work, and the public office of the Priests, who be appointed in Christ's behalf to dispose these Mysteries to our most good: the infant, innocent, idiot and unlearned, taking no less fruit of Baptism and all other divine offices, meet for every one's condition, than the learnedst Clerk in the Realm: and more, if they be more humble, charitable, devout, and obedient, than the other, having less of these qualities and more learning.\n\n Which we say not, as though it were inconvenient for the people to be well instructed in the meaning of the Sacraments and holy ceremonies and Service of the Church (for, that to their comfort and necessary knowledge, both by preaching, Catechizing, and reading of good Catholic books, Christian people do learn in all Nations much more in those countries where the Service is in Latin, than in our Nation, God knoweth:) But we say that there be other ways to instruct them, and the same less subject to danger and disorder, than to turn it into vulgar tongues. We say, the simple people and many one that think themselves somebody, understand as little of the sense of diverse Psalms, Lessons, and Orations in the vulgar tongue, as if they were in Latin: yea and often take them in a wrong, perverse, and pernicious sense, which lightly they could not have done in Latin. We say, that such as would learn in devotion and humility, may and must rather with diligence learn the tongue that such Divine things be written in, or use other diligence in hearing sermons and instructions, than for a few men's not necessary knowledge, the holy universal order of God's Church should be altered. For if in the kingdom of England only, it be not convenient, necessary, nor almost possible, to accommodate their Service book to every province and people of diverse tongues: how much less should the whole Church so do, consisting of so many differences? Neither doth the Apostle in all this Chapter appoint any such thing to be done, but admonisheth them to pray and labour for the grace of understanding and interpretation, or to get others to interpret or expound unto them. And that much more may we do concerning the Service in Latin, which is no strange nor miraculously gotten or understood tongue, but common to the most and chief churches of the world, and hath been, since the Apostles' time, daily with all diligence throughout all these parts of Christendom, expounded in every house, school, church, and pulpit: and is so well known for every necessary part of the divine Service, that by the diligence of parents, Masters, and Curates, every Catholic of age almost, can tell the sense of every ceremony of the Mass, what to answer, when to say Amen at the Priest's benediction, when to confess, when to adore, when to stand, when to kneel, when to receive, what to receive, when to come, when to depart, and all other duties of praying and serving, sufficient to salvation. And thus is it evident that S. Paul speaketh not of the common tongues of the Church's Service.\n\nSecondly, it is as certain, that he meaneth not nor writeth any word in this place of the Church's public Service, prayer, or ministration of the holy Sacrament, wherein the Office of the Church specially consisteth: but only of a certain exercise of mutual conference, wherein one did open to another and to the assembly, miraculous gifts and graces of the Holy Ghost, and such Canticles, Psalms, secret Mysteries, sorts of Languages, and other Revelations, as it pleased God to give unto certain both men and women in that first beginning of his Church. In doing of this, the Corinthians committed many disorders, turning God's gifts to pride and vanity, and namely that gift of tongues: which being indeed the least of all gifts, yet most puffed up the havers, and now also doth commonly puff up the professors of such knowledge, according as S. Augustine writeth thereof. This exercise and the disorder thereof was not in the Church (for anything we can read in antiquity) these fourteen hundreth years: and therefore neither the use nor abuse, nor S. Paul's reprehension or redressing thereof, can concern any whit the Service of the Church. Furthermore this is evident, that the Corinthians had their Service in Greek at this same time, and it was not done in these miraculous tongues. Nothing is meant then of the Church Service. Again the public Service had but one language: in this exercise they spake in many tongues. In the public Service every man had not his own special tongue, his special Interpretation, special Revelation, proper Psalms: but in this they had. Again, the public Service had in it the ministration of the holy Sacrament principally: which was not done in this time of conference. For into this exercise were admitted Catechumens and Infidels and whosoever would: in this women, before S. Paul's order, did speak and prophesy: so did they never in the Ministration of the Sacrament. With many other plain differences, that by no means the Apostle's words can be rightly and truly applied to the Corinthians' Service then, or ours now. Therefore it is either great ignorance of the Protestants, or great guilefulness, so untruly and perversely to apply them.\n\n Neither is here any thing meant of the private prayers which devout persons of all sorts and sexes have ever used, specially in Latin, as well upon their Primers as Beads. For, the private prayers here spoken of, were psalms or hymns and sonnets newly inspired to them by God, and in this conference or prophesying, uttered to one another's comfort, or to themselves and God only. But the prayers, psalms, and holy words of the Christian people used privately, are not composed by them, nor diversly inspired to themselves, nor now to be approved or examined in the assemblies: but they are such as were given and written by the Holy Ghost, and prescribed by Christ and his Church for the faithful to use, namely the Pater noster, the Ave Maria , and the Creed , our Lady's Matins , the Litanies , and the like. Therefore the Apostle prescribeth nothing here thereof, condemneth nothing therein, toucheth the same nothing at all. But the devout people in their ancient right may and ought still use their Latin primers, beads, and prayers, as ever before. Which the wisdom of the Church for great causes hath better liked and allowed of, than that they should be in vulgar tongues, though she wholly forbiddeth not, but sometimes granteth to have them translated, and would gladly have all faithful people in order and humility learn, as they may, the contents of their prayers: and hath commanded also in some Councels, that such as cannot learn distinctly in Latin (specially the Pater noster and the Creed ) should be taught them in the vulgar tongue. And therefore as we doubt not but it is acceptable to God, and available in all necessities, and more agreeable to the use of all Christian people ever since their conversion, to pray in Latin, than in the vulgar, though every one in particular understand not what he saith: so it is plain that such pray with as great consolation of spirit, with as little tediousness, with as great devotion and affection, and oftentimes more, than the other: and always more than any Schismatic or Heretic in his known language. Such holy Orations be in manner consecrated and sanctified in and by the Holy Ghost that first inspired them; and there is a reverence and Majesty in the Church's tongue dedicated in our Saviour's Cross, and giveth more force and value to them said in the Church's obedience, than to others. The children cried Hosanna to our Saviour, and were allowed, though they knew not what they said. It is well near a thousand years that our people which could nothing else but barbarum frendere , did sing Alleluia , and not, Praise ye the Lord ; and longer ago since the poor husband-men sang the same at the plough in other Countries. Hiero. to. 1. ep. 58. And sursum corda , and Kyrie eleison , and the Psalms of David sung in Latin in the Service of the Primitive Church, have the ancient and flat testimonies of S. Cyprian, S. Augustine, S. Hierom and other Fathers. Grego. li. 7. ep. 63. Cypr. exp. orat. Do. nu. 13. August. c. 13. de dono persever. and de bono vid. c. 16. and ep. 178. Hiero. praefat. in Psal. ad Sophron. Aug. de Catechez. rud. c. 9. de Doct. Chr. li. 2. c. 13. See ep. 10. August. of S. Hierom's Latin translation read in the Churches of Africa. Prayers are not made to teach, make learned, or increase knowledge, though by occasion they sometimes instruct us: but their special use is, to offer our hearts, desires, and wants to God, and to shew that we hang of him in all things: and this every Catholic doth for his condition, whether he understand the words of his prayer or not. The simple sort cannot understand all Psalms, nor scarce the learned, no though they be translated or read in known tongues: men must not cease to use them for all that, when they are known to contain God's holy praises. The simple people when they desire anything specially at God's hand, are not bound to know, neither can they tell, to what petition or part of the pater noster their demand pertaineth, though it be in English never so much. They cannot tell no more what is, Thy kingdom come , than Adveniat regnum tuum , nor whether their petition for their sick children or any other necessity, pertain to this part, or to Fiat voluntas tua , or Ne nos inducas , or to what other part else. It is enough that they can tell, this holy Oration to be appointed to us, to call upon God in all our desires, more than this, is not necessary. And the translation of such holy things often breedeth manifold danger and irreverence in the vulgar (as to think God is author of sin, when they read, Lead us not into tentation ) and seldom any edification at all. For, though when the prayers be turned and read in English, the people knoweth the words, yet they are not edified to the instruction of their mind and understanding, except they knew the sense of the words also and meaning of the Holy Ghost. For if any man think that S. Paul speaking of edification of man's mind or understanding, meaneth the understanding of the words only, he is foully deceived. For, what is a child of five or six years old edified or increased in knowledge by his Pater noster in English? It is the sense therefore, which every man cannot have, neither in English nor Latin, the knowledge whereof properly and rightly edifieth to instruction. And the knowledge of the words only, often edifieth never a whit, and sometimes buildeth to error and destruction: as it is plain in all Heretics and many curious persons besides. Finally both the one and the other without charity and humility maketh the Heretics and Schismatics with all their English and what other tongues and intelligence so ever, to be as sonans and cymbalum tinniens , sounding brass and a tinkling cymbal.\n\nTo conclude, for praying either publicly or privately in Latin which is the common sacred tongue of the greatest part of the Christian world, this is thought by the wisest and godliest to be most expedient, and is certainly seen to be nothing repugnant to S. Paul. If any yet will be contentious in the matter, we must answer them with this same Apostle, The Church of God hath no such custom. and with this notable saying of S. Augustine , ep. 118. c. 5. Any thing that the whole Church doth practise and observe throughout the world, to dispute thereof as though it were not to be done, is most insolent madness.",
           "notes": [
             {
               "marker": 1,
@@ -2301,7 +2310,7 @@
             },
             {
               "marker": 9,
-              "text": "The people is to be taught the meaning of Sacraments & ceremonies, and are taught in all Catholic countries."
+              "text": "The people is to be taught the meaning of Sacraments and ceremonies, and are taught in all Catholic countries."
             },
             {
               "marker": 10,
@@ -2396,12 +2405,12 @@
           "notes": [
             {
               "label": "3",
-              "text": "c This delivery in the Latin & Greek importeth tradition. So by Tradition did the Apostles plant the Church in all truth, before they wrote any thing.",
+              "text": "This delivery in the Latin and Greek importeth tradition. So by Tradition did the Apostles plant the Church in all truth, before they wrote any thing.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c tradidi παρέδωκα",
+              "text": "tradidi παρέδωκα",
               "kind": "gloss"
             }
           ],
@@ -2446,7 +2455,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "c one born out of time",
+              "text": "one born out of time",
               "kind": "gloss"
             }
           ]
@@ -2457,7 +2466,7 @@
         },
         {
           "verse": 10,
-          "text": "But by the grace of God I am that which I am; & his grace in me hath not been void, but I have laboured more aboundantly than all they: yet not I, but the grace of God with me.",
+          "text": "But by the grace of God I am that which I am; and his grace in me hath not been void, but I have laboured more abundantly than all they: yet not I, but the grace of God with me.",
           "has_annotation": true,
           "notes": [
             {
@@ -2546,7 +2555,7 @@
         },
         {
           "verse": 24,
-          "text": "Then the end, when he shall have delivered the Kingdom to God and the Father, when he shall have abolished all principality & authority & power."
+          "text": "Then the end, when he shall have delivered the Kingdom to God and the Father, when he shall have abolished all principality and authority and power."
         },
         {
           "verse": 25,
@@ -2608,8 +2617,8 @@
           "notes": [
             {
               "label": "1",
-              "text": "Menander",
-              "kind": "gloss"
+              "text": "Menander.",
+              "kind": "head"
             }
           ]
         },
@@ -2631,7 +2640,7 @@
         },
         {
           "verse": 38,
-          "text": "And God giveth it a body as he will: & to every seed his proper body."
+          "text": "And God giveth it a body as he will: and to every seed his proper body."
         },
         {
           "verse": 39,
@@ -2639,7 +2648,7 @@
         },
         {
           "verse": 40,
-          "text": "And bodies celestial, & bodies terrestrial: but, one glory of the celestial, and another of the terrestrial."
+          "text": "And bodies celestial, and bodies terrestrial: but, one glory of the celestial, and another of the terrestrial."
         },
         {
           "verse": 41,
@@ -2713,8 +2722,8 @@
           "notes": [
             {
               "label": "1",
-              "text": "b The Epistle upon All-Souls day.",
-              "kind": "gloss"
+              "text": "The Epistle upon All-Souls day.",
+              "kind": "lectionary"
             }
           ]
         },
@@ -2739,7 +2748,7 @@
         },
         {
           "verse": 53,
-          "text": "For this corruptible must do on incorruption; & this mortal do on immortality."
+          "text": "For this corruptible must do on incorruption; and this mortal do on immortality."
         },
         {
           "verse": 54,
@@ -2822,7 +2831,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Heretics & other new-fangled strive among themselves, whether Pentecost signify here the term of fifty days; or else the Jews' holy-day so called. But it cometh not to their minds that it is most like to be the feast of Whitsuntide, kept & instituted even then by the Apostles, as appeareth by the Fathers. See S. Aug. ep. 119. c. 15. & 16. Ambr. in c. 17. Luca.",
+              "text": "The Heretics and other new-fangled strive among themselves, whether Pentecost signify here the term of fifty days; or else the Jews' holy-day so called. But it cometh not to their minds that it is most like to be the feast of Whitsuntide, kept and instituted even then by the Apostles, as appeareth by the Fathers. See S. Aug. ep. 119. c. 15. and 16. Ambr. in c. 17. Luca.",
               "kind": "gloss"
             }
           ]
@@ -2845,14 +2854,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "c πάντως",
+              "text": "πάντως",
               "kind": "word"
             }
           ]
         },
         {
           "verse": 13,
-          "text": "Watch ye, stand in the faith, do manfully, & be strengthened."
+          "text": "Watch ye, stand in the faith, do manfully, and be strengthened."
         },
         {
           "verse": 14,
@@ -2860,11 +2869,11 @@
         },
         {
           "verse": 15,
-          "text": "And I beseech you, brethren, you know the house of Stephanas, and of Fortunatus, that they are the first fruits of Achaia, & have ordained themselves to the ministry of the saints:"
+          "text": "And I beseech you, brethren, you know the house of Stephanas, and of Fortunatus, that they are the first fruits of Achaia, and have ordained themselves to the ministry of the saints:"
         },
         {
           "verse": 16,
-          "text": "that you also be subject to such, and to every one that helpeth & laboureth with us."
+          "text": "that you also be subject to such, and to every one that helpeth and laboureth with us."
         },
         {
           "verse": 17,
@@ -2872,7 +2881,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c τὸ ὑμῶν ὑςέρημα.",
+              "text": "τὸ ὑμῶν ὑςέρημα.",
               "kind": "word"
             }
           ]
@@ -2888,9 +2897,11 @@
         {
           "verse": 20,
           "text": "All the brethren salute you. Salute one another in a holy kiss.",
-          "cross_refs": [
+          "notes": [
             {
-              "text": "c See Ro. 16, 16."
+              "label": "1",
+              "text": "See Ro. 16, 16.",
+              "kind": "word"
             }
           ]
         },
@@ -2904,12 +2915,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "c That is, our Lord is come. Hiero. ep. 173. Therefore anathema to all that love him not, or believe not. Theophyla. upon this place.",
+              "text": "That is, our Lord is come. Hiero. ep. 173. Therefore anathema to all that love him not, or believe not. Theophyla. upon this place.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c אתא מרן",
+              "text": "אתא מרן",
               "kind": "gloss"
             }
           ]

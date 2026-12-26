@@ -5,13 +5,13 @@
   "hebrew_title": null,
   "intros": [
     {
-      "title": "THE ARGUMENT OF THE BOOKES OF IEREMIE.",
-      "text": "IEREMIE the ſonne of Helcias, Prieſt and Prophete, being ſanctified in his mothers wombe, begane to prophecie as yet a childe, in Iuda; in the thirtenth yeare of the reigne of king Ioſias; continued the reſt of his time, which was nintene yeares more; and the eleuen yeares of Ioakim (wherin are counted the three monethes of Ioachaz, and other three of Iechonias, otherwiſe called Ioachin ) and eleuen yeares of Sedecias; in al forty one yeares; before he went into Ægypt, where he alſo prophecied, and finally was ſtoned to death by the people, in the citie of Taphnis. His whole worke conteyneth two diſtinct Bookes, beſides an Epiſtle, which foloweth after the Prophecie of Baruch. The former booke is called his Prophecie, the other his Lamentations. S. Ierom comprehendeth the ſumme of al briefly, ſaying: Ieremie connecteth a nuttie (or watching) rodde, and a potte boyling hote, from the face of the north, the leopard ſpoyled of his coloures; and the fourefold Alphabet in diuers meeters. Signifiing, that God wil correct his people with a rodde, in his hote furie, from the north, to witte, by the king of Babylon, for their pertinacitie in ſundrie kindes of ſinnes. Al which the Prophet lamenteth with his doleful verſe of diuers meeter. The Prophecie may be diuided into fiue partes. Firſt, he sheweth the conditions and qualities of himſelfe, with the maner of his miſſion: then Gods great clemencie in recalling the people from ſinne, denouncing dangers imminent for their obſtinacie: in the twelue firſt chapters. Secondly, in the eight chapters folowing by diuers Metaphorical, and other figuratiue deſcriptions, he declareth the ingratitude, & other ſinnes of the people, threatning punishment, for which they perſecute him. Thirdly, in other eight chapters, he reprehendeth the inhabitantes of Ieruſalem, eſpecially the King, euil Prieſtes, and falſe prophets, ſome being already caried into captiuitie: for which free preaching, he is againe perſecuted. Fourtly in the next eleuen chapters, he mixteth conſolations & threates, eſpecially the deſtruction of Ieruſalem, captiuitie of king and people, and their releaſe after ſeuentie yeares. Fiftly, in the other thirtene chapters, he prophecieth the deſtruction of the Jews, that goe into Ægypt: and of ſundrie nations for their idolatrie, and for their crueltie againſt the Jews. In euerie part interpoſeth manie prophecies of Chriſt, and his Church: beſides the myſtycal ſenſe included in the hiſtorical.",
+      "title": "THE ARGVMENT OF THE BOOKES OF IEREMIE.",
+      "text": "IEREMIE the ſonne of Helcias, Prieſt and Prophete, being ſanctified in his mothers wombe, begane to prophecie as yet a childe, in Iuda; in the thirtenth yeare of the reigne of king Ioſias; continued the reſt of his time, which was nintene yeares more; and the eleuen yeares of Ioakim (wherin are counted the three monethes of Ioachaz, and other three of Iechonias, otherwiſe called Ioachin ) and eleuen yeares of Sedecias; in al forty one yeares; before he went into Ægypt, where he alſo prophecied, and finally was ſtoned to death by the people, in the citie of Taphnis. His whole worke conteyneth two diſtinct Bookes, beſides an Epiſtle, which foloweth after the Prophecie of Baruch. The former booke is called his Prophecie, the other his Lamentations. S. Ierom comprehendeth the ſumme of al briefly, ſaying: Ieremie connecteth a nuttie (or watching) rodde, and a potte boyling hote, from the face of the north, the leopard ſpoyled of his coloures; and the fourefold Alphabet in diuers meeters. Signifiing, that God wil correct his people with a rodde, in his hote furie, from the north, to witte, by the king of Babylon, for their pertinacitie in ſundrie kindes of ſinnes. Al which the Prophet lamenteth with his doleful verſe of diuers meeter. The Prophecie may be diuided into fiue partes. Firſt, he sheweth the conditions and qualities of himſelfe, with the maner of his miſſion: then Gods great clemencie in recalling the people from ſinne, denouncing dangers imminent for their obſtinacie: in the twelue firſt chapters. Secondly, in the eight chapters folowing by diuers Metaphorical, and other figuratiue deſcriptions, he declareth the ingratitude, & other ſinnes of the people, threatning punishment, for which they perſecute him. Thirdly, in other eight chapters, he reprehendeth the inhabitantes of Ieruſalem, eſpecially the King, euil Prieſtes, and falſeprophetes, ſome being already caried into captiuitie: for which free preaching, he is againe perſecuted. Fourtly in the next eleuen chapters, he mixteth conſolations & threates, eſpecially the deſtruction of Ieruſalem, captiuitie of king and people, and their releaſe after ſeuentie yeares. Fiftly, in the other thirtene chapters, he prophecieth the deſtruction of the Iewes, that goe into Ægypt: and of ſundrie nations for their idolatrie, and for their crueltie againſt the Iewes. In euerie part interpoſeth manie prophecies of Chriſt, and his Church: beſides the myſtycal ſenſe included in the hiſtorical.",
       "default": true,
       "notes": [
         {
           "marker": 1,
-          "text": "The ſumme of Jeremy's life."
+          "text": "The ſumme of Ieremies life."
         },
         {
           "marker": 2,
@@ -71,7 +71,8 @@
             {
               "label": "1",
               "text": "* 4. Reg. 22. v. 8.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ],
           "cross_refs": [
@@ -91,7 +92,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "He prophecied alſo in banishment ( ch. 44.) in Ægypt.",
+              "text": "He prophecied alſo in baniſhment ( ch. 44.) in Ægypt.",
               "kind": "gloss"
             }
           ]
@@ -150,7 +151,8 @@
             {
               "label": "1",
               "text": "or a nuttie rodde;",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -160,7 +162,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "God is watchful to performe his word: and is a nuttie rodde (as the 70. tranſlate) that is, his Law is outwardlie hard, and bitter, like a nut shel, but ſweete & pleaſant, as the kernel, when the shel is broken. S. Theodoret.",
+              "text": "God is watchful to performe his word: and is a nuttie rodde (as the 70. tranſlate) that is, his Law is outwardlie hard, and bitter, like a nut ſhel, but ſweete & pleaſant, as the kernel, when the ſhel is broken. S. Theodoret.",
               "kind": "gloss"
             }
           ]
@@ -201,11 +203,11 @@
           ]
         }
       ],
-      "summary": "Ieremie prophecied in the times of Ioſias, Ioakim, and Sedecias Kinges of Iuda: 5. being ſanctified in his mothers wombe, is ſent in his tender age to prophecie, 11. the deſtruction of Ieruſalem. 17. God geuing him corage againſt his perſecutors.",
+      "summary": "Ieremie prophecied in the times of Ioſias, Ioakim, and Sedecias Kinges of Iuda: 5. being ſanctified in his mothers wombe, is ſent in his tender age to prophecie, 11. the deſtruction of Ieruſalem. 17. God geuing him corege againſt his perſecutors.",
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The firſt part. God's clemency inviteth to repentance, & his juſtice punisheth obſtinate ſinners."
+          "text": "The firſt part. Gods clemencie inuiteth to repentance, & his iuſtice puniſheth obſtinate ſinners."
         }
       ]
     },
@@ -356,7 +358,7 @@
         },
         {
           "verse": 24,
-          "text": "The wild Aſſe accuſtomed to the wildernes in the deſire of his ſoule, hath drawen the winde of his loue: none shal turne her away: al that ſeeke her shal not faile: in her monethlie flowres they shal finde her."
+          "text": "The wild Aſſe accuſtomed to the wildernes in the deſire of his ſoule, hath drawen the winde of his loue: none ſhal turne her away: al that ſeeke her shal not faile: in her monethlie flowres they shal finde her."
         },
         {
           "verse": 25,
@@ -477,7 +479,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "The tenne tribes.",
+              "text": "The two tribes.",
               "kind": "gloss"
             }
           ]
@@ -591,7 +593,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "An othe is an act of religion · & lawful, ſo it be made by God almightie, not by falſe goddes; and vvith other three conditions; in truth not falſly, in iudgement with due conſideration not rashly: and in iuſtice in matter that is iuſt, and of importance.",
+              "text": "An othe is an act of religion & lavvful, ſo it be made by God almightie, not by falſe goddes; and vvith other three conditions; in truth not falſly, in iudgement vvith due conſideration not rashly: and in iuſtice in matter that is iuſt, and of importance.",
               "kind": "gloss"
             }
           ]
@@ -755,7 +757,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Except al requiſite conditions be obſerued in an othe it is vnlavvful: as when one ſweareth by God almighty but vntruly, or rashly, or to do an vnlawful thing, it is periurie.",
+              "text": "Except al requiſite conditiōs be obſerued in an othe it is vnlavvful: as vvhen one ſvveareth by God almighty but vntruly, or rashly, or to do an vnlavvful thing, it is periurie.",
               "kind": "gloss"
             }
           ]
@@ -788,7 +790,7 @@
             },
             {
               "label": "d",
-              "text": "By the leopard Alexander the great, or Antiochus Epiphanes.",
+              "text": "By the leopard Alexāder the great, or Antiochus Epiphanes.",
               "kind": "gloss"
             }
           ]
@@ -946,7 +948,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Captaines are called paſtours, becauſe they feede and gouerne their soldiars.",
+              "text": "Captaines are called paſtours, becauſe they feede and gouerne their ſoldiars.",
               "kind": "gloss"
             }
           ]
@@ -961,7 +963,7 @@
         },
         {
           "verse": 6,
-          "text": "Becauſe thus ſaith the Lord of boſtes: Hew downe her wood, caſt a trench about Ieruſalem: this is the citie of viſitation, al oppreſſion is in the middes thereof."
+          "text": "Becauſe thus ſaith the Lord of hoſtes: Hew downe her wood, caſt a trench about Ieruſalem: this is the citie of viſitation, al oppreſſion is in the middes thereof."
         },
         {
           "verse": 7,
@@ -1023,7 +1025,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "After al the Prophetes of the old teſtament, Chriſt himſelf, and laſtly his Apoſtles, called the Ievves, vvho ſtil contemning, the Gentiles are called, & they heare, and obey. Mat. 10. v. 5. Act. 13 v. 46.",
+              "text": "After al the Prophetes of the old teſtament, Chriſt himſelf, and laſtly his Apoſtles, called the Ievves, vvho ſtil contemning, the Gentils are called, & they heare, and obey. Mat. 10. v. 5. Act. 13 v. 46.",
               "kind": "gloss"
             }
           ]
@@ -1155,13 +1157,13 @@
           "text": "Goe ye to my place in Silo, where my name dwelt from the beginning: and ſee what I haue done to it for the malice of my people Iſrael:",
           "cross_refs": [
             {
-              "text": "Ios. 18. Iud. 18. 1. Reg. 3."
+              "text": "Ioſ. 18. Iud. 18. 1. Reg. 3."
             }
           ],
           "notes": [
             {
               "label": "b",
-              "text": "It is true that God ſanctified the tabernacle in Silo, and afterwards the temple in Ieruſalem, but if the people be not ſanctified, he is not tied to the place.",
+              "text": "It is true that God ſanctified the tabernacle in Silo, and aftervvards the temple in Ieruſalem, but if the people be not ſanctified, he is not tied to the place.",
               "kind": "gloss"
             }
           ],
@@ -1304,7 +1306,7 @@
         },
         {
           "verse": 3,
-          "text": "And they shal chooſe rather death then life, al that shal be remaining of this wicked kinred in al places, which are left, to the which I haue caſt them out, ſaith the Lord of hoſtes."
+          "text": "And they shal chooſe rather death then life, al that shal be remaining of this wicked kinred in al places, which are leaft, to the which I haue caſt them out, ſaith the Lord of hoſtes."
         },
         {
           "verse": 4,
@@ -1408,7 +1410,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Not a few teares, but a fountaine, or riuer is ſcarſe ſufficient to lament the daughter of.",
+              "text": "Not a few teares, but a fountaine, or riuer is ſcarſe ſufficient to lament the ſlaughter of.",
               "kind": "gloss"
             }
           ]
@@ -1490,11 +1492,11 @@
         },
         {
           "verse": 17,
-          "text": "Thus ſaith the Lord of hoſtes the God of Iſrael: Conſider and cal ye lamenting wemen, and let them come: & ſend to them that are wiſe, and let them make haſte:"
+          "text": "Thus ſaith the Lord of hoſts the God of Iſrael: Conſider and cal ye lamenting wemen, and let them come: & ſend to them that are wiſe, and let them make haſte:"
         },
         {
           "verse": 18,
-          "text": "let them haſten & take vp a lamentation vpon vs: let our eies shede teares, & our eielids runne downe with waters."
+          "text": "let them haſten & take vp a lamentation vpon vs: let our eies shede teares, & our eieliddes rune downe with waters."
         },
         {
           "verse": 19,
@@ -1502,7 +1504,7 @@
         },
         {
           "verse": 20,
-          "text": "Heare therefore ye wemen the word of our Lord: and let your eares take of the word of his mouth: and teach your daughters lamentation: and euerie one her neighbour mourning:"
+          "text": "Heare therefore ye wemen the word of our Lord: and let your eares take the word of his mouth: and teach your daughters lamentation: and euerie one her neighbour mourning:"
         },
         {
           "verse": 21,
@@ -1535,7 +1537,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Theſe nations are alſo circumciſed in flesh, but neither they nor the Iewes are circumciſed in hart which argueth them of hypochriſie.",
+              "text": "Theſe nations are alſo circumciſed in fleſh, but neither they nor the Iewes are circumciſed in hart which argueth them of hypochriſie.",
               "kind": "gloss"
             }
           ]
@@ -1556,7 +1558,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Heathnish idolaters thought there was diuine powre in the planetes, and other ſtarres. But the faithful know that they are the creatures of God, made for the benefite of men, not that men should ſerue or feare them.",
+              "text": "Heathniſh idolaters thought there was diuine powre in the planetes, and other ſtarres. But the faithful know that they are the creatures of God, made for the benefite of men, not that men ſhould ſerue or feare them.",
               "kind": "gloss"
             }
           ]
@@ -1571,11 +1573,11 @@
         },
         {
           "verse": 5,
-          "text": "They are framed after the ſimilitude of a palme tree, and shal not ſpeake: being caried they shal be remoued, becauſe they are not able to go. Therefore feare them not, becauſe they can neither doe il nor wel.",
+          "text": "They are framed after the ſimulitude of a palme tree, and shal not ſpeake: being caried they shal be remoued, becauſe they are not able to go. Therefore feare them not, becauſe they can neither doe il nor wel.",
           "notes": [
             {
               "label": "b",
-              "text": "Of other idols made of wood, ſiluer, gold, and the like, it is more eaſie to ſee the vanitie.",
+              "text": "Of other idols made of vvood, ſiluer, gold, and the like, it is more eaſie to ſee the vanitie.",
               "kind": "gloss"
             }
           ]
@@ -1853,7 +1855,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Prophetes, & other holie men, not ignorant nor doubtful of Gods prouidence, ſpeake ſometimes in the perſon of the weake, as deſirous to know why God ſuffereth the wicked to proſper in this world, and the godlie to be afflicted. Iob 21.v.7. Dauid Pſal 71.v.2.3. Abacuc. 1.v.3.",
+              "text": "Prophetes, & other holie men, not ignorant nor doubtful of Gods prouidence, ſpeake ſometimes in the perſon of the weake, as deſirous to know why God ſuffereth the wicked to proſper in this world, and the godlie to be afflicted. Iob 21.v.7. Dauid Pſal 72.v.2.3. Abacuc. 1.v.3.",
               "kind": "gloss"
             }
           ],
@@ -1872,7 +1874,8 @@
             {
               "label": "1",
               "text": "ſegregate.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -1940,7 +1943,7 @@
           "text": "But if they wil not heare, I wil plucke out that nation with plucking vp and with deſtruction, ſaith our Lord."
         }
       ],
-      "summary": "It ſeemeth ſtrange that the wicked proſper. 5. The Iewes heretofore afflicted by weaker enimies, shal be more oppreſſed by the Babylonians. 10. Euil paſtors shal be punished. 14. and forraine enimies deſtroyed."
+      "summary": "It ſemeth ſtrange that the wicked proſper. 5. The Iewes heretofore afflicted by weaker enimies, shal be more oppreſſed by the Babylonians. 10. Euil paſtors shal be punished. 14. and forraine enimies deſtroyed."
     },
     {
       "chapter": 13,
@@ -2002,7 +2005,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "An other prophetical ſimilitude to ſignifie that the Iewes ſhal be perplexe, not knowing what to do in extreme diſtreſſe: as ſenſeles men ouercome with much wine.",
+              "text": "An other prophetical ſimilitude to ſignifie that the Iewes ſhal be perplexe, not knowing what to do in extreme diſtreſſe: as ſenſles men ouercome with much wine.",
               "kind": "gloss"
             }
           ]
@@ -2087,7 +2090,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The 2. part. The people's ingratitude ſinning againſt God, and perſecuting the Prophet."
+          "text": "The 2. part. The peoples ingratitude ſining againſt God, and perſecuting the Prophet."
         }
       ]
     },
@@ -2250,7 +2253,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "This Hebrew phraſe ſignifieth, that ſome ſhal dye by ſicknes, ſome by the ſword, ſome by famine, ſome shal be lead into captiuitie, as God hath ſeuerally ordayned.",
+              "text": "This Hebrew phraſe ſignifieth, that ſome ſhal dye by ſicknes, ſome by the ſword, ſome by famine, ſome ſhal be lead into captiuitie, as God hath ſeuerally ordayned.",
               "kind": "gloss"
             }
           ],
@@ -2334,7 +2337,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "The Prophet fearing his owne vveaknes prayeth to be deliuered from perſecution.",
+              "text": "The Prophet fearing his ovvne vveaknes prayeth to be deliuered from perſecution.",
               "kind": "gloss"
             },
             {
@@ -2403,7 +2406,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Ieremie not only liued ſingle in the times of tribulation, but alſo remained a virgin al his life. S. Ierom li. 1. aduer. Iouian. poſt medium.",
+              "text": "Ieremie not only liued ſingle in the time of tribulation, but alſo remained a virgin al his life. S. Ierom li. 1. aduer. Iouian. poſt medium.",
               "kind": "gloss"
             }
           ]
@@ -2450,7 +2453,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "After long expectation of amendment, & generation after generation adding more ſinnes, at laſt cometh great punishment.",
+              "text": "After long expectation of amendment, & generation after generation adding more ſinnes, at laſt cometh great puniſhment.",
               "kind": "gloss"
             }
           ]
@@ -2465,7 +2468,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "But againe after punishment God ſheweth his mercie.",
+              "text": "But againe after puniſhment God ſheweth his mercie.",
               "kind": "gloss"
             }
           ]
@@ -2505,7 +2508,7 @@
         },
         {
           "verse": 19,
-          "text": "O Lord my force, and my ſtrength, and my refuge in the day of tribulation: to thee the Gentiles shal come from the endes of the earth, and shal ſay: In very deede our fathers haue poſſeſſed lying, vanitie which hath not profited them."
+          "text": "O Lord my force, and my ſtrength, and my refuge in the day of tribulation: to thee the Gentiles ſhal come from the endes of the earth, and shal ſay: In very deede our fathers haue poſſeſſed lying, vanitie which hath not profited them."
         },
         {
           "verse": 20,
@@ -2608,7 +2611,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "It is proper to God only by his owne powre to ſearch the hart of man and to know his ſecrete thoughts vvhich men, nor Angels can nor naturally know; but holie Angels & glorified Sainctes do know the thoughtes of men by light of glorie vvhen mortal men pray vnto them; & prophetes know by light of prophecie, as Elizeus ſaw when Giezi tooke bribes; and by ſpecial inſpiration, S. Peter knew the fraude of Ananias, & Zaphira. Act. 5.",
+              "text": "It is proper to God only by his owne powre to ſearch the hart of man and to know his ſecrete thoughts vvhich men, nor Angels can not naturally know; but holie Angels & glorified Sainctes do knovv the thoughtes of men by light of glorie vvhen mortal men pray vnto them; & prophetes know by light of prophecie, as Elizeus ſavv vvhen Giezi tooke bribes; and by ſpecial inſpiration, S. Peter knew the fraude of Ananias, & Zaphira. Act. 5.",
               "kind": "gloss"
             }
           ]
@@ -2659,7 +2662,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "By the Sabbath, as often els vvhere, is meant the obſeruation of al the law.",
+              "text": "By the ſabbath, as often els vvhere, is meant the obſeruation of al the lavv.",
               "kind": "gloss"
             }
           ]
@@ -2682,7 +2685,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "Such temporal rewardes were commonly promiſed in the old teſtament, but in the new is promiſed life euerlaſting, & eternal glorie.",
+              "text": "Such temporal rewardes vvere commonly promiſed in the old teſtament, but in the nevv is promiſed life euerlaſting, & eternal glorie.",
               "kind": "gloss"
             }
           ]
@@ -2719,7 +2722,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "A potter can make a new veſſel of the ſame clay being misformed in caſting, ſo it be yet freſh, & moyſt; but God can alſo reforme man being hardned in hart, as if he made a new potte of an old one, broken into peeces or deformed.",
+              "text": "A potter can make a nevv veſſel of the ſame clay being misformed in caſting, ſo it be yet freſh, & moyſt; but God can alſo reforme man being hardned in hart, as if he made a new potte of an old one, broken into peeces or deformed.",
               "kind": "gloss"
             }
           ]
@@ -2790,7 +2793,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Alluding to his owne perſecution the prophet here ſpeaketh expreſly of Chriſt, as S. Ierom sheweth it verified when the Iewes crucified Chriſt, crying Crucifie him, crucifie him.",
+              "text": "Alluding to his owne perſecution the prophet here ſpeaketh expreſly of Chriſt, as S. Ierom ſheweth it verified when the Iewes crucified Chriſt, crying Crucifie him, crucifie him.",
               "kind": "gloss"
             }
           ]
@@ -2915,7 +2918,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Phaſſur ſignifieth multiplying principalitie, but his name was changed into Feare on euerie ſide, to ſignifie that he should be terrified by many enimies.",
+              "text": "Phaſſur ſignifieth multiplying principalitie, but his name was changed into Feare on euerie ſide, to ſignifie that he ſhould be terrified by many enimies.",
               "kind": "gloss"
             }
           ]
@@ -2971,7 +2974,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "As Iob (ſaith S. Ierom) ſo this holie prophet in hyperbolical wordes sheweth his afflicted mind, ſignifying that [it were better not to be borne,] which our Sauiour alſo affirmeth (Mat. 16.) It were better not to be then to be in miſerie: & as Iacob hauing liued in much trauel and affliction, calleth his dayes few and euil (Gen. 47.) Amos alſo (cir. 5.) ſaith: The day of our Lord (afflicting) is darknes, not light. Likewiſe S. Paul calleth this world wicked (Gal. 1.) and the dayes euil. Ephes. 5.",
+              "text": "As Iob (ſaith S. Ierom) ſo this holie prophet in hyperbolical wordes ſheweth his afflicted mind, ſignifying that which our Sauiour alſo affirmeth (Mat. 26.) It were better not to be then to be in miſerie: & as Iacob hauing liued in much trauel and affliction, calleth his dayes few and euil (Gen. 47.) Amos alſo (cir. 5.) ſaith: The day of our Lord (afflicting) is darknes, not light. Likewiſe S. Paul calleth this world wicked (Gal. 1.) and the dayes euil. Epheſ. 5.",
               "kind": "gloss"
             }
           ]
@@ -3044,7 +3047,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Gods grace is euer ready that ſinners may conuert if they vvil. · Deut. 7. 11. 30.",
+              "text": "Gods grace is euer ready that ſinners may conuert if they vvil.",
               "kind": "gloss"
             }
           ]
@@ -3078,7 +3081,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The 3. part. Comminations to Jeruſalem, eſpecially to the King, evil Prieſts, & falſe Prophets: for which Jeremy is again perſecuted."
+          "text": "The 3. part. Comminations to Ieruſalem, eſpecially to the King, euil prieſts, & falſe prophets: for which Ieremie is againe perſecuted."
         }
       ]
     },
@@ -3257,7 +3260,7 @@
           "notes": [
             {
               "label": "h",
-              "text": "This Ioachin (or Iechonias) was reſtored to good eſtate, 4. Reg. 25. v. 17. but not to the dignitie or power of a king. neither Salathiel, Zorobabel, or others of his poſteritie til Christ.",
+              "text": "This Ioachin (or Iechonias) was reſtored to good eſtate, 4. Reg. 25. v. 27. but not to the dignitie or power of a king. neither Salathiel, Zorobabel, or others of his poſteritie til Chriſt.",
               "kind": "gloss"
             }
           ]
@@ -3300,7 +3303,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Iſa. 4. 40. 45. · Chriſt who is iuſt of himſelf, who maketh others iuſt, and without whom no man can be iuſt.",
+              "text": "Chriſt who is iuſt of himſelf, who maketh others iuſt, and without whom no man can be iuſt.",
               "kind": "gloss"
             }
           ]
@@ -3392,7 +3395,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Miſſion of Paſtors & Prophetes was alwayes ſo neceſſary in Gods Church, that whoſoeuer commeth without right miſſion is a falſe prophet, a woolfe & not a paſtor.",
+              "text": "Miſſion of Paſtors & Prophetes was alvvayes ſo neceſſary in Gods Church, that whoſoeuer commeth without right miſſion is a falſe prophet, a woolfe & not a paſtor.",
               "kind": "gloss"
             }
           ]
@@ -3500,7 +3503,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Literally he prophecieth that king Ieconias and others caried in the firſt tranſmigration into Babylon should be releaſed or exalted; and king Sedecias with his children & folovvers should perish: but myſtically he prophecieth that the good shal proſper & be highly rewarded, & the wicked shal be miſerable and moſt ſeuerely punished.",
+              "text": "Literally he prophecieth that king Ieconias and others caried in the firſt trāſmigration into Babylon ſhould be releaſed or exalted; and king Sedecias with his children & folovvers ſhould periſh: but myſtically he prophecieth that the good ſhal proſper & be highly rewarded, & the wicked ſhal be miſerable and moſt ſeuerely puniſhed.",
               "kind": "gloss"
             }
           ]
@@ -3589,7 +3592,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "This wicked king is called Gods ſeruant in that he was his inſtrument or miniſter to punish other ſinners.",
+              "text": "This wicked king is called Gods ſeruant in that he was his inſtrument or miniſter to puniſh other ſinners.",
               "kind": "gloss"
             }
           ]
@@ -3636,7 +3639,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "This metaphor of a cuppe ſignifieth that Gods wrath is powred out to punish ſinners. As Pſa. 74. v. 9. Iſa. 51. v. 17.",
+              "text": "This metaphor of a cuppe ſignifieth that Gods wrath is powred out to puniſh ſinners. As Pſa. 74. v. 9. Iſa. 51. v. 17.",
               "kind": "gloss"
             }
           ]
@@ -3784,7 +3787,8 @@
             {
               "label": "1",
               "text": "Men of the cities.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -4022,7 +4026,7 @@
         },
         {
           "verse": 18,
-          "text": "And if they be prophetes, and the word of our Lord be in them: let them interpoſe them ſelues before the Lord of hoſtes, that the veſſels which were left in the houſe of our Lord, and in the houſe of the king of Iuda, and in Ieruſalem, come not into Babylon.",
+          "text": "And if they be prophetes, and the word of our Lord be in them: let them interpoſe them ſelues before the Lord of hoſtes, that the veſſels which were leaft in the houſe of our Lord, and in the houſe of the king of Iuda, and in Ieruſalem, come not into Babylon.",
           "notes": [
             {
               "label": "c",
@@ -4162,7 +4166,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Againſt the flatery of falſe prophetes affirming that the captiues shal shortly be reduced, Ieremie ſincerely writeth vnto them that they muſt remaine in Babylon a long time.",
+              "text": "Againſt the flatery of falſe prophetes affirming that the captiues ſhal ſhortly be reduced, Ieremie ſincerely writeth vnto them that they muſt remaine in Babylon a long time.",
               "kind": "gloss"
             }
           ]
@@ -4284,7 +4288,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Their miſerie ſhal be ſo great that it ſhal be as a prouerbe of them that wish euil to others, to ſay : The malediction of the Iewes fal vpon you, as is more clerly explicated. 7. 22.",
+              "text": "Their miſerie ſhal be ſo great that it ſhal be as a prouerbe of them that wiſh euil to others, to ſay : The malediction of the Ievves fal vpon you, as is more clerly explicated. 7. 22.",
               "kind": "gloss"
             }
           ]
@@ -4350,7 +4354,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The 4. part. Conſolations and threats as the people shall deſerve, with the deſtruction of Ieruſalem, captivity of the king & people and their releaſe after 70. years."
+          "text": "The 4. part. Conſolations and threates as the people ſhal deſerue, with the deſtruction of Ieruſalem, captiuitie of the king & people and their releaſe after 70. yeares."
         }
       ]
     },
@@ -4457,7 +4461,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "After ſeuentie yeares captiuitie the temple shal be re-edified, but more fully & more perfectly this prophecie is fulfilled in Chriſt and his Apoſtles, when the citie was built in a hiegh place, the citie which can not be hidde, ſette in a mountaine.",
+              "text": "After ſeuentie yeares captiuitie the temple ſhal be re-edified, but more fully & more perfectly this prophecie is fulfilled in Chriſt and his Apoſtles, when the citie was built in a hiegh place, the citie which can not be hidde, ſette in a mountaine.",
               "kind": "gloss"
             }
           ]
@@ -4488,11 +4492,11 @@
         },
         {
           "verse": 22,
-          "text": "And you shal be my people: and I wil be your God."
+          "text": "And you ſhal be my people: and I wil be your God."
         },
         {
           "verse": 23,
-          "text": "Behold, the whirlewind of our Lord, the furie going forth, the ſtorme violently falling, it shal light vpon the head of the impious."
+          "text": "Behold, the whirlewind of our Lord, the furie going forth, the ſtorme violently falling, it ſhal light vpon the head of the impious."
         },
         {
           "verse": 24,
@@ -4550,11 +4554,11 @@
         },
         {
           "verse": 9,
-          "text": "They shal come in weeping: and in mercie I wil reduce them: and I wil bring them through the torrents of waters in a right way, and they shal not ſtumble in it: becauſe I am become a father to Iſrael, and Ephraim is my firſtbegotten.",
+          "text": "They shal come in weepeing: and in mercie I wil reduce them: and I wil bring them through the torrents of waters in a right way, and they shal not ſtumble in it: becauſe I am become a father to Iſrael, and Ephraim is my firſtbegotten.",
           "notes": [
             {
               "label": "b",
-              "text": "God wil alſo shevv his mercie to the tenne tribes (ſignified by Ephraim) as a father loueth his firſtbegotten.",
+              "text": "God wil alſo ſhevv his mercie to the tenne tribes (ſignified by Ephraim) as a father loueth his firſtbegotten.",
               "kind": "gloss"
             }
           ]
@@ -4590,7 +4594,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "By Rachel the mother of Ioſeph & Beniamin, are ſignified al the wemen of both kingdomes (Iſrael & Iuda) mourning the miſeries of the captiuitie And particularly of the mothers lamenting the ſlaughter of their children nere Bethlehem. Mat. 2.",
+              "text": "By Rachel the mother of Ioſeph & Beniamin, are ſignified al the vvemen of both kingdomes (Iſrael & Iuda) mourning the miſeries of the captiuitie And particularly of the mothers lamenting the ſlaughter of their children nere Bethlehem. Mat. 2.",
               "kind": "gloss"
             }
           ],
@@ -4790,7 +4794,7 @@
         },
         {
           "verse": 7,
-          "text": "Behold, Hanameel the ſonne of Sellum thy coſin shal come to thee, ſaying: Bye vnto thee my field, which is in Anathoth: for it apperteyneth to thee by kinred to bye it."
+          "text": "Behold, Hanameel the ſonne of Sellum thy coſin shal come to thee, ſaying: Bye vnto the my field, which is in Anathoth: for it apperteyneth to thee by kinred to bye it."
         },
         {
           "verse": 8,
@@ -4867,7 +4871,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "By the force of the ſword, famine, & peſtilence. as Pſa. 59. 7. 6. that they flee from the face of the bow.",
+              "text": "By the force of the ſword, famine, & peſtilence. as Pſa. 59. 7. 6. that they flee from the face of the bovv.",
               "kind": "gloss"
             }
           ]
@@ -4882,7 +4886,7 @@
         },
         {
           "verse": 27,
-          "text": "Behold I am the Lord the God of al flesh: shal anie word be hard for me?"
+          "text": "Behold I am the Lord the God of al fleſh: shal anie word be hard for me?"
         },
         {
           "verse": 28,
@@ -4944,7 +4948,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "Leſt anie ſhould thinke that by Gods iuſt and ſeuere punishment, or by anie reuolting from his ſeruice the Church might be vtterly deſtroyed, he ſtil promiſeth mercie towards the reliques of his people, that they ſhal neuer al fayle, but continew til the Redemer of mankind Chriſt ſhal come. And much leſſe ſhal Chriſts Church euer faile after his coming.",
+              "text": "Leſt anie ſhould thinke that by Gods iuſt and ſeuere puniſhment, or by anie reuolting from his ſeruice the Church might be vtterly deſtroyed, he ſtil promiſeth mercie towards the reliques of his people, that they ſhal neuer al fayle, but continew til the Redemer of mankind Chriſt ſhal come. And much leſſe ſhal Chriſts Church euer faile after his coming.",
               "kind": "gloss"
             }
           ]
@@ -5079,7 +5083,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "Dauids progenie shal continew vnto Chriſt: whoſe kingdom, which is his Church, shal haue no end. Luc. 1. v. 33. Pſal. 88. v. 30.",
+              "text": "Dauids progenie ſhal continew vnto Chriſt: whoſe kingdom, vvhich is his Church, ſhal haue no end. Luc. 1. v. 33. Pſal. 88. v. 30.",
               "kind": "gloss"
             }
           ]
@@ -5090,7 +5094,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "S Hypolitus and al ancient Fathers teach that the holie Euchariſt is the complement of al ſacrifices of the old Teſtament.",
+              "text": "S Hypolitus and al ancient Fathers teach that the holie Euchariſt is the cōplement of al ſacrifices of the old Teſtament.",
               "kind": "gloss"
             }
           ]
@@ -5305,7 +5309,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "The Rechabites deſcended not of Iſrael, but of Iethro a Madianite, Moyſes father in law: as both Hebrew & Latin Doctors hold by tradition.",
+              "text": "The Rechabites deſcended not of Iſrael, but of Iethro a Madianite, Moyſes father in lavv: as both Hebrevv & Latin Doctors hold by tradition.",
               "kind": "gloss"
             }
           ]
@@ -5393,7 +5397,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Beſides preaching, which the euil diſpoſed did either not duly regard, or quickly forget, God commanded that his wil should alſo be written, for a perpetual admonition, if they would read it, or heare it redde, and for a teſtimonie againſt them, and a warning to others.",
+              "text": "Beſides preaching, which the euil diſpoſed did either not duly regard, or quickly forget, God commanded that his wil ſhould alſo be written, for a perpetual admonition, if they would read it, or heare it redde, and for a teſtimonie againſt them, and a warning to others.",
               "kind": "gloss"
             }
           ]
@@ -5552,10 +5556,7 @@
           "text": "And Ieremie tooke an other volume, and gaue it to Baruch the ſonne of Nerias the ſcribe: who wrote in it from the mouth of Ieremie al the wordes of the booke, which Ioakim the king of Iuda had burnt with fire: and there were added moreouer manie moe wordes, then had bene before."
         }
       ],
-      "summary": "Jeremy in priſon ſendeth Baruch by God's the people: 7. exhorting them to repent: 9. which being read in a porch of the Temple, 11. Micheas reporteth it to the Nobles in the court, 14. whither Baruch being called readeth the ſame before them: 20. they informe the king: 21. who hearing part therof, cauſeth the booke to be burned: 26. and commandeth to apprehend Baruch, and Ieremie. 27. The booke is writte againe by them with addition of more.",
-      "summary_continuation": {
-        "text": "read in a porch of the Temple, 11. Micheas reporteth it to the Nobles in the court, 14. whither Baruch being called readeth the ſame before them: 20. they informe the king: 21. who hearing part therof, cauſeth the booke to be burned: 26. and commandeth to apprehend Baruch, and Ieremie. 27. The booke is writte againe by them with addition of more."
-      }
+      "summary": "Ieremie in priſon ſendeth Baruch by Gods commandment, to read a booke of comminations before the people: 7. exhorting them to repent: 9. which being read in a porch of the Temple, 11. Micheas reporteth it to the Nobles in the court, 14. whither Baruch being called readeth the ſame before them: 20. they informe the king: 21. who hearing part therof, cauſeth the booke to be burned: 26. and commandeth to apprehend Baruch, and Ieremie. 27. The booke is writte againe by them with addition of more."
     },
     {
       "chapter": 37,
@@ -5738,7 +5739,7 @@
         },
         {
           "verse": 14,
-          "text": "And king Sedecias ſent, and tooke to him Ieremie the prophet to the third dore, that was in the houſe of our Lord: and the king ſaid to Ieremie: I aske thee a word; hide not anie thing from me."
+          "text": "And king Sedecias ſent, and tooke to him Ieremie the prophet to the third dore, that was in the houſe of our Lord: and the king ſaid to Ieremie: I aſke thee a word; hide not anie thing from me."
         },
         {
           "verse": 15,
@@ -5819,7 +5820,7 @@
           "text": "IN THE ninth yeare of Sedecias the king of Iuda, the tenth moneth, came Nabuchodonoſor king of Babylon, and al his armie to Ieruſalem, and they beſieged it.",
           "cross_refs": [
             {
-              "text": "4. Reg. 25. Iere. 25."
+              "text": "4. Reg. 25. Iere. 52."
             },
             {
               "text": "4.Reg.25. Iere.52.",
@@ -5855,7 +5856,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "He expoſtulated, & iuſtly reproued Sedecias for rebelling breaking his othe, shewing ingratitude, for ſo much as Nabuchodonoſor had made him king, & repoſed confidence in him.",
+              "text": "He expoſtulated, & iuſtly reproued Sedecias for rebelling breaking his othe, ſhewing ingratitude, for ſo much as Nabuchodonoſor had made him king, & repoſed cōfidence in him.",
               "kind": "gloss"
             }
           ]
@@ -5878,7 +5879,7 @@
         },
         {
           "verse": 10,
-          "text": "And the poore people, that had nothing at al, Nabuzardan the maſter of the ſoldiars let alone in the land of Iuda, and he gaue them vineyards, and ciſternes in that day."
+          "text": "And the poore people, that had nothing at al, Nabuzardan the maſter of the ſoldiars let alone in the land of Iuda, and he gaue them vineyards, and ceſternes in that day."
         },
         {
           "verse": 11,
@@ -5928,7 +5929,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "This heathen prince ſeing the Iewes afflicted for their ſinnes, confeſſeth the iuſtice of God, not ſparing to punish his owne elected people.",
+              "text": "This heathen prince ſeing the Iewes afflicted for their ſinnes, confeſſeth the iuſtice of God, not ſparing to puniſh his owne elected people.",
               "kind": "gloss"
             }
           ]
@@ -6004,7 +6005,8 @@
             {
               "label": "1",
               "text": "This thing.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         }
@@ -6013,7 +6015,7 @@
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The fifth part. Jeremy propheſieth the deſtruction of the Jews going into Ægypt; and of ſundry nations for their idolatry, and cruelty."
+          "text": "The fifth part. Ieremie prophecieth the deſtruction of the Iewes going into Ægypt; and of ſundrie nations for their idolatrie, and crueltie."
         }
       ]
     },
@@ -6163,7 +6165,8 @@
             {
               "label": "1",
               "text": "the thing.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -6311,7 +6314,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "The obſtinate people forced alſo Ieremie and Baruch to goe with them into Ægypt.",
+              "text": "The obſtinate people forced alſo Ieremie and Baruch to goe vvith them into Ægypt.",
               "kind": "gloss"
             }
           ]
@@ -6322,7 +6325,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Where both by wordes and other ſignes he prophecieth that the king of Babylon wil build his palace in the chief citie of Ægypt, and in ſigne therof layeth great ſtones as the fundation of the ſame. As els where he prophecied by factes. ch. 19.v.10 c.27.v.1. c.32.v.7.",
+              "text": "Vvhere both by wordes and other ſignes he prophecieth that the king of Babylon wil build his palace in the chief citie of Ægypt, and in ſigne therof layeth great ſtones as the fundation of the ſame. As els where he prophecied by factes. ch. 19.v.10 c.27.v.2. c.32.v.7.",
               "kind": "gloss"
             }
           ]
@@ -6341,7 +6344,7 @@
         },
         {
           "verse": 13,
-          "text": "And he shal breake the ſtatues of the houſe of the Sunne, that are in the Land of Ægypt: and the temples of the goddes of Ægypt he shal burne with fire."
+          "text": "And he shal breake the ſtatuees of the houſe of the Sunne, that are in the Land of Ægypt: and the temples of the goddes of Ægypt he shal burne with fire."
         }
       ],
       "summary": "The reliques of the Iewes, againſt Ieremies admonitions, goe into Ægypt, 6. carying Ieremie and Baruch with them. 8. where Ieremie prophecieth that the king of Babylon shal ſpoyle that land, 12. and their idoles."
@@ -6416,7 +6419,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Not al abſolutely, but the greateſt part and wel nere al: for ſome ſhal flee from thence. v. 14. & 28. · ch. 42. 18.",
+              "text": "Not al abſolutely, but the greateſt part and wel nere al: for ſome ſhal flee from thence. v. 14. & 28.",
               "kind": "gloss"
             }
           ]
@@ -6427,7 +6430,7 @@
         },
         {
           "verse": 14,
-          "text": "And there shal be none that shal eſcape, and be remayning of the remnant of the Iewes, that goe to ſeiourne in the Land of Ægypt: & that shal returne into the Land of Iuda, to the which they eleuate their ſoules, for to returne and dwel there: there shal none returne but they that shal flee."
+          "text": "And there ſhal be none that shal eſcape, and be remayning of the remnant of the Iewes, that goe to ſeiourne in the Land of Ægypt: & that shal returne into the Land of Iuda, to the which they eleuate their ſoules, for to returne and dwel there: there shal none returne but they that shal flee."
         },
         {
           "verse": 15,
@@ -6443,7 +6446,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "They reputed the moone as queene, and the ſunne as king of the ſtarres: more peculiarly men did ſacrifice to the ſunne, and wemen to the moone, but ſo that al did cooperate in both. For the children gathered ſtickes the fathers kindled the fire, and the wemen tempered the dough, and made cakes vnto the queene of heauen. ch. 7. v 18. 4. Reg. 23. v. 5.",
+              "text": "They reputed the moone as queene, and the ſunne as king of the ſtarres: more peculiarly men did ſacrifice to the ſunne, and wemen to the moone, but ſo that al did cooperate in both. For the children gathered ſtickes the fathers kindled the fire, and the vvemen tempered the dough, and made cakes vnto the queene of heauen. ch. 7. v 18. 4. Reg. 23. v. 5.",
               "kind": "gloss"
             }
           ]
@@ -6520,7 +6523,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Baruch ſeing the people much afflicted and vnderſtanding by Ieremies prophecie, that they should yet be more punished, lamented the ſame.",
+              "text": "Baruch ſeing the people much afflicted and vnderſtanding by Ieremies prophecie, that they ſhould yet be more puniſhed, lamented the ſame.",
               "kind": "gloss"
             }
           ]
@@ -6552,7 +6555,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "As partly before ſo more eſpecially in the chapters folowing the prophet foresheweth the punishment of diuers gentils which were the chiefeſt enimies to the Iewes.",
+              "text": "As partly before ſo more eſpecially in the chapters folowing the prophet foreſheweth the puniſhment of diuers gentils which were the chiefeſt enimies to the Iewes.",
               "kind": "gloss"
             }
           ]
@@ -6633,8 +6636,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "as ch. 25. v.18.",
-              "kind": "gloss"
+              "text": "as ch. 25. v.38.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -6689,7 +6693,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "Iſa. 43. 44. ſupra 30. · Seing God wil reduce the Ægyptians from captiuitie, much leſſe nede the Iſraelites to feare Gods promiſe, that he wil reſtore them being his owne peculiar people.",
+              "text": "Seing God wil reduce the Ægyptians from captiuitie, much leſſe nede the Iſraelites to feare Gods promiſe, that he wil reſtore them being his owne peculiar people.",
               "kind": "gloss"
             }
           ]
@@ -6797,7 +6801,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "A great idol of the Moabites. Num 21. v. 29. 3. Reg. 11. v. 7. 33. & 44. Reg. 13. v. 13. ſhal be ouerthrowne; to ſhew the vanitie in truſting to falſe goddes.",
+              "text": "A great idol of the Moabites. Num 21. v. 29. 3. Reg. 11. v. 7. 33. & 44. Reg. 23. v. 13. ſhal be ouerthrowne; to ſhew the vanitie in truſting to falſe goddes.",
               "kind": "gloss"
             }
           ]
@@ -6901,7 +6905,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "Moabites deſcending from Lot, Abrahams nephew derided their kinred in miſeries, and are therefore more ſeuerely punished.",
+              "text": "Moabites deſcending from Lot, Abrahams nephew derided their kinred in miſeries, and are therfore more ſeuerely puniſhed.",
               "kind": "gloss"
             }
           ]
@@ -7042,7 +7046,7 @@
             },
             {
               "label": "b",
-              "text": "And therfore God expoſtulateth this iniurie and abſurditie, that the people of Melchom, the idol of the Ammonites (4. Reg. 23.) should inuade the inheritance of his owne people.",
+              "text": "And therfore God expoſtulateth this iniurie and abſurditie, that the people of Melchom, the idol of the Ammonites (4. Reg. 23.) ſhould inuade the inheritance of his owne people.",
               "kind": "gloss"
             }
           ]
@@ -7073,7 +7077,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "The Idumeans were worldly wiſe, but became foolish in the way of ſeruing God.",
+              "text": "The Idumeans were worldly wiſe, but became fooliſh in the way of ſeruing God.",
               "kind": "gloss"
             }
           ]
@@ -7239,7 +7243,7 @@
           "notes": [
             {
               "label": "g",
-              "text": "The Ælamites inhabiting in a part of Perſia, did aſſiſt the Chaldees againſt the Iewes, and therfore were punished.",
+              "text": "The Ælamites inhabiting in a part of Perſia, did aſſiſt the Chaldees againſt the Iewes, and therfore were puniſhed.",
               "kind": "gloss"
             }
           ]
@@ -7250,7 +7254,7 @@
         },
         {
           "verse": 36,
-          "text": "And I wil bring vpon Ælam the foure windes from the foure coſtes of heauen: and I wil ſcatter them into al theſe windes: & there shal not be a nation, to which the fugitiues of Aëlam shal not come."
+          "text": "And I wil bring vpon Ælam the foure windes from the foure coſtes of heauen: and I wil ſcatter them into al theſe windes: & there shal not be a nation, to which the fugitiues of Aelam shal not come."
         },
         {
           "verse": 37,
@@ -7310,7 +7314,7 @@
         },
         {
           "verse": 4,
-          "text": "In thoſe daies, and in that time, ſaith our Lord, the children of Iſrael shal come, they and the children of Iuda together: walking and weeping they shal haſten, and shal ſeeke the Lord their God.",
+          "text": "In thoſe daies, and in that time, ſaith our Lord, the children of Iſrael ſhal come, they and the children of Iuda together: walking and weeping they ſhal haſten, and shal ſeeke the Lord their God.",
           "notes": [
             {
               "label": "c",
@@ -7487,7 +7491,7 @@
         },
         {
           "verse": 36,
-          "text": "The ſword to her diuiners, who shal be foolish: the ſword to her valiants, who shal be afraid."
+          "text": "The ſword to her diuiners, who ſhal be foolish: the ſword to her valiants, who shal be afraid."
         },
         {
           "verse": 37,
@@ -7533,12 +7537,12 @@
           "notes": [
             {
               "label": "k",
-              "text": "As the king of Babylon like a lion deſtroyed and deuoured others: ſo at laſt others deſtroyed him, and al his forces, coming ſodenly vpon him.",
+              "text": "As the king of Babylon like a lion deſtroyed and deuoured others: ſo at laſt others deſtroyed him, and al his forces, cōming ſodenly vpon him.",
               "kind": "gloss"
             },
             {
               "label": "l",
-              "text": "As when Iordan ſwelling ouerfloweth the land. · Iob. 41.",
+              "text": "As when Iordan ſwelling ouerfloweth the land.",
               "kind": "gloss"
             }
           ]
@@ -7584,7 +7588,8 @@
             {
               "label": "1",
               "text": "a coate of male.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -7847,7 +7852,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "This Saraias was a principal Leuite, to whom it perteyned to reade and publish the wordes and writinges of prophecie.",
+              "text": "This Saraias was a principal Leuite, to whom it perteyned to reade and publiſh the wordes and writinges of prophecie.",
               "kind": "gloss"
             }
           ]
@@ -7991,7 +7996,7 @@
         },
         {
           "verse": 24,
-          "text": "And the maſter of the warfare tooke Saraias the chiefe prieſt, and Sophonias the ſecond prieſt: and the three kepers of the entrie."
+          "text": "And the maſter of the warefare tooke Saraias the chiefe prieſt, and Sophonias the ſecond prieſt: and the three kepers of the entrie."
         },
         {
           "verse": 25,
@@ -8011,11 +8016,11 @@
         },
         {
           "verse": 29,
-          "text": "In the eighteenth yeare of Nabuchodonoſor from Ieruſalem ſoules eight hundred thirtie two."
+          "text": "In the eightenth yeare of Nabuchodonoſor from Ieruſalem ſoules eight hundred thirtie two."
         },
         {
           "verse": 30,
-          "text": "In the three and twentith yeare of Nabuchodonoſor, Nabuzardan the prince of the warfare tranſported of the Iewes ſeuen hundred fourtie fiue ſoules. al the ſoules therfore were foure thouſand ſix hundred."
+          "text": "In the three and twentith yeare of Nabuchodonoſor, Nabuzardan the prince of the warefare tranſported of the Iewes ſeuen hundred fourtie fiue ſoules. al the ſoules therfore were foure thouſand ſix hundred."
         },
         {
           "verse": 31,

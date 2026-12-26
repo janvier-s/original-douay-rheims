@@ -4,7 +4,7 @@
     {
       "verse": 2,
       "title": "Chair of Moyses.",
-      "text": "<mn>◦</mn> God preserveth the truth of Christian religion in the Apostolic See of Rome, which is in the new law answerable to the chair of Moyses, notwithstanding the Bishops of the same were never so wicked of life: yea though some traitor as ill as Judas were Bishop thereof, it should not be prejudicial to the Church and innocent Christians, for whom our Lord providing said, Do that which they say, but do not as they do. <i>August. Epist. 165.</i>",
+      "text": "<mn>◦</mn> God preserveth the truth of Christian religion in the Apostolic See of Rome, which is in the new law answerable to the chair of Moyses, notwithstanding the Bishops of the same were never so wicked of life: yea though some traitor as ill as Judas were Bishop thereof, it should not be prejudicial to the Church and innocent Christians, for whom our Lord providing said, Do that which they say, but do not as they do. <i>August. Epist.</i> 165.",
       "notes": [
         {
           "marker": "◦",
@@ -23,11 +23,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>Contra lit. Petil. li. 2. c. 51.</i>"
+          "text": "<i>Contra lit. Petil. li.</i> 2. <i>c.</i> 51."
         },
         {
           "marker": 3,
-          "text": "<i>Contra lit. Petil. li. 2. c. 61.</i>"
+          "text": "<i>Contra lit. Petil. li.</i> 2. <i>c.</i> 61."
         }
       ]
     },
@@ -51,7 +51,7 @@
     {
       "verse": 10,
       "title": "Masters.",
-      "text": "<mn>[1]</mn> Wicleffe and the like Heretics of this time do hereupon condemn degrees of School and titles of Doctors and Masters: where they might as well reprove S. Paul for calling himself <i>Doctor and Master of the Gentiles</i> <mn>[2]</mn> <i>:</i> and for saying <mn>[3]</mn> that there should be always <i>Doctors</i> in the Church. And whereas they bring the other words following, against Religious men who are called Fathers: as well might they by this place take away the name of carnal fathers, and blame S. Paul for calling himself the only spiritual Father of the Corinthians <mn>[4]</mn>. But indeed nothing is here forbidden but the contentious division and partiality of such as make themselves Ringleaders of Schisms and Sects, as Donatus, Arius, Luther, Calvin.",
+      "text": "<mn>[1]</mn> Wicleffe and the like Heretics of this time do hereupon condemn degrees of School and titles of Doctors and Masters: where they might as well reprove S. Paul for calling himself <i>Doctor and Master of the Gentiles</i> <mn>[2]</mn> : and for saying <mn>[3]</mn> that there should be always <i>Doctors</i> in the Church. And whereas they bring the other words following, against Religious men who are called Fathers: as well might they by this place take away the name of carnal fathers, and blame S. Paul for calling himself the only spiritual Father of the Corinthians <mn>[4]</mn>. But indeed nothing is here forbidden but the contentious division and partiality of such as make themselves Ringleaders of Schisms and Sects, as Donatus, Arius, Luther, Calvin.",
       "notes": [
         {
           "marker": 1,
@@ -59,22 +59,23 @@
         },
         {
           "marker": 2,
-          "text": "<i>1. Tim. 2. 2. Tim. 1.</i>"
+          "text": "1. <i>Tim.</i> 2. 2. <i>Tim.</i> 1."
         },
         {
           "marker": 3,
-          "text": "<i>Eph. 4.</i>"
+          "text": "<i>Eph.</i> 4.",
+          "star": true
         },
         {
           "marker": 4,
-          "text": "<i>1. Cor. 4, 15.</i>"
+          "text": "1. <i>Cor.</i> 4, 15."
         }
       ]
     },
     {
       "verse": 13,
       "title": "Scribes and Pharisees.",
-      "text": "<mn>◦</mn> In all these reprehensions it is much to be noted, that our Saviour for the honour of Priesthood never reprehendeth Priests by that name. <i>Cypr. ep. 65.</i> whereas our Heretics use this name of purpose in reproach and despite.",
+      "text": "<mn>◦</mn> In all these reprehensions it is much to be noted, that our Saviour for the honour of Priesthood never reprehendeth Priests by that name. <i>Cypr. ep.</i> 65. whereas our Heretics use this name of purpose in reproach and despite.",
       "notes": [
         {
           "marker": "◦",
@@ -85,7 +86,7 @@
     {
       "verse": 14,
       "title": "Praying long prayers.",
-      "text": "<mn>◦</mn> They are not reprehended here for the things themselves, which for the most part are good, as, long prayer, making Proselytes, garnishing the Prophets' sepulchres, &c. but for their wicked purpose and intention, as before is said of fasting, prayers, alms, <i>Mat. 6.</i>",
+      "text": "<mn>◦</mn> They are not reprehended here for the things themselves, which for the most part are good, as, long prayer, making Proselytes, garnishing the Prophets' sepulchres, etc. but for their wicked purpose and intention, as before is said of fasting, prayers, alms, <i>Mat.</i> 6.",
       "notes": [
         {
           "marker": "◦",
@@ -96,7 +97,7 @@
     {
       "verse": 15,
       "title": "Double more.",
-      "text": "<mn>◦</mn> They that teach that it is enough to have only faith, do make such Christians, as the Jews did Proselytes, children of Hell far more than before. <i>August. lib. de fide & oper. cap. 26.</i>",
+      "text": "<mn>◦</mn> They that teach that it is enough to have only faith, do make such Christians, as the Jews did Proselytes, children of Hell far more than before. <i>August. lib. de fide and oper. cap.</i> 26.",
       "notes": [
         {
           "marker": "◦",
@@ -115,7 +116,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Theophyl. 23. in Mat.</i>"
+          "text": "<i>Theophyl.</i> 23. <i>in Mat.</i>"
         }
       ]
     },

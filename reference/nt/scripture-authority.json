@@ -11,7 +11,7 @@
           "notes": [
             {
               "marker": 0,
-              "text": "<i>S. Augustine li. 11. cont. Faustum. cap. 5.</i>"
+              "text": "<i>S. Augustine li.</i> 11. <i>cont. Faustum. cap.</i> 5."
             }
           ]
         }
@@ -26,7 +26,7 @@
           "notes": [
             {
               "marker": 1,
-              "text": "<i>S. Augustine cont. Epist. fundamenti cap. 5.</i>"
+              "text": "<i>S. Augustine cont. Epist. fundamenti cap.</i> 5."
             },
             {
               "marker": 2,
@@ -43,11 +43,11 @@
           "notes": [
             {
               "marker": 0,
-              "text": "<i>Again li. de utilit. credend. cap. 14.</i>"
+              "text": "<i>Again li. de utilit. credend. cap.</i> 14."
             },
             {
               "marker": 0,
-              "text": "<i>Again cont. Faustum li. 11. cap 2.</i>"
+              "text": "<i>Again cont. Faustum li.</i> 11. <i>cap</i> 2."
             }
           ]
         }
@@ -134,7 +134,7 @@
           "notes": [
             {
               "marker": 0,
-              "text": "<i>S. Basil li. de Spiritu sancto cap. 27.</i>"
+              "text": "<i>S. Basil li. de Spiritu sancto cap.</i> 27."
             }
           ]
         }

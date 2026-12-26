@@ -6,12 +6,12 @@
   "intros": [
     {
       "title": "THE ARGVMENT OF DEVTERONOMIE.",
-      "text": "DEVTERONOMI, in English The ſecond law, ſo called, not that there be two lawes of Moyſes, but becauſe the ſame which was firſt given in Mount Sinai, fiftie dayes after the children of Iſrael parted from Ægypt, is here repeted , in the eleuenth month of the fortieth yeare of their abode in the deſert. In which repetition albeit Moyſes explicateth the ſame law, adding alſo diuers things not expreſſed before: yet it is but an Abbridgement conceiued and vttered in fewer wordes. VVhereupon S. Bede (in princ. Leuit.) compareth this booke with the foure precedent, as one made of them al. For wheras the former foure prefigured the foure Goſpels , this ſignified the whole Goſpel, contained in al foure. Likewiſe S. Hierom called it A prefiguration of the Euangelical law: ſo iterating former things, that al become new of old. (Epiſt. ad Paulin. ca. 7. & de Mans. 42.) But touching the literal ſenſe, Moyſes here compriſeth foure general things: vnto which after his death the fifth is added; and ſo the whole conteineth fiue partes . Firſt, he briefly reciteth Gods ſpecial benefites beſtowed on this people, and their ingratitude, incredulitie, murmurings, and punishments, in the three firſt chapters. Secondly, he repeteth and explicateth Gods precepts , moral, ceremonial, and iudicial, with the functions and offices of Prieſts, and Leuites, from the 4. chap. to the 27. Thirdly, he denounceth Gods promiſes of manie bleſſings, and thretes of punishments, for keeping or breaking his commandments, from the 27. chap. to 31. Fourthly, he exhorteth them to ſerue and loue God, but withal fortelleth, that they wil often fal to great ſinnes, and for the ſame shal be punished, and at laſt forſaking Chriſt, shal be forſaken: yet finally bleſſeth their tribes, in figure of the Gentiles, that shal be called in their place. cap. 31. 32. & 33. Fifthly, in the laſt chapter, Ioſue writeth the death, burial, and ſingular commendation of Moyſes.",
+      "text": "DEVTERONOMI, in English The ſecond law, ſo called not that there be two lawes of Moyſes, but becauſe the ſame which was firſt geuen in Mount Sinai, fiftie dayes after the children of Iſrael parted from Ægypt, is here repeted, in the eleuenth moneth of the fourtith yeare of their abode in the deſert. In which repetition albeit Moyſes explicateth the ſame law, adding alſo diuers things not expreſſed before: yet it is but an Abbridgement conceiued and vttered in fewer wordes. VVhereupon S. Bede (in princ. Leuit.) compareth this booke with the foure precedent, as one made of them al. For wheras the former foure prefigured the foure Goſpels , this ſignified the whole Goſpel, contained in al foure. Likewiſe S. Hierom calleth it A prefiguration of the Euangelical law: ſo iterating former things, that al become new of old. (Epiſt. ad Paulin. ca. 7. & de Manſ. 42.) But touching the literal ſenſe, Moyſes here compriſeth foure general things: vnto which after his death the fifth is added; and ſo the whole conteineth fiue partes . Firſt, he briefly reciteth Gods ſpecial benefites beſtowed on this people, and their ingratitude, incredulitie, murmurings, and punishments, in the three firſt chapters. Secondly, he repeteth and explicateth Gods precepts , moral, ceremonial, and iudicial, with the functions and offices of Prieſts, and Leuites, from the 4. chap. to the 27. Thirdly, he denounceth Gods promiſes of manie bleſſings, and thretes of punishments, for keeping or breaking his commandments, from the 27. chap. to 31. Fourthly, he exhorteth them to ſerue and loue God, but withal fortelleth, that they wil often fal to great ſinnes, and for the ſame shal be punished, and at laſt forſaking Chriſt, shal be forſaken: yet finally bleſſeth their tribes, in figure of the Gentiles, that shal be called in their place. chap. 31. 32. and 33. Fiftly, in the laſt chapter, Ioſue writeth the death, burial, and ſingular commendation of Moyſes.",
       "default": true,
       "notes": [
         {
           "marker": 1,
-          "text": "S. Aug. q. 49. in Deut."
+          "text": "S. Aug. q. 49. in Deuteron."
         },
         {
           "marker": 2,
@@ -19,7 +19,7 @@
         },
         {
           "marker": 3,
-          "text": "et princ. Deuter."
+          "text": "et princ. Deutero."
         },
         {
           "marker": 4,
@@ -31,7 +31,7 @@
         },
         {
           "marker": 6,
-          "text": "Containeth five parts."
+          "text": "Conteineth fiue partes."
         },
         {
           "marker": 7,
@@ -70,7 +70,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The firſt part. A repetition of God's benefits, the people's ingratitude, and punishment.",
+              "text": "The firſt part. A repetition of Gods benefites, the peoples ingratitude, and punishment.",
               "kind": "head"
             }
           ]
@@ -81,7 +81,7 @@
         },
         {
           "verse": 3,
-          "text": "fourtith yeare, the eleuenth moneth, the firſt day of the moneth Moyſes ſpake to the children of Iſrael al thinges that our Lord had commanded him to ſay vnto them:"
+          "text": "The fourtith yeare, the eleuenth moneth, the firſt day of the moneth Moyſes ſpake to the children of Iſrael al thinges that our Lord had commanded him to ſay vnto them:"
         },
         {
           "verse": 4,
@@ -208,7 +208,7 @@
         },
         {
           "verse": 33,
-          "text": "who went before you in the way, and marked out the place, wherein you ſhould pitch your tentes, in the night shewing you the way by fyre, and in the day by the piller of a clowde."
+          "text": "who went before you in the way, and marked out the place, wherein you ſhould pitch your tentes, in the night ſhewing you the way by fyre, and in the day by the piller of a clowde."
         },
         {
           "verse": 34,
@@ -233,7 +233,7 @@
             },
             {
               "label": "c",
-              "text": "God is alſo angrie with his good ſeruantes, and puniſheth them temporally, for final ſinnes. S. Aug. q. 1. in Ioſue.",
+              "text": "God is alſo angrie with his good ſeruantes, and puniſheth thē temporally, for final ſinnes. S. Aug. q. 1. in Ioſue.",
               "kind": "gloss"
             }
           ]
@@ -302,7 +302,7 @@
         },
         {
           "verse": 6,
-          "text": "Meates you shal bie of them with money, and shal eate: bought water shal you draw, and drinke."
+          "text": "Meates you ſhal bie of them with money, and shal eate: bought water shal you draw, and drinke."
         },
         {
           "verse": 7,
@@ -385,14 +385,14 @@
           "notes": [
             {
               "label": "b",
-              "text": "By this we are inſtructed to fight againſt infideles, but not without ſpecial cauſe againſt chriſtians, ſignified by the children of Lot and Eſau.",
+              "text": "By this we are inſtructed to fight agaīſt infideles, but not without ſpecial cauſe againſt chriſtians, ſignified by the childrē of Lot and Eſau.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 25,
-          "text": "This day wil I beginne to ſend thy terrour and feare vpon the peoples, that dwel vnder the whole heauen: that hearing thy name they may quake, and tremble after the manner of women in trauel, and be pinched with ſorow."
+          "text": "This day wil I beginne to ſend thy terrour and feare vpon the peoples, that dwel vnder the whole heauen: that hearing thy name they may quake, and tremble after the manner of wemen in trauel, and be pinched with ſorow."
         },
         {
           "verse": 26,
@@ -442,7 +442,7 @@
         },
         {
           "verse": 34,
-          "text": "And al his cities we tooke at that time, killing the inhabiters therof, men and women and litle ones. we left nothing among them."
+          "text": "And al his cities we tooke at that time, killing the inhabiters therof, men and wemen and litle ones. we left nothing among them."
         },
         {
           "verse": 35,
@@ -504,7 +504,7 @@
         },
         {
           "verse": 11,
-          "text": "For onlie Og the king of Baſan remayned of the ſtocke of giantes. his bed of yron is shewed, which is in Rabbath of the children of Ammon, hauing nine cubites in length, and foure in breadth after the meaſure of the cubite of a mans hand.",
+          "text": "For onlie Og the king of Baſan remayned of the ſtocke of giantes. his bed of yron is ſhewed, which is in Rabbath of the children of Ammon, hauing nine cubites in length, and foure in breadth after the meaſure of the cubite of a mans hand.",
           "notes": [
             {
               "label": "e",
@@ -538,7 +538,7 @@
         },
         {
           "verse": 16,
-          "text": "And to the tribes of Ruben and Gad I gaue of the Land of Galaad as farre as the Torrent Arnon, halfe of the torrent, and the confines vnto the torrent Ieboc, which is the border of the children of Ammon:"
+          "text": "And to the tribes of Ruben and Gad I gaue of the Land of Galaad as farre as the Torrent Arnon, halfe of the torrent, and the confines vnto the torrent Ieboc, which is the border of the childrē of Ammon:"
         },
         {
           "verse": 17,
@@ -546,7 +546,7 @@
         },
         {
           "verse": 18,
-          "text": "And I commãded you at that time, ſaying: The Lord your God geueth you this land for an inheritance, goe wel appointed before your brethren the children of Iſrael al you ſtrong men:"
+          "text": "And I commāded you at that time, ſaying: The Lord your God geueth you this land for an inheritance, goe wel appointed before your brethren the children of Iſrael al you ſtrong men:"
         },
         {
           "verse": 19,
@@ -558,7 +558,7 @@
         },
         {
           "verse": 21,
-          "text": "Ioſue alſo at that time I commanded, ſaying: Thyne eyes haue ſeene what the Lord your God hath done to theſe two kinges: ſo wil he doe to al the kingdomes, to the which thou shalt paſſe."
+          "text": "Ioſue alſo at that time I commanded, ſaying: Thyne eyes haue ſeene what the Lord your God hath done to theſe two kinges: ſo wil he doe to al the kingdomes, to the which thou ſhalt paſſe."
         },
         {
           "verse": 22,
@@ -570,7 +570,7 @@
         },
         {
           "verse": 24,
-          "text": "Lord God thou haſt begonne to shew vnto thy ſeruant thy greatnes, and moſt mightie hand. for neither is there other God either in heauen, or in earth, that is able to doe thy workes, and to be compared to thy ſtrength."
+          "text": "Lord God thou haſt begonne to ſhew vnto thy ſeruant thy greatnes, and moſt mightie hand. for neither is there other God either in heauen, or in earth, that is able to doe thy workes, and to be compared to thy ſtrength."
         },
         {
           "verse": 25,
@@ -589,7 +589,7 @@
         },
         {
           "verse": 27,
-          "text": "Goe vp to the toppe of Phaſga, and caſt thine eies round about to the weſt, and to the north, and the ſouth, and the eaſt, and behold it. for thou shalt not paſſe this Iordan."
+          "text": "Goe vp to the toppe of Phaſga, and caſt thine eies round about to the weſt, and to the north, and the ſouth, and the eaſt, and behold it. for thou ſhalt not paſſe this Iordan."
         },
         {
           "verse": 28,
@@ -639,7 +639,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "To kepe Gods commandments is counted by al nations the moſt excellent wiſedome.",
+              "text": "To kepe Gods cōmandments is counted by al nations the moſt excellent wiſdome.",
               "kind": "gloss"
             }
           ]
@@ -845,7 +845,7 @@
           "text": "al the plaine beyond Iordan at the eaſt ſide, vnto the ſea of the wilderneſſe, and vnto the foote of mount Phaſga."
         }
       ],
-      "summary": "Moyſes exhorteth the people to kepe Gods commandments. 15. Namely that they make no ſimilitude nor image of man, nor of beaſt, bird, fish, ſunne, moone, nor of anie creature to ſerue the ſame for the Creator. He fortelleth his owne death, 25. threatneth them if they forſake God. 41. and appointeth three cities of refuge, on the ſame ſide Iordan."
+      "summary": "Moyſes exhorteth the people to kepe Gods commandments. 15. Namely that they make no ſimilitude nor image of man, nor of beaſt, bird, fish, ſunne, moone, nor of anie creature to ſerue the ſame for the Creator. He fortelleth his owne death, 23. threatneth them if they forſake God. 41. and appointeth three cities of refuge, on the ſame ſide Iordan."
     },
     {
       "chapter": 5,
@@ -856,7 +856,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "It is not ynough to beleue only, or to know the commandments, but neceſſarie alſo to fulfil them in worke.",
+              "text": "It is not ynough to beleue only, or to know the commandments, but neceſſarie alſo to fulfil them in vvorke.",
               "kind": "gloss"
             }
           ]
@@ -875,7 +875,7 @@
         },
         {
           "verse": 5,
-          "text": "I was arbiter and mediatour betwixt our Lord and you at that time, to shew you his wordes, for you feared the fire, and went not vp into the mount, and he ſaid:",
+          "text": "I was arbiter and mediatour betwixt our Lord and you at that time, to ſhew you his wordes, for you feared the fire, and went not vp into the mount, and he ſaid:",
           "notes": [
             {
               "label": "b",
@@ -907,7 +907,7 @@
         },
         {
           "verse": 11,
-          "text": "Thou shalt not vſurpe the name of the Lord thy God in vaine: for he shal not be vnpunished that taketh his name vpon a vaine thing."
+          "text": "Thou ſhalt not vſurpe the name of the Lord thy God in vaine: for he ſhal not be vnpunished that taketh his name vpon a vaine thing."
         },
         {
           "verse": 12,
@@ -915,7 +915,7 @@
         },
         {
           "verse": 13,
-          "text": "Six dayes shalt thou worke, and shalt doe al thy workes."
+          "text": "Six dayes ſhalt thou worke, and shalt doe al thy workes."
         },
         {
           "verse": 14,
@@ -923,7 +923,7 @@
         },
         {
           "verse": 15,
-          "text": "Remember that thou alſo dideſt ſerue in Ægypt, and the Lord thy God brought thee out from thence in a ſtrong hand, and ſtretched out arme. Therfore hath he commanded thee that thou shouldeſt obſerue the Sabbath."
+          "text": "Remember that thou alſo dideſt ſerue in Ægypt, and the Lord thy God brought thee out from thence in a ſtrong hand, and ſtretched out arme. Therfore hath he commanded thee that thou ſhouldeſt obſerue the Sabbath."
         },
         {
           "verse": 16,
@@ -1005,7 +1005,7 @@
           "text": "but the way that the Lord your God hath commanded shal you walke, that you may liue, and it may be wel with you, and your daies may be prolonged in the land of your poſſeſſion."
         }
       ],
-      "summary": "The tenne commandements are repeted and explaned. 23. With commemoration of their dread and feare, when they heard the voice from the clowde, and ſaw the mountaine burne."
+      "summary": "The tenne commandements are repeted and explaned. 23. with commemoration of their dread and feare, when they heard the voice from the clowde, and ſaw the mountaine burne."
     },
     {
       "chapter": 6,
@@ -1020,7 +1020,7 @@
         },
         {
           "verse": 3,
-          "text": "Heare Iſrael, and obſerue that thou doe the thinges which our Lord hath commanded thee, and it may be wel with thee, and thou mayeſt be greately multiplied, as the Lord God of thy fathers hath promiſed thee a land flowĩg with milke and honie."
+          "text": "Heare Iſrael, and obſerue that thou doe the thinges which our Lord hath commanded thee, and it may be wel with thee, and thou mayeſt be greately multiplied, as the Lord God of thy fathers hath promiſed thee a land flowīg with milke and honie."
         },
         {
           "verse": 4,
@@ -1125,15 +1125,15 @@
       "verses": [
         {
           "verse": 1,
-          "text": "WHEN the Lord thy God shal haue brought thee into the land, which thou doeſt enter in to poſſeſſe, and shal haue deſtroyed manie Nations before thee, the Hetheite, and the Gergezeite, and the Amorrheite, and the Chananeite, and the Pherezeite, and the Heueite, and the Iebuſeite, ſeuen nations of much greater number then thou art, and ſtronger then thou:"
+          "text": "VVHEN the Lord thy God shal haue brought thee into the land, which thou doeſt enter in to poſſeſſe, and shal haue deſtroyed manie Nations before thee, the Hetheite, and the Gergezeite, and the Amorrheite, and the Chananeite, and the Pherezeite, and the Heueite, and the Iebuſeite, ſeuen nations of much greater number then thou art, and ſtronger then thou:"
         },
         {
           "verse": 2,
-          "text": "and the Lord thy God shal haue deliuered them to thee, thou shalt ſtrike them vnto vtter deſtruction. Thou shalt not make league with them, nor pitie them,"
+          "text": "and the Lord thy God shal haue deliuered them to thee, thou ſhalt ſtrike them vnto vtter deſtruction. Thou shalt not make league with them, nor pitie them,"
         },
         {
           "verse": 3,
-          "text": "nor make mariages with them. Thy daughter thou shalt not geue to his ſonne, nor take his daughter for thy ſonne:"
+          "text": "nor make mariages with them. Thy daughter thou ſhalt not geue to his ſonne, nor take his daughter for thy ſonne:"
         },
         {
           "verse": 4,
@@ -1180,18 +1180,18 @@
           "notes": [
             {
               "label": "b",
-              "text": "Gods promiſes conditional, if his people ſerue him.",
+              "text": "Gods promiſes cōditional, if his people ſerue him.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 13,
-          "text": "and he wil loue and multiplie thee, and wil bleſſe the fruite of thy wombe, and the fruite of thy land, thy corne, and vintage, oile, and heardes, the flockes of thy sheepe vpon the Land, for the which he ſware to thy fathers that he would geue it thee."
+          "text": "and he wil loue and multiplie thee, and wil bleſſe the fruite of thy wombe, and the fruite of thy land, thy corne, and vintage, oile, and heardes, the flockes of thy ſheepe vpon the Land, for the which he ſware to thy fathers that he would geue it thee."
         },
         {
           "verse": 14,
-          "text": "Bleſſed ſhalt thou be among al peoples. There shal be none barren with thee of neither ſexe, as wel in men as in thy flockes."
+          "text": "Bleſſed ſhalt thou be among al peoples. There ſhal be none barren with thee of neither ſexe, as wel in men as in thy flockes."
         },
         {
           "verse": 15,
@@ -1199,7 +1199,7 @@
         },
         {
           "verse": 16,
-          "text": "Thou shalt deuoure al the peoples, which the Lord thy God wil gene thee. Thyn eye shal not ſpare them, neither shalt thou ſerue their goddes, leſt they be the ruine of thee."
+          "text": "Thou ſhalt deuoure al the peoples, which the Lord thy God wil gene thee. Thyn eye ſhal not ſpare them, neither shalt thou ſerue their goddes, leſt they be the ruine of thee."
         },
         {
           "verse": 17,
@@ -1304,7 +1304,7 @@
         },
         {
           "verse": 13,
-          "text": "and shalt haue heardes of oxen and flockes of sheepe, of gold and ſiluer, and of al thinges plentie,"
+          "text": "and ſhalt haue heardes of oxen and flockes of sheepe, of gold and ſiluer, and of al thinges plentie,"
         },
         {
           "verse": 14,
@@ -1327,19 +1327,19 @@
         },
         {
           "verse": 17,
-          "text": "leſt thou shouldeſt ſay in thy hart: Myne owne force, and the ſtrength of myne owne hand, haue achieued al theſe thinges for me."
+          "text": "leſt thou ſhouldeſt ſay in thy hart: Myne owne force, and the ſtrength of myne owne hand, haue achieued al theſe thinges for me."
         },
         {
           "verse": 18,
-          "text": "But remember the Lord thy God, that he hath geuen thee ſtrength, that he might fulfil his couenant, concerning which he ſware to thy fathers, as this preſent day sheweth."
+          "text": "But remember the Lord thy God, that he hath geuen thee ſtrength, that he might fulfil his couenant, concerning which he ſware to thy fathers, as this preſent day ſheweth."
         },
         {
           "verse": 19,
-          "text": "But if forgetting the Lord thy God, thou shalt folow ſtrange goddes, and shalt ſerue and adore them: behold now I foretel thee that thou shalt perish vtterly."
+          "text": "But if forgetting the Lord thy God, thou ſhalt folow ſtrange goddes, and ſhalt ſerue and adore them: behold now I foretel thee that thou shalt periſh vtterly."
         },
         {
           "verse": 20,
-          "text": "As the Nations, which our Lord deſtroyed at thyne entrie, ſo shal you alſo perish, if you be diſobedient to the voice of the Lord your God."
+          "text": "As the Nations, which our Lord deſtroyed at thyne entrie, ſo ſhal you alſo perish, if you be diſobedient to the voice of the Lord your God."
         }
       ],
       "summary": "The people is put in mind of afflictions which happened in the deſerte, and of benefites as wel paſt, as promiſed; 11. to the end they loue and ſerue God more effectually."
@@ -1353,7 +1353,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Holie Scripture vſeth the figure Hyperbola, folowing the vulgar maner of ſpeaking as wel to helpe the vnderſtanding, as to moue affection in great and extraordinarie things.",
+              "text": "Holie Scripture vſeth the figure Hyperbola, folowing the vulgar maner of ſpeakīg as wel to helpe the vnderſtanding, as to moue affectiō in great and extraordinarie things.",
               "kind": "gloss"
             }
           ]
@@ -1400,7 +1400,7 @@
         },
         {
           "verse": 12,
-          "text": "and he ſaid to me, Ariſe, and goe downe from hence quickly: for thy people, which thou didſt bring out of Ægypt, haue quickly forſaken the way, that thou haſt shewed them, and haue made them a molten idol.",
+          "text": "and he ſaid to me, Ariſe, and goe downe from hence quickly: for thy people, which thou didſt bring out of Ægypt, haue quickly forſaken the way, that thou haſt ſhewed them, and haue made them a molten idol.",
           "notes": [
             {
               "label": "b",
@@ -1568,7 +1568,7 @@
         },
         {
           "verse": 20,
-          "text": "Thou shalt feare the Lord thy God, and ſerue him only: to him thou ſhalt cleaue, and shalt ſweare in his name.",
+          "text": "Thou ſhalt feare the Lord thy God, and ſerue him only: to him thou shalt cleaue, and shalt ſweare in his name.",
           "notes": [
             {
               "label": "b",
@@ -1689,13 +1689,13 @@
             {
               "label": "1",
               "text": "The ſecond leſſon in Maſſe on Imber Saturday in Lent",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
         {
           "verse": 23,
-          "text": "our Lord wil deſtroy al theſe nations before your face, and you shal poſſeſſe them, which are greater and ſtronger then you."
+          "text": "our Lord wil deſtroy al theſe nations before your face, and you ſhal poſſeſſe them, which are greater and ſtronger then you."
         },
         {
           "verse": 24,
@@ -2080,12 +2080,12 @@
           "notes": [
             {
               "label": "a",
-              "text": "If theſe things were vncleane by nature they were not lawful for anie nation to eate, but being only forbid to the Iewes ſheweth, that this prohibition was ceremonial, only for that time and people.",
+              "text": "If theſe thīgs were vncleane by nature they were not lawful for anie nation to eate, but being only forbid to the Iewes ſheweth, that this prohibition was ceremonial, only for that time and people.",
               "kind": "gloss"
             },
             {
               "label": "b",
-              "text": "Al shew of crueltie to be auoided. Myſtically this prefigured, that Chriſt (for the ſimilitude of ſinful flesh ſignified by a kidde) should not be ſlaine in his infancie. S. Tho. 1. 2. q. 102. a. 6. ad 4.",
+              "text": "Al shew of crueltie to be auoided. Myſtically this preſigured, that Chriſt (for the ſimilitude of ſinful flesh ſignified by a kidde) should not be ſlaine in his infancie. S. Tho. 1. 2. q. 102. a. 6. ad 4.",
               "kind": "gloss"
             }
           ]
@@ -2146,7 +2146,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "The Iſraelites were bound to do their endeuour that none ſhould be needie among them; notwithſtanding for exerciſe of loue & charitie Gods prouidence ſuffered ſome to be poore. v. 7. & 11.",
+              "text": "The Iſraelites were boūd to do their endeuour that none ſhould be needie among them; notwithſtanding for exerciſe of loue & charitie Gods prouidence ſuffered ſome to be poore. v. 7. & 11.",
               "kind": "gloss"
             }
           ]
@@ -2196,7 +2196,7 @@
         },
         {
           "verse": 14,
-          "text": "but geue him his wayfare of thy flockes, and of thy barne floore, and thy preſſe, wherwith our Lord thy God shal bleſſe thee."
+          "text": "but geue him his wayfare of thy flockes, and of thy barne floore, and thy preſſe, wherwith our Lord thy God ſhal bleſſe thee."
         },
         {
           "verse": 15,
@@ -2208,7 +2208,7 @@
         },
         {
           "verse": 17,
-          "text": "thou shalt take an awle, and bore through his eare in the dore of thy houſe, and he shal ſerue thee for euer. to thy woman ſeruant alſo thou shalt doe in like maner."
+          "text": "thou ſhalt take an awle, and bore through his eare in the dore of thy houſe, and he ſhal ſerue thee for euer. to thy woman ſeruant alſo thou ſhalt doe in like maner."
         },
         {
           "verse": 18,
@@ -2216,7 +2216,7 @@
         },
         {
           "verse": 19,
-          "text": "Of the firſt borne, that come forth in thy heardes and sheepe, whatſoeuer is of the male ſexe, thou shalt ſanctifie to our Lord thy God. Thou shalt not worke with the firſt borne of an oxe, and thou shalt not sheare the firſt borne of thy sheepe."
+          "text": "Of the firſt borne, that come forth in thy heardes and ſheepe, whatſoeuer is of the male ſexe, thou ſhalt ſanctifie to our Lord thy God. Thou shalt not worke with the firſt borne of an oxe, and thou shalt not sheare the firſt borne of thy ſheepe."
         },
         {
           "verse": 20,
@@ -2224,7 +2224,7 @@
         },
         {
           "verse": 21,
-          "text": "But if it haue blemish, and be either lame, or blind, or in any part diſfigured or feeble, it shal not be immolated to our Lord thy God."
+          "text": "But if it haue blemish, and be either lame, or blind, or in any part diffigured or feeble, it shal not be immolated to our Lord thy God."
         },
         {
           "verse": 22,
@@ -2314,7 +2314,7 @@
         },
         {
           "verse": 13,
-          "text": "The ſolemnitie alſo of Tabernacles thou shalt celebrate ſeuen daies, when thou haſt gathered thy fruite of the barne floore and the preſſe:",
+          "text": "The ſolemnitie alſo of Tabernacles thou ſhalt celebrate ſeuen daies, when thou haſt gathered thy fruite of the barne floore and the preſſe:",
           "notes": [
             {
               "label": "1",
@@ -2364,7 +2364,7 @@
         },
         {
           "verse": 22,
-          "text": "Neither shalt thou make nor ſette to thy ſelf a ſtatue: which thing our Lord thy God hateth."
+          "text": "Neither ſhalt thou make nor ſette to thy ſelf a ſtatue: which thing our Lord thy God hateth."
         }
       ],
       "summary": "Three more ſolemne feaſtes to be kept euerie yeare, Paſch, 9. Pentecost, 13. and the feaſt of tabernacles, 18. Iuſt Iudges to be appointed in euerie citie. 21. Al occaſions of Idolatrie to be auoyded."
@@ -2390,7 +2390,7 @@
         },
         {
           "verse": 5,
-          "text": "thou shalt bring forth the man and the woman, that haue committed that moſt heynous thing, to the gates of thy citie, and they shal be ſtoned."
+          "text": "thou ſhalt bring forth the man and the woman, that haue committed that moſt heynous thing, to the gates of thy citie, and they shal be ſtoned."
         },
         {
           "verse": 6,
@@ -2419,7 +2419,7 @@
         },
         {
           "verse": 10,
-          "text": "And thou ſhalt do whatſoeuer they, that are preſidentes of the place, which our Lord shal chooſe, shal ſay and teach thee,",
+          "text": "And thou ſhalt do whatſoeuer they, that are preſidentes of the place, which our Lord ſhal chooſe, ſhal ſay and teach thee,",
           "notes": [
             {
               "label": "b",
@@ -2459,7 +2459,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Pluralitie of wiue is not here forbid; for king Dauid tranſgreſſed not this precept hauing more then one or two: but Salomon offended in multiplying manie wiues. S. Aug. q. 17. in Deut.",
+              "text": "Pluralitie of wiue is not here forbid; for king Dauid tranſgreſſed not this precept hauing more then one or two: but Salomon offended in multiplying manie wiues. S. Aug. q. 27. in Deut.",
               "kind": "gloss"
             }
           ]
@@ -2484,7 +2484,7 @@
           "text": "And that his hart be not lifted vp into pride ouer his brethren, nor decline to the right ſide or the left ſide, that he may reigne a long time, and his ſonnes ouer Iſrael."
         }
       ],
-      "summary": "Perfect hoſtes, not mamed nor defectiue, muſt be offered to God, Idolaters ſtoned to death. 8. VVhen inferior iudges differ, the cause muſt be decided, by the High Priest in conſiſtorie. VVho is warranted not to erre therin, and al are bound to obey his ſentence. 14. The dutie alſo of a king ( whom in future time God wil condeſcend to geue them ) is deſcribed, with ſpecial charge to receiue the law of God at the Prieſtes handes."
+      "summary": "Perfect hoſtes, not mamed nor defectiue, muſt be offered to God, Idolaters ſtoned to death. 8. VVhen inferior iudges differ, the cauſe muſt be decided, by the High Priest in conſiſtorie. VVho is warranted not to erre therin, and al are bound to obey his ſentence. 14. The dutie alſo of a king ( whom in future time God wil condeſcend to geue them ) is deſcribed, with ſpecial charge to receiue the law of God at the Prieſtes handes."
     },
     {
       "chapter": 18,
@@ -2606,7 +2606,7 @@
         },
         {
           "verse": 3,
-          "text": "preparing diligently the way: and thou shalt diuide the whole prouince of thy Land equally into three partes: that he which for murder is a fugitiue, may haue neere at hand, whither to eſcape.",
+          "text": "preparing diligently the way: and thou ſhalt diuide the whole prouince of thy Land equally into three partes: that he which for murder is a fugitiue, may haue neere at hand, whither to eſcape.",
           "notes": [
             {
               "label": "a",
@@ -2725,7 +2725,7 @@
         },
         {
           "verse": 5,
-          "text": "The Captaines alſo through euerie bande in the hearing of the hoſte shal proclaime: what man is there, that hath built a new houſe, and hath not dedicated it? let him goe, and returne into his houſe, leſt perhaps he die in the battel, and an other dedicate it.",
+          "text": "The Captaines alſo through euerie bande in the hearing of the hoſte ſhal proclaime: what man is there, that hath built a new houſe, and hath not dedicated it? let him goe, and returne into his houſe, leſt perhaps he die in the battel, and an other dedicate it.",
           "notes": [
             {
               "label": "d",
@@ -2736,7 +2736,7 @@
         },
         {
           "verse": 6,
-          "text": "What man is there that hath planted a vine-yard, and hath not as yet made it to be common, wherof al men may lawfully eate? let him goe, and returne into his houſe: leſt perhaps he die in the battel, and an other man execute his office."
+          "text": "What man is there that hath planted a vineyard, and hath not as yet made it to be common, wherof al men may lawfully eate? let him goe, and returne into his houſe: leſt perhaps he die in the battel, and an other man execute his office."
         },
         {
           "verse": 7,
@@ -2748,7 +2748,7 @@
         },
         {
           "verse": 9,
-          "text": "And when the Captaines of the hoſt shal hold their peace, and make an end of ſpeaking, euerie man shal prepare their bandes to fight."
+          "text": "And when the Captaines of the hoſt ſhal hold their peace, and make an end of ſpeaking, euerie man shal prepare their bandes to fight."
         },
         {
           "verse": 10,
@@ -2788,7 +2788,7 @@
         },
         {
           "verse": 19,
-          "text": "When thou haſt beſieged a citie a long time, and haſt compaſſed it with munition to winne it, thou shalt not cutte downe the trees, that may be eaten of, neither shalt thou ſpoile the countrie round about with axes: becauſe it is a tree, and not a man, neither can it increaſe the number of warryers againſt thee."
+          "text": "When thou haſt beſieged a citie a long time, and haſt compaſſed it with munition to winne it, thou shalt not cutte downe the trees, that may be eaten of, neither ſhalt thou ſpoile the countrie round about with axes: becauſe it is a tree, and not a man, neither can it increaſe the number of warryers againſt thee."
         },
         {
           "verse": 20,
@@ -2810,7 +2810,7 @@
         },
         {
           "verse": 3,
-          "text": "and which they shal perceiue to be neerer then the reſt, the ancientes of that citie shal take an heifer out of the heard, that hath not drawen yoke, nor ploughed the ground,"
+          "text": "and which they ſhal perceiue to be neerer then the reſt, the ancientes of that citie shal take an heifer out of the heard, that hath not drawen yoke, nor ploughed the ground,"
         },
         {
           "verse": 4,
@@ -2853,11 +2853,11 @@
         },
         {
           "verse": 12,
-          "text": "thou shalt bring her into thy houſe: who shal shaue of her hare, and payre her nailes,"
+          "text": "thou ſhalt bring her into thy houſe: who ſhal shaue of her hare, and payre her nailes,"
         },
         {
           "verse": 13,
-          "text": "and put of the rayment, wherein she was taken: and ſitting in thy houſe, shal mourne her father and mother one moneth: and afterward thou shalt enter vnto her, and shalt ſleepe with her, and she shal be thy wife."
+          "text": "and put of the rayment, wherein she was taken: and ſitting in thy houſe, shal mourne her father and mother one moneth: and afterward thou shalt enter vnto her, and ſhalt ſleepe with her, and ſhe ſhal be thy wife."
         },
         {
           "verse": 14,
@@ -2907,25 +2907,22 @@
           ]
         }
       ],
-      "summary": "How to ſeeke out a ſecrete murtherer. 10. Wemen taken in battel may be maried, and afterwardes can not be ſold nor made bondwemen. 15. The eldeſt ſonne may not be depriued of his birthright for hatred of his mother. 18. A ſtubburne ſonne muſt be ſtoned to death. 22. VVhen one is hanged on a gibbet, he muſt be taken downe the ſame day, and buried.",
-      "summary_continuation": {
-        "text": "depriued of his birthright for hatred of his mother. 18. A ſtubburne ſonne muſt be ſtoned to death. 22. VVhen one is hanged on a gibbet, he muſt be taken downe the ſame day, and buried."
-      }
+      "summary": "How to ſeeke out a ſecrete murtherer. 10. Wemen taken in battel may be maried, and afterwardes can not be ſold nor made bondwemen. 15. The eldeſt ſonne may not be depriued of his birthright for hatred of his mother. 18. A ſtubburne ſonne muſt be ſtoned to death. 22. VVhen one is hanged on a gibbet, he muſt be taken downe the ſame day, and buried."
     },
     {
       "chapter": 22,
       "verses": [
         {
           "verse": 1,
-          "text": "THOV shalt not ſee thy brothers oxe, or ſheepe ſtraying, and paſſe by: but ſhalt bring it backe to thy brother,"
+          "text": "THOV ſhalt not ſee thy brothers oxe, or ſheepe ſtraying, and paſſe by: but ſhalt bring it backe to thy brother,"
         },
         {
           "verse": 2,
-          "text": "although thy brother be not nigh, and thou know him not: thou shalt bring them vnto thy houſe, and they shal be with thee vntil thy brother ſeeke them, and receiue them."
+          "text": "although thy brother be not nigh, and thou know him not: thou shalt bring them vnto thy houſe, and they ſhal be with thee vntil thy brother ſeeke them, and receiue them."
         },
         {
           "verse": 3,
-          "text": "In like manner shalt thou doe with his aſſe, and with his rayment, and with euerie thing of thy brothers, that shal be loſt: if thou finde it, neglect it nor as perteyning to an other."
+          "text": "In like manner ſhalt thou doe with his aſſe, and with his rayment, and with euerie thing of thy brothers, that shal be loſt: if thou finde it, neglect it nor as perteyning to an other."
         },
         {
           "verse": 4,
@@ -2933,7 +2930,7 @@
         },
         {
           "verse": 5,
-          "text": "A woman shal not be clothed with mans apparel, neither shal a man vſe womans apparel: for he is abominable before God that doeth theſe thinges."
+          "text": "A woman ſhal not be clothed with mans apparel, neither ſhal a man vſe womans apparel: for he is abominable before God that doeth theſe thinges."
         },
         {
           "verse": 6,
@@ -2945,7 +2942,7 @@
         },
         {
           "verse": 8,
-          "text": "When thou buildeſt a new houſe, thou shalt make a batlement to the roofe round about: leſt bloud be shed in thy houſe, and thou be guiltie an other ſlipping, and falling headlong.",
+          "text": "When thou buildeſt a new houſe, thou shalt make a batlement to the roofe round about: leſt bloud be ſhed in thy houſe, and thou be guiltie an other ſlipping, and falling headlong.",
           "notes": [
             {
               "label": "a",
@@ -2971,7 +2968,7 @@
         },
         {
           "verse": 11,
-          "text": "Thou shalt not weare a garment that is wouen of wolle and linnen."
+          "text": "Thou ſhalt not weare a garment that is wouen of wolle and linnen."
         },
         {
           "verse": 12,
@@ -3011,7 +3008,7 @@
         },
         {
           "verse": 21,
-          "text": "they shal caſt her forth without the doores of her fathers houſe, and the men of her citie shal ſtone her to death, and she ſhal die: becauſe she hath done wickednes in Iſrael, to fornicate in her fathers houſe: and thou shalt take away the euil out of the middes of thee."
+          "text": "they shal caſt her forth without the doores of her fathers houſe, and the men of her citie shal ſtone her to death, and she ſhal die: becauſe ſhe hath done wickednes in Iſrael, to fornicate in her fathers houſe: and thou shalt take away the euil out of the middes of thee."
         },
         {
           "verse": 22,
@@ -3050,10 +3047,7 @@
           "text": "No man shal take his fathers wife, nor reuele his couering."
         }
       ],
-      "summary": "Pietie towards neighbours. 5. Neither ſexe may vſe the apparel of the other. 6. Crueltie to be auoided euen towardes birdes, 8. batlement about the roofe af a houſe. 9. Things of diuers kindes not to be mixed. 12. cordes in the hemes of a cloke. 13. Trial and punishment of adulterie and of deflowring virgines. 30. the ſonne may not marie his ſtepmother.",
-      "summary_continuation": {
-        "text": "towardes birdes, 8. batlement about the roofe af a houſe. 9. Things of diuers kindes not to be mixed. 12. cordes in the hemes of a cloke. 13. Trial and punishment of adulterie and of deflowring virgines. 30. the ſonne may not marie his ſtepmother."
-      }
+      "summary": "Pietie towardes neighboures. 5. neither ſexe may vſe the apparel of the other. 6. crueltie to be auoided euen towardes birdes, 8. batlement about the roofe af a houſe. 9. Things of diuers kindes not to be mixed. 12. cordes in the hemes of a cloke. 13. Trial and punishment of adulterie and of deflowring virgines. 30. the ſonne may not marie his ſtepmother."
     },
     {
       "chapter": 23,
@@ -3079,7 +3073,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Theſe nations not able to hurt the children of Iſrael, neither by denying ordinarie curteſies, nor by force, nor by hyring Balaam to curſe them, yet inuegling them with carnal ſinnes, ſignified obſtinate peruerſe ſinners, that neuer amending can neuer be rightly receiued into the Church of God.",
+              "text": "Theſe natiōs not able to hurt the children of Iſrael, neither by denying ordinarie curteſies, nor by force, nor by hyring Balaā to curſe them, yet inuegling them with carnal ſinnes, ſignified obſtinate peruerſe ſinners, that neuer amending can neuer be rightly receiued into the Church of God.",
               "kind": "gloss"
             }
           ]
@@ -3150,7 +3144,7 @@
         },
         {
           "verse": 20,
-          "text": "but to the ſtrãger. And to thy brother thou shalt lend, that which he needeth without vſurie: that our Lord thy God may bleſſe thee in al thy worke in the Land, which thou shalt enter to poſſeſſe.",
+          "text": "but to the ſtrāger. And to thy brother thou shalt lend, that which he needeth without vſurie: that our Lord thy God may bleſſe thee in al thy worke in the Land, which thou shalt enter to poſſeſſe.",
           "notes": [
             {
               "label": "c",
@@ -3187,7 +3181,7 @@
           "text": "If thou enter into thy freindes corne, thou shalt breake the eares, and rubbe them in thy hand: but with a ſikcle thou shalt not reape."
         }
       ],
-      "summary": "Eunuches, baſtardes, Moabites, & Ammonites may not enter into the Church. 7. Idumeans, and Ægyptians may be admitted. 9. Obſeruation of ſpiritual and corporal cleannes. 15. other preceptes concerning fugitiues, 17. fornication, 19. Vſurie. 21. Vowes, 24. and eating other mens grapes or corne."
+      "summary": "Eunuches, baſtardes, Moabites, & Ammonites may not enter into the Church. 7. Idumeans, and Ægyptians may be admitted. 9. Obſeruation of ſpiritual and corporal cleannes. 15. other preceptes concerning fugitiues, 17. fornication, 19. vſurie. 21. vowes, 24. and eating other mens grapes or corne."
     },
     {
       "chapter": 24,
@@ -3199,7 +3193,7 @@
         },
         {
           "verse": 2,
-          "text": "And being departed when she shal haue maried an other husband,"
+          "text": "And being departed when she shal haue married an other husband,"
         },
         {
           "verse": 3,
@@ -3238,11 +3232,11 @@
         },
         {
           "verse": 10,
-          "text": "When thou shalt require of thy neighbour any thing, that he oweth thee, thou shalt not enter into his houſe to take away a pledge:"
+          "text": "When thou ſhalt require of thy neighbour any thing, that he oweth thee, thou ſhalt not enter into his houſe to take away a pledge:"
         },
         {
           "verse": 11,
-          "text": "but thou shalt ſtand without, and he shal bring forth to thee that which he hath."
+          "text": "but thou ſhalt ſtand without, and he shal bring forth to thee that which he hath."
         },
         {
           "verse": 12,
@@ -3281,7 +3275,7 @@
         },
         {
           "verse": 19,
-          "text": "When thou haſt reaped the corne in thy field, and forgetting haſt left a sheafe, thou shalt not returne to take it away: but thou shalt ſuffer the ſtranger, and the pupil, and the widow to take it away, that our Lord thy God may bleſſe thee in al the worke of thy handes."
+          "text": "When thou haſt reaped the corne in thy field, and forgetting haſt left a ſheafe, thou shalt not returne to take it away: but thou shalt ſuffer the ſtranger, and the pupil, and the widow to take it away, that our Lord thy God may bleſſe thee in al the worke of thy handes."
         },
         {
           "verse": 20,
@@ -3307,7 +3301,7 @@
         },
         {
           "verse": 2,
-          "text": "And if they ſee that the offender be worthie of ſtripes: they shal caſt him downe, & shal cauſe him to be beaten before them. According to the meaſure of the ſinne shal the meaſure alſo of the ſtripes be:"
+          "text": "And if they ſee that the offender be worthie of ſtripes: they ſhal caſt him downe, & shal cauſe him to be beaten before them. According to the meaſure of the ſinne shal the meaſure alſo of the ſtripes be:"
         },
         {
           "verse": 3,
@@ -3326,7 +3320,7 @@
         },
         {
           "verse": 5,
-          "text": "When brethren shal dwel together, & one of them die without children, the wife of the deceaſed ſhal not marie to an other: but his brother shal take her, and rayſe vp the ſeede of his brother:",
+          "text": "When brethren shal dwel together, & one of them die without children, the wife of the deceaſed ſhal not marie to an other: but his brother ſhal take her, and rayſe vp the ſeede of his brother:",
           "has_annotation": true
         },
         {
@@ -3358,7 +3352,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "A laſie familie & vnprofitable to the cõmōwealth. Myſtically, Paſtors and Doctors muſt beget ſpiritual children to Ghriſt, not to themſelues; & ſo they are called Chriſtians, not Paulians, whom S. Paul conuerted. And he that is elected by the church to ſpiritual functiō, & neglecteth his dutie, is worthie of reproch and infamie. S. Aug. li. 32. c. 10. cont. Fauſt. Manich.",
+              "text": "A laſie familie & vnprofitable to the cōmōwealth. Myſtically, Paſtors and Doctors muſt beget ſpiritual children to Ghriſt, not to themſelues; & ſo they are called Chriſtians, not Paulians, whom S. Paul conuerted. And he that is elected by the church to ſpiritual functiō, & neglecteth his dutie, is worthie of reproch and infamie. S. Aug. li. 32. c. 10. cont. Fauſt. Manich.",
               "kind": "gloss"
             }
           ]
@@ -3425,7 +3419,7 @@
         },
         {
           "verse": 2,
-          "text": "thou shalt take firſt of al thy fruites, and put them in a maunde, and ſhalt goe to the place, which our Lord thy God shal chooſe, that his name may be inuocated there:"
+          "text": "thou ſhalt take firſt of al thy fruites, and put them in a maunde, and ſhalt goe to the place, which our Lord thy God ſhal chooſe, that his name may be inuocated there:"
         },
         {
           "verse": 3,
@@ -3472,18 +3466,18 @@
           "notes": [
             {
               "label": "1",
-              "text": "The firſt leſſon in Maſſe on Imber Saturday in Lent.",
+              "text": "The firſt leſſō in Maſſe on Imber Saturday in Lent.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 12,
-          "text": "When thou haſt finished the tithe of al thy fruites, in the third yeare of tithes thou shalt geue to the Leuite, and the ſtranger, and the pupil, and the widow, that they may eate within thy gates, and be filled:",
+          "text": "When thou haſt finiſhed the tithe of al thy fruites, in the third yeare of tithes thou shalt geue to the Leuite, and the ſtranger, and the pupil, and the widow, that they may eate within thy gates, and be filled:",
           "notes": [
             {
               "label": "b",
-              "text": "The people payed euerie yeare two tithes: firſt to the Leuites: the ſecond for entertaining trauelers to & from Ieruſalem & euerie third yeare, a third tith for relief of the poore inhabitantes.",
+              "text": "The people payed euerie yeare two tithes: firſt to the Leuites: the ſecond for entertaining trauelers to & from Ieruſalē & euerie third yeare, a third tith for relief of the poore inhabitantes.",
               "kind": "gloss"
             }
           ]
@@ -3524,7 +3518,7 @@
           "text": "and make thee higher then al nations which he created, to his prayſe, and name, and glorie: that thou mayeſt be a holie people of our Lord thy God, as he hath ſpoken."
         }
       ],
-      "summary": "Firſt fruites muſt be offered in ſpecial place aſſigned to Gods ſeruice, profeſſing of gratitude for the land poſseſſed according to Gods promiſe. 12. Likewiſe tithes of the third yeare, 16. With conclusion, that the people promiſe to obſerue al the preceptes of God, and ſo doing he wil protect and proſper them."
+      "summary": "Firſt fruites muſt be offered in ſpecial place aſſigned to Gods ſeruice, profeſſing of gratitude for the land poſseſſed according to Gods promiſe. 12. Likewiſe tithes of the third yeare, 16. with concluſion, that the people promiſe to obſerue al the preceptes of God, and ſo doing he wil protect and proſper them."
     },
     {
       "chapter": 27,
@@ -3535,14 +3529,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "The third part. God's promiſes & threats, for keeping or breaking his commandments.",
+              "text": "The third part. Gods promiſes & threates, for keeping or breaking his commandments.",
               "kind": "head"
             }
           ]
         },
         {
           "verse": 2,
-          "text": "And when you are paſſed ouer Iordan into the Land, which our Lord thy God wil geue thee, thou shalt erect great ſtones, and shalt polish them with plaſter,"
+          "text": "And when you are paſſed ouer Iordan into the Land, which our Lord thy God wil geue thee, thou ſhalt erect great ſtones, and ſhalt polish them with plaſter,"
         },
         {
           "verse": 3,
@@ -3550,7 +3544,7 @@
         },
         {
           "verse": 4,
-          "text": "When therfore you are paſſed Iordan, erect the ſtones which I command you this day in mount Hebal, and thou shalt polish them with plaſter:"
+          "text": "When therfore you are paſſed Iordan, erect the ſtones which I command you this day in mount Hebal, and thou ſhalt polish them with plaſter:"
         },
         {
           "verse": 5,
@@ -3664,7 +3658,7 @@
         },
         {
           "verse": 26,
-          "text": "Gurſed be he that obydeth not in the wordes of this law, and fulfilleth them not in worke. and al the people shal ſay: Amen."
+          "text": "Curſed be he that obydeth not in the wordes of this law, and fulfilleth them not in worke. and al the people shal ſay: Amen."
         }
       ],
       "summary": "Gods commandmentes muſt be written in plaſtred ſtones. An Altar erected, and Sacrifices offered. 12. Obſeruers of the commandments muſt be bleſſed, and tranſgreſſors curſed. 14. With the forme of curſing idolaters, and diuers other enormious ſinners."
@@ -3701,7 +3695,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "The poore being releeued of thy ſuperfluitie shal bleſſe thee.",
+              "text": "The poore beīg releeued of thy ſuperfluitie shal bleſſe thee.",
               "kind": "gloss"
             }
           ]
@@ -3736,7 +3730,7 @@
         },
         {
           "verse": 13,
-          "text": "And our Lord shal make thee the heade, and not thr taile: and thou shalt be alwaies aboue, and not vnder: yet ſo, if thou wilt heare the commandmentes of our Lord thy God which I command thec rhis day, and keepe and doe them,",
+          "text": "And our Lord ſhal make thee the heade, and not thr taile: and thou shalt be alwaies aboue, and not vnder: yet ſo, if thou wilt heare the commandmentes of our Lord thy God which I command thec rhis day, and keepe and doe them,",
           "notes": [
             {
               "label": "c",
@@ -3760,7 +3754,7 @@
           "notes": [
             {
               "label": "e",
-              "text": "Thus moſt commonly ſinners were curſed in the old Teſtament, but ſuch as now ſerue not God rightly, and yet proſper in this world, shal in a moment deſcend into hel. Iob. 21.",
+              "text": "Thus moſt cōmonly ſinners were curſed in the old Teſtament, but ſuch as now ſerue not God rightly, and yet proſper in this world, shal in a moment deſcend into hel. Iob. 21.",
               "kind": "gloss"
             }
           ]
@@ -3879,7 +3873,7 @@
           "notes": [
             {
               "label": "f",
-              "text": "After manie other plagues and punishmentes, at laſt the Iewes refuſing and perſecuting Chriſt, were reiected, and Gentiles called into the Church, and aduanced aboue them. Theod. q. 34. in Deut.",
+              "text": "After manie other plagues and punishments, at laſt the Iewes refuſing and perſecutīg Chriſt, were reiected, and Gentiles called into the Church, and aduanced aboue them. Theod. q. 34. in Deut.",
               "kind": "gloss"
             }
           ]
@@ -4089,7 +4083,7 @@
         },
         {
           "verse": 20,
-          "text": "and our Lord forgeue him not: but then his furie moſt ſpecially fume, and his zeale againſt that man, and al the curſes ſitte vpon him, that be written in this volume: and our Lord abolish his name vnder heauen,"
+          "text": "and our Lord forgeue him not: but then his furie moſt ſpecially fume, and his zeale againſt that man, and al the curſes ſitte vpon him, that be written in this volume: and our Lord aboliſh his name vnder heauen,"
         },
         {
           "verse": 21,
@@ -4109,7 +4103,7 @@
         },
         {
           "verse": 25,
-          "text": "And they shal anſwer: Becauſe they forſooke the couenant of the Lord, which he made with their fathers, when he brought them out of the Land of Ægypt:"
+          "text": "And they ſhal anſwer: Becauſe they forſooke the couenant of the Lord, which he made with their fathers, when he brought them out of the Land of Ægypt:"
         },
         {
           "verse": 26,
@@ -4129,7 +4123,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "Secrete thinges are knowne to God, manifeſt thinges to men Theod. q. 38. in Deut.",
+              "text": "Secrete thinges are knowne to God, manifeſt thīges to men Theod. q. 38. in Deut.",
               "kind": "gloss"
             }
           ]
@@ -4146,7 +4140,7 @@
         },
         {
           "verse": 2,
-          "text": "and shalt returne to him, and obey his commandmentes, as I this day command thee, with thy children, in al thy hart, and in al thy ſoule:"
+          "text": "and ſhalt returne to him, and obey his commandmentes, as I this day command thee, with thy children, in al thy hart, and in al thy ſoule:"
         },
         {
           "verse": 3,
@@ -4158,7 +4152,7 @@
         },
         {
           "verse": 5,
-          "text": "and wil take thee to him, and bring thee into the Land, which thy fathers poſſeſſed, and thou shalt obteyne it: and bleſſing thee, wil make thee to be of a greater number,",
+          "text": "and wil take thee to him, and bring thee into the Land, which thy fathers poſſeſſed, and thou shalt obteyne it: and bleſſing thee, wil make thee to be of a greater number, then were thy fathers.",
           "notes": [
             {
               "label": "a",
@@ -4169,7 +4163,7 @@
         },
         {
           "verse": 6,
-          "text": "then were thy fathers. Our Lord thy God wil circumciſe thy hart, and the hart of thy ſeede: that thou mayeſt loue oure Lord thy God in al thy hart, and in al thy ſoule, that thou mayeſt liue.",
+          "text": "Our Lord thy God wil circumciſe thy hart, and the hart of thy ſeede: that thou mayeſt loue oure Lord thy God in al thy hart, and in al thy ſoule, that thou mayeſt liue.",
           "has_annotation": true
         },
         {
@@ -4178,11 +4172,11 @@
         },
         {
           "verse": 8,
-          "text": "But thou shalt returne, and heare the voice of our Lord thy God, and shalt doe al the commandmentes which I command thee this day:"
+          "text": "But thou ſhalt returne, and heare the voice of our Lord thy God, and shalt doe al the commandmentes which I command thee this day:"
         },
         {
           "verse": 9,
-          "text": "and our Lord wil make thee abound in al the workes of thy handes, in the iſſue of thy wombe, and in the fruite of thy cattel, in the fertilitie of thy ground, and in the plentie of al thinges. For our Lord wil returne to reioyſe vpon thee in al riches, as he reioyced in thy fathers:"
+          "text": "and our Lord wil make thee abound in al the workes of thy handes, in the iſſue of thy wombe, and in the fruite of thy cattel, in the fertilitie of thy ground, and in the plentie of al thinges. For our Lord wil returne to reioyſe vpon thee in al riches, as he reioyſed in thy fathers:"
         },
         {
           "verse": 10,
@@ -4212,7 +4206,7 @@
         },
         {
           "verse": 16,
-          "text": "that thou mayeſt loue our Lord thy God, and walke in his waies, and keepe his commandmentes and ceremonies and iudgementes: and thou mayeſt liue, and he multiplie thee, and bleſſe thee in the Land, which thou shalt enter to poſſeſſe."
+          "text": "that thou mayeſt loue our Lord thy God, and walke in his waies, and keepe his commandmentes and ceremonies and iudgementes: and thou mayeſt liue, and he multiplie thee, and bleſſe thee in the Land, which thou ſhalt enter to poſſeſſe."
         },
         {
           "verse": 17,
@@ -4220,7 +4214,7 @@
         },
         {
           "verse": 18,
-          "text": "I foretel thee this day that thou shalt perish, and abide a litle time in the Land, which paſſing ouer Iordan, thou shalt enter to poſſeſſe."
+          "text": "I foretel thee this day that thou ſhalt perish, and abide a litle time in the Land, which paſſing ouer Iordan, thou shalt enter to poſſeſſe."
         },
         {
           "verse": 19,
@@ -4239,7 +4233,7 @@
           "text": "and mayeſt loue our Lord thy God, and obey his voice, and cleaue to him (for he is thy life, and the length of thy daies) that thou mayeſt liue in the Land, for the which our Lord ſware to thy fathers, Abraham, Iſaac, and Iacob, that he would geue it them."
         }
       ],
-      "summary": "If the children of Iſrael, offending and falling into the forſaide curſes shal repent, God wil restore them to his bleſſings againe. 11. leauing it in their powre to ſerue him if they wil, 17. and therfore warneth them that the impenitent shal aſſuredly perish, becauſe hauing life and death, bleſſing and curſing propoſed, they chooſe the worſe."
+      "summary": "If the children of Iſrael, offending and falling into the forſaide curſes shal repent, God wil reſtore them to his bleſſings againe. 11. leauing it in their powre to ſerue him if they wil, 17. and therfore warneth them that the impenitent shal aſſuredly perish, becauſe hauing life and death, bleſſing and curſing propoſed, they chooſe the worſe."
     },
     {
       "chapter": 31,
@@ -4250,26 +4244,26 @@
         },
         {
           "verse": 2,
-          "text": "and ſaid to them: I am this day a hundred and twentie yeares old, I can not goe out and come in any longer, eſpecially wheras our Lord alſo hath ſaid to me: Thou shalt not paſſe ouer this Iordan.",
+          "text": "and ſaid to them: I am this day a hundred and twentie yeares old, I can not goe out and come in any longer, eſpecially wheras our Lord alſo hath ſaid to me: Thou ſhalt not paſſe ouer this Iordan.",
           "notes": [
             {
               "label": "a",
-              "text": "He meaneth that he can not exerciſe the office of a captaine general, and bring the people into the promiſed land.",
+              "text": "He meaneth that he cā not exerciſe the office of a captaine general, and bring the people into the promiſed land.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 3,
-          "text": "Our Lord therfore thy God wil paſſe ouer before thee: he wil deſtroy al theſe nations in thy ſight, and thou shalt poſſeſſe them: and this Ioſue shal paſſe ouer before thee, as our Lord hath ſpoken."
+          "text": "Our Lord therfore thy God wil paſſe ouer before thee: he wil deſtroy al theſe nations in thy ſight, and thou ſhalt poſſeſſe them: and this Ioſue ſhal paſſe ouer before thee, as our Lord hath ſpoken."
         },
         {
           "verse": 4,
-          "text": "And our Lord shal doe to them as he did to Sehon and Og the kinges of the Ammorheites, and to their land, and ſhal deſtroy them."
+          "text": "And our Lord ſhal doe to them as he did to Sehon and Og the kinges of the Ammorheites, and to their land, and ſhal deſtroy them."
         },
         {
           "verse": 5,
-          "text": "Therfore when our Lord shal haue deliuered theſe alſo to you, you shal doe in like manner to them as I haue commanded you."
+          "text": "Therfore when our Lord ſhal haue deliuered theſe alſo to you, you shal doe in like manner to them as I haue commanded you."
         },
         {
           "verse": 6,
@@ -4277,7 +4271,7 @@
         },
         {
           "verse": 7,
-          "text": "And Moyſes called Ioſue, and ſaid to him before al Iſrael: Take courage, and be ſtrong: for thou shalt bring in this people into the Land, which our Lord ſware that he would geue to their fathers, and thou shalt diuide it by lotte."
+          "text": "And Moyſes called Ioſue, and ſaid to him before al Iſrael: Take courage, and be ſtrong: for thou ſhalt bring in this people into the Land, which our Lord ſware that he would geue to their fathers, and thou ſhalt diuide it by lotte."
         },
         {
           "verse": 8,
@@ -4293,11 +4287,11 @@
         },
         {
           "verse": 11,
-          "text": "when al come together out of Iſrael, to appeare in the ſight of our Lord thy God in the place, which our Lord shal chooſe, thou shalt read the wordes of this law before al Iſrael, they hearing,"
+          "text": "when al come together out of Iſrael, to appeare in the ſight of our Lord thy God in the place, which our Lord ſhal chooſe, thou shalt read the wordes of this law before al Iſrael, they hearing,"
         },
         {
           "verse": 12,
-          "text": "and the people being aſſembled together, as wel men as women, children, and ſtrangers, that are within thy gates: that hearing they may learne, and feare our Lord your God, and keepe, and fulfil al the wordes of this law."
+          "text": "and the people being aſſembled together, as wel men as wemen, children, and ſtrangers, that are within thy gates: that hearing they may learne, and feare our Lord your God, and keepe, and fulfil al the wordes of this law."
         },
         {
           "verse": 13,
@@ -4313,7 +4307,7 @@
         },
         {
           "verse": 16,
-          "text": "And our Lord ſaid to Moyſes: Behold thou shalt ſleepe with thy fathers, and this people ryſing vp wil fornicate after ſtrange goddes in the Land, to the which it entreth to dwel therein: there wil they forſake me, and wil make the couenant, which I haue made with them, of none effect."
+          "text": "And our Lord ſaid to Moyſes: Behold thou ſhalt ſleepe with thy fathers, and this people ryſing vp wil fornicate after ſtrange goddes in the Land, to the which it entreth to dwel therein: there wil they forſake me, and wil make the couenant, which I haue made with them, of none effect."
         },
         {
           "verse": 17,
@@ -4334,7 +4328,7 @@
             },
             {
               "label": "c",
-              "text": "And ſo by this Canticle they are conuinced that they were abundantly forwarned, not to breake couenant with God.",
+              "text": "And ſo by this Canticle they are conuinced that they were abundantly forwarned, not to breake couenāt with God.",
               "kind": "gloss"
             }
           ]
@@ -4354,7 +4348,7 @@
             {
               "label": "1",
               "text": "The eleuenth prophecie in the office before Maſſe on Eaſter eue. And the third on withſuneue.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ]
         },
@@ -4384,18 +4378,18 @@
         },
         {
           "verse": 29,
-          "text": "For I know that after my death you wil doe wickedly, and wil decline quickly from the way, that I haue commanded you: and euils shal come vpon you in the later times, when you shal doe euil in the ſight of our Lord, to prouoke him by the workes of your handes."
+          "text": "For I know that after my death you wil doe wickedly, and wil decline quickly from the way, that I haue commanded you: and euils ſhal come vpon you in the later times, when you ſhal doe euil in the ſight of our Lord, to prouoke him by the workes of your handes."
         },
         {
           "verse": 30,
-          "text": "Moyſes therfore ſpake, in the hearing of the whole aſſemblie of Iſrael, the wordes of this ſong, and finished it euen to the end."
+          "text": "Moyſes therfore ſpake, in the hearing of the whole aſſemblie of Iſrael, the wordes of this ſong, and finiſhed it euen to the end."
         }
       ],
       "summary": "Moyſes ſubſtituteth Ioſue his ſucceſſour in temporal gouernment. 9. deliuereth the law to the Prieſtes. 16. God fortelleth that the people wil often forſake him, and that he wil punish them. 19. commandeth Moyſes to write a canticle, (an abrigement of the Law) eaſie to be remembred. 25. and in further teſtimonie againſt them, the Leuites muſt put this booke in the arke of couenant.",
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The fourth part. An exhortation to ſerve God, with prediction of their often ſins & punishments."
+          "text": "The fourth part. An exhortation to ſerue God, with predictiō of their often ſinnes and punishmentes."
         }
       ]
     },
@@ -4415,7 +4409,7 @@
         },
         {
           "verse": 2,
-          "text": "My doctrine grow together as raine, my ſpeach flow as the dew, as it were a shower vpon the herbe, and as it were droppes vpon the graſſe.",
+          "text": "My doctrine grow together as raine, my ſpeach flow as the dew, as it were a ſhower vpon the herbe, and as it were droppes vpon the graſſe.",
           "notes": [
             {
               "label": "b",
@@ -4452,7 +4446,7 @@
         },
         {
           "verse": 6,
-          "text": "Theſe thinges doeſt thou render to our Lord thou foolish and vnwiſe people? Is not he thy father, that hath poſſeſſed thee, and made, and created thee?"
+          "text": "Theſe thinges doeſt thou render to our Lord thou fooliſh and vnwiſe people? Is not he thy father, that hath poſſeſſed thee, and made, and created thee?"
         },
         {
           "verse": 7,
@@ -4534,7 +4528,7 @@
         },
         {
           "verse": 17,
-          "text": "They immolated to diuels and not to God, to goddes, which they knew not: there came new & fresh ones, whom their fathers worshipped not.",
+          "text": "They immolated to diuels and not to God, to goddes, which they knew not: there came new & freſh ones, whom their fathers worshipped not.",
           "notes": [
             {
               "label": "l",
@@ -4565,7 +4559,7 @@
         },
         {
           "verse": 21,
-          "text": "They haue prouoked me in that, which was no God, and haue angred me in their vanities: and I wil prouoke them in that, which is no people, and in a foolish nation wil I anger them.",
+          "text": "They haue prouokedme in that, which was no God, and haue angred me in their vanities: and I wil prouoke them in that, which is no people, and in a foolish nation wil I anger them.",
           "notes": [
             {
               "label": "n",
@@ -4574,7 +4568,7 @@
             },
             {
               "label": "o",
-              "text": "The Iewes reputed moſt Gentiles foolish yet now they are inferior to al.",
+              "text": "The Iewes reputed moſt Gētiles foolish yet now they are inferior to al.",
               "kind": "gloss"
             }
           ]
@@ -4593,7 +4587,7 @@
         },
         {
           "verse": 25,
-          "text": "Without shal the ſword deuoure them, & within fearfulnes, the young man and the virgin together, the ſucking child with the old man."
+          "text": "Without shal the ſword deuoure them, & within fearefulnes, the young man and the virgin together, the ſucking child with the old man."
         },
         {
           "verse": 26,
@@ -4612,7 +4606,7 @@
         },
         {
           "verse": 28,
-          "text": "A nation without counſel is it, and without wiſedome."
+          "text": "A nation without counſelis it, and without wiſedome."
         },
         {
           "verse": 29,
@@ -4635,7 +4629,7 @@
           "notes": [
             {
               "label": "r",
-              "text": "Al infideles confeſſe more Maieſty in the true God and in his Religion, then in their owne.",
+              "text": "Al infideles confeſſe more Maieſty in the true God and in his Religiō, then in their owne.",
               "kind": "gloss"
             }
           ]
@@ -4696,7 +4690,7 @@
         },
         {
           "verse": 42,
-          "text": "I wil embrew my arrowes with bloud, and my ſword shal deuoure flesh, of the bloud of the ſlaine and of captiuitie, of the bare head of the enemies.",
+          "text": "I wil embrew my arrowes with bloud, and my ſword ſhal deuoure flesh, of the bloud of the ſlaine and of captiuitie, of the bare head of the enemies.",
           "notes": [
             {
               "label": "u",
@@ -4747,11 +4741,11 @@
           "text": "Ouer againſt shalt thou ſee the Land, and shalt not enter into it, which I wil geue to the children of Iſrael."
         }
       ],
-      "summary": "A Canticle of the Law, wherein the people are exhorted to ſerue God, for his perfect goodnes, for his ſingular benefites, for their former ingratitude, and for his mercie ſtil mixed with his punishmentes. 44. Al which being earneſtly commended to them to remember and teach their children, 48. Moyſes is commanded to goe into a mountaine, whence he shal ſee the promiſed land, but not enter into it.",
+      "summary": "A Canticle of the Law, wherin the people are exhorted to ſerue God, for his perfect goodnes, for his ſingular benefites, for their former ingratitude, and for his mercie ſtil mixed with his punishmentes. 44. Al which being earneſtly commended to them to remember and teach their children, 48. Moyſes is commanded to goe into a mountaine, whence he shal ſee the promiſed land, but not enter into it.",
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The Canticle at Lauds on Saturday."
+          "text": "The canticle at Laudes on Saturday."
         }
       ]
     },
@@ -4771,7 +4765,7 @@
         },
         {
           "verse": 2,
-          "text": "And he ſaid: Our Lord came from Sinai, and from Seir he is riſen to vs: he hath appeared from mount Pharan, and with him thousādes of Sainctes. In his right hand a fyrie law.",
+          "text": "And he ſaid: Our Lord came from Sinai, and from Seir is he riſen to vs: he hath appeared from mount Pharan, and with him thousādes of Sainctes. In his right hand a fyrie law.",
           "has_annotation": true
         },
         {
@@ -4873,11 +4867,11 @@
         },
         {
           "verse": 22,
-          "text": "To Dan alſo he ſaid: Dan a lions whelpe, he shal flow largely from Baſan."
+          "text": "To Dan alſo he ſaid: Dan a lions whelpe, he ſhal flow largely from Baſan."
         },
         {
           "verse": 23,
-          "text": "And to Nephthali he ſaid: Nephthali shal enioy abundance, and shal be ful of the bleſſinges of our Lord: the ſea and the ſouth he shal poſſeſſe."
+          "text": "And to Nephthali he ſaid: Nephthali shal enioy abundance, and ſhal be ful of the bleſſinges of our Lord: the ſea and the ſouth he shal poſſeſſe."
         },
         {
           "verse": 24,
@@ -4885,7 +4879,7 @@
         },
         {
           "verse": 25,
-          "text": "His shoe yron and braſſe. As the daies of thy youth, ſo alſo thy old age."
+          "text": "His ſhoe yron and braſſe. As the daies of thy youth, ſo alſo thy old age."
         },
         {
           "verse": 26,
@@ -4901,14 +4895,14 @@
           "notes": [
             {
               "label": "e",
-              "text": "The ſinne of Zambri a prince of Simeons tribe, in freſh memorie (Nu. 25.) ſemeth to be the cauſe, why this tribe is not partilarly bleſſed, but only in general with al Iſrael.",
+              "text": "The ſinne of Zābri a prince of Simeons tribe, in freſh memorie (Nu. 25.) ſemeth to be the cauſe, why this tribe is not partilarly bleſſed, but only in general with al Iſrael.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 29,
-          "text": "Bleſſed art thou Iſrael: who is like to thee o people, that art ſaued in our Lord? the shield of thy helpe, and the ſword of thy glorie: thy enemies shal denie thee, and thou shalt treade their neckes."
+          "text": "Bleſſed art thou Iſrael: who is like to thee o people, that art ſaued in our Lord? the ſhield of thy helpe, and the ſword of thy glorie: thy enemies shal denie thee, and thou shalt treade their neckes."
         }
       ],
       "summary": "Moyſes bleſſing the tribes of Iſrael (Simeon omitted) prophecyeth particularly of euerie one. 26. Againe exhorteth them, that as God hath choſen them his peculiar people, ſo they loue and honour him their onlie God."

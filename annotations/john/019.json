@@ -4,11 +4,11 @@
     {
       "verse": 17,
       "title": "His own cross.",
-      "text": "This cross, for that it was the instrument of our redemption, and as it were the altar of the supreme sacrifice, highly sanctified by the touching, bearing, and oblation of the sacred body and blood of our Lord, is truly called the <sc>Holy Cross</sc>: <mn>◦</mn> and hath been endued with virtue of miracles, both the whole and every little piece thereof. For the which causes, and specially for the most need memorial of Christ's Passion, it hath been visited in Pilgrimages, honoured by festival days and otherwise, reserved & reverenced of the ancient fathers, with all devotion: as contrariwise it hath been abused of Pagans, Apostatæs, and Heretics, seeking in vain to deface and destroy it. See S. Cyril <i>li. 6 cont. Julian.</i> S. Hierom <i>ep. 17. S. Paulinus ep. 11. Ruffinus li. 1. c. 7. & 8. Evagr. histo. li. 4 c. 25.</i> S. Leo <i>ep. 72. and Ser. 8 de Passione. Paulus Diac. li. 18.</i>",
+      "text": "This cross, for that it was the instrument of our redemption, and as it were the altar of the supreme sacrifice, highly sanctified by the touching, bearing, and oblation of the sacred body and blood of our Lord, is truly called the <sc>HOLY CROSS</sc>: <mn>◦</mn> and hath been endued with virtue of miracles, both the whole and every little piece thereof. For the which causes, and specially for the most near memorial of Christ's Passion, it hath been visited in Pilgrimages, honoured by festival days and otherwise, reserved and reverenced of the ancient fathers, with all devotion: as contrariwise it hath been abused of Pagans, Apostatæs, and Heretics, seeking in vain to deface and destroy it. See S. Cyril <i>li.</i> 6 <i>cont. Julian.</i> S. Hierom <i>ep.</i> 17. <i>S. Paulinus ep.</i> 11. <i>Ruffinus li.</i> 1. <i>c.</i> 7. <i>and</i> 8. <i>Evagr. histo. li.</i> 4 <i>c.</i> 25. S. Leo <i>ep.</i> 72. <i>and Ser.</i> 8 <i>de Passione. Paulus Diac. li.</i> 18.",
       "notes": [
         {
           "marker": "◦",
-          "text": "The HOLY CROSS."
+          "text": "The <sc>HOLY CROSS</sc>."
         }
       ]
     },
@@ -19,7 +19,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "By this you see why in Catholic Churches MARY and John stand by the Rood."
+          "text": "By this you see why in Catholic Churches <sc>MARY</sc> and John stand by the Rood."
         }
       ]
     },
@@ -30,7 +30,7 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>li. 2. adv. Iovinian.</i>"
+          "text": "<i>li.</i> 2. <i>adv. Iovinian.</i>"
         }
       ]
     },
@@ -45,23 +45,23 @@
         },
         {
           "marker": 2,
-          "text": "<i>Exo. 18. Num. 30.</i>"
+          "text": "<i>Exo.</i> 18. <i>Num.</i> 30."
         },
         {
           "marker": 3,
-          "text": "<i>Tract. 9. in Ioan.</i>"
+          "text": "<i>Tract.</i> 9. <i>in Ioan.</i>"
         },
         {
           "marker": 4,
-          "text": "<i>Hom. 84. in Ioan.</i>"
+          "text": "<i>Hom.</i> 84. <i>in Ioan.</i>"
         },
         {
           "marker": 5,
-          "text": "The CHURCH builded of Christ's side, as Eve of Adams."
+          "text": "The <sc>CHURCH</sc> builded of Christs side, as Eve of Adams."
         },
         {
           "marker": 6,
-          "text": "<i>Gen. 2, 21.</i>"
+          "text": "<i>Gen.</i> 2, 21."
         }
       ]
     }

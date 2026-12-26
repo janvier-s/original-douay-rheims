@@ -8,7 +8,7 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>li. 2. Antiq.</i>"
+          "text": "<i>li.</i> 2. <i>Antiq.</i>"
         },
         {
           "marker": 2,
@@ -16,7 +16,7 @@
         },
         {
           "marker": 3,
-          "text": "<i>li. 16. c. 19. de civit.</i>"
+          "text": "<i>li.</i> 16. <i>c.</i> 19. <i>de civit.</i>"
         },
         {
           "marker": "◦",
@@ -27,7 +27,7 @@
     {
       "verse": 12,
       "title": "He struck the Ægyptian.",
-      "text": "Moyses not of carnal love towards his brethren, nor of private passion, but by divine inspiration killed the Ægyptian <mn>[1]</mn>, as S. Augustine proveth (li. qq. in Exod. q. 2.) by the testimony of S. Steven saying: Moyses <i>thought his brethren had understood, that God by his hand would save them</i> <mn>[2]</mn>. Whereby appeareth that Moyses himself knew it was God's pleasure he should kill that Ægyptian invading an Hebrew. Yet others may not imitate such particular examples. <i>Catech. Rom. p. 3. c. 6. q. 5.</i>",
+      "text": "Moyses not of carnal love towards his brethren, nor of private passion, but by divine inspiration killed the Ægyptian <mn>[1]</mn>, as S. Augustine proveth (li. qq. in Exod. q. 2.) by the testimony of S. Steven saying: Moyses <i>thought his brethren had understood, that God by his hand would save them</i> <mn>[2]</mn>. Whereby appeareth that Moyses himself knew it was God's pleasure he should kill that Ægyptian invading an Hebrew. Yet others may not imitate such particular examples. <i>Catech. Rom. p.</i> 3. <i>c.</i> 6. <i>q.</i> 5.",
       "notes": [
         {
           "marker": 1,
@@ -35,7 +35,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Act. 7.</i>"
+          "text": "<i>Act.</i> 7."
         }
       ]
     }

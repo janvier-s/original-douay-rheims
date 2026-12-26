@@ -2,36 +2,10 @@
   "chapter": 15,
   "annotations": [
     {
-      "verse": 2,
-      "part": 1,
-      "title": "Every branch in me.",
-      "text": "By this it appeareth that Christ hath some branches in his body mystical that be fruitless: therefore ill livers also may be members of Christ and the Church, though none can be saved but fruitful branches.",
-      "notes": []
-    },
-    {
-      "verse": 2,
-      "part": 2,
-      "title": "More fruit.",
-      "text": "This proveth that a just man may continually increase in justice & sanctification so long as he liveth.",
-      "notes": []
-    },
-    {
       "verse": 4,
       "part": 1,
-      "title": "Unless it abide.",
-      "text": "<mn>◦</mn> Whosoever by Heresy or Schism or for any other cause is cut of or separated from the Church, he can do no meritorious work to Salvation.",
-      "notes": [
-        {
-          "marker": "◦",
-          "text": "No salvation out of the Church."
-        }
-      ]
-    },
-    {
-      "verse": 4,
-      "part": 2,
       "title": "Unless you abide.",
-      "text": "<mn>◦</mn> These conditional speeches, <i>if you remain in the vine, if you keep my commandments</i>, and such like, give us to wit that we be not sure to persist or persevere, nor to be saved, but under conditions to be fulfilled by us. <i>Aug. de corrept. & gra. c. 13.</i>",
+      "text": "<mn>◦</mn> These conditional speeches, <i>if you remain in the vine, if you keep my commandments</i>, and such like, give us to wit that we be not sure to persist or persevere, nor to be saved, but under conditions to be fulfilled by us. <i>Aug. de corrept. and gra. c.</i> 13.",
       "notes": [
         {
           "marker": "◦",
@@ -40,13 +14,20 @@
       ]
     },
     {
+      "verse": 4,
+      "part": 2,
+      "title": "Unless it abide.",
+      "text": "Whosoever by Heresy or Schism or for any other cause is cut of or separated from the Church, he can do no meritorious work to Salvation.",
+      "notes": []
+    },
+    {
       "verse": 10,
       "title": "Keep my precepts.",
       "text": "<mn>◦</mn> This careful and often admonition of keeping his commandments, proveth that a Christian man's life is not only or principally in faith, but in good works.",
       "notes": [
         {
           "marker": "◦",
-          "text": "Only faith sufficeth not to salvation."
+          "text": "Not only faith."
         }
       ]
     },

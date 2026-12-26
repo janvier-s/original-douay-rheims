@@ -11,7 +11,7 @@
       "verse": 2,
       "part": 1,
       "title": "Star.",
-      "text": "Christ's Nativity depended not upon this star, as the Priscillianists falsely surmised: but the star upon his Nativity, for the service whereof it was created. <i>Grego. Ho. 10.</i>",
+      "text": "Christ's Nativity depended not upon this star, as the Priscillianists falsely surmised: but the star upon his Nativity, for the service whereof it was created. <i>Grego. Ho.</i> 10.",
       "notes": []
     },
     {
@@ -36,7 +36,7 @@
       "verse": 11,
       "part": 1,
       "title": "Adored him",
-      "text": "<mn>◦</mn> This body <i>(saith S. Chrysostom.)</i> the Sages adored in the crib. Let us at the least imitate them: thou seest him not now in the crib, but on the altar: not a woman holding him, but the Priest present, and the Holy Ghost poured out aboundantly upon the sacrifice. <i>Ho. 24. in 1. Cor. Ho. 7. in Mt. Ho. de sancto Philogonio.</i>",
+      "text": "<mn>◦</mn> This body <i>(saith S. Chrysostom.)</i> the Sages adored in the crib. Let us at the least imitate them: thou seest him not now in the crib, but on the altar: not a woman holding him, but the Priest present, and the Holy Ghost poured out aboundantly upon the sacrifice. <i>Ho.</i> 24. <i>in</i> 1. <i>Cor. Ho.</i> 7. <i>in Mt. Ho. de sancto Philogonio.</i>",
       "notes": [
         {
           "marker": "◦",
@@ -52,15 +52,16 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Psal. 71.</i>"
+          "text": "<i>Psal.</i> 71."
         },
         {
           "marker": 2,
-          "text": "<i>Esa. 60.</i>"
+          "text": "<i>Esa.</i> 60."
         },
         {
           "marker": 3,
-          "text": "<i>Chrys. homil. 27. in Mat. ho. 1. Theophyl. Cic. de Divinat.</i>"
+          "text": "<i>Chrys. homil.</i> 27. <i>in Mat. ho.</i> 1. <i>Theophyl. Cic. de Divinat.</i>",
+          "star": true
         },
         {
           "marker": 4,
@@ -68,19 +69,22 @@
         },
         {
           "marker": 5,
-          "text": "<i>Plin. li. 20.</i>"
+          "text": "<i>Plin. li.</i> 20.",
+          "star": true
         },
         {
           "marker": 6,
-          "text": "<i>Esther 1, 13, 14.</i>"
+          "text": "<i>Esther</i> 1, 13, 14.",
+          "star": true
         },
         {
           "marker": 7,
-          "text": "<i>Tob. 2.</i>"
+          "text": "<i>Tob.</i> 2.",
+          "star": true
         },
         {
           "marker": 8,
-          "text": "<i>Amb. 1. Off. c. 12.</i>"
+          "text": "<i>Amb.</i> 1. <i>Off. c.</i> 12."
         }
       ]
     },
@@ -88,7 +92,7 @@
       "verse": 11,
       "part": 3,
       "title": "Gifts.",
-      "text": "These sages were three, and their gifts three, and each one offered every of the three, to express our faith of the Trinity. The Gold, to signify that he was a King: the frankincense, that he was God: the myrrh, that he was to be buried as man. <i>Aug. ser. 1. de. Epiph.</i>",
+      "text": "These sages were three, and their gifts three, and each one offered every of the three, to express our faith of the Trinity. The Gold, to signify that he was a King: the frankincense, that he was God: the myrrh, that he was to be buried as man. <i>Aug. ser.</i> 1. <i>de. Epiph.</i>",
       "notes": []
     },
     {
@@ -100,7 +104,7 @@
     {
       "verse": 16,
       "title": "Murdered.",
-      "text": "By this example we learn how great credit we owe to the Church in Canonizing Saints <mn>◦</mn>, and celebrating their holy-days: by whose only warrant, without any word of Scripture, these holy Innocents have been honoured for Martyrs, and their holy day kept ever since the Apostles' time, although they died not voluntarily, nor all perhaps circumcised, and some the children of Pagans. <i>Aug. ep. 28. Orig. ho. 3. in diversos.</i>",
+      "text": "By this example we learn how great credit we owe to the Church in Canonizing Saints <mn>◦</mn>, and celebrating their holy-days: by whose only warrant, without any word of Scripture, these holy Innocents have been honoured for Martyrs, and their holy day kept ever since the Apostles' time, although they died not voluntarily, nor all perhaps circumcised, and some the children of Pagans. <i>Aug. ep.</i> 28. <i>Orig. ho.</i> 3. <i>in diversos.</i>",
       "notes": [
         {
           "marker": "◦",

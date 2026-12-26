@@ -12,7 +12,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>1 Cor. 9, 5. 12.</i>"
+          "text": "1 <i>Cor.</i> 9, 5. 12."
         }
       ]
     },
@@ -27,11 +27,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>Hiero. cont. Helvid. c. 9.</i>"
+          "text": "<i>Hiero. cont. Helvid. c.</i> 9."
         },
         {
           "marker": 3,
-          "text": "<i>Ibidem c. 8.</i>"
+          "text": "<i>Ibidem c.</i> 8."
         }
       ]
     },

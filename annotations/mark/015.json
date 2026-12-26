@@ -3,7 +3,7 @@
   "annotations": [
     {
       "verse": 11,
-      "title": "Chief Priest.",
+      "title": "Chief Priests.",
       "text": "<mn>[1]</mn> Heretics abuse the ignorant people with these naughty Priests of the old Testament, to make that name odious, and to discredit the Priests of Christ in the new Testament. But for these Priests, thou mayst not marvel that they are so busy against Christ, <mn>[2]</mn> partly because they were such as were intruded by the secular power of the Roman Emperor, and from year to year by bribery and friendship, not by succession according to the Law of Moyses: partly because the time was now come when the old Priesthood of Aaron should cease, and the new begin according to the order of Melchisedec: and for these causes God suffered their former privileges of wisdom and judgement and discretion to decay in these later usurpers, and that according to the Prophet saying, <mn>[3]</mn> <i>The Law shall perish from the Priest and counsel from the Ancients</i>. <mn>[4]</mn> But the Priesthood of the new Testament is to continue unto the end of the world, and hath (as being the principal part of the Church) the assistance of the Holy Ghost for ever promised, to teach it all truth <mn>[5]</mn>: and for Peter the chief Priest thereof under Christ, our Saviour prayed, That his faith should not fail: and to the rest he said, <i>He that heareth you, heareth me.</i>",
       "notes": [
         {
@@ -12,11 +12,12 @@
         },
         {
           "marker": 2,
-          "text": "<i>Euseb. Ec. Hist. li. 1. c. 6. ex Iosepho.</i>"
+          "text": "<i>Euseb. Ec. Hist. li.</i> 1. <i>c.</i> 6. <i>ex Iosepho.</i>",
+          "star": true
         },
         {
           "marker": 3,
-          "text": "<i>Ezech. 7, 26.</i>"
+          "text": "<i>Ezech.</i> 7, 26."
         },
         {
           "marker": 4,
@@ -24,7 +25,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>Io. 16, 13. Luc. 22 and 10.</i>"
+          "text": "<i>Io.</i> 16, 13. <i>Luc.</i> 22 <i>and</i> 10."
         }
       ]
     },

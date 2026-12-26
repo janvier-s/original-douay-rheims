@@ -25,14 +25,15 @@
           "notes": [
             {
               "label": "1",
-              "text": "<i>pleasure. χαρὰν, χαριν.</i>",
-              "kind": "word"
+              "text": "<i>pleasure:</i> χαρὰν, χάριν",
+              "kind": "word",
+              "unmarked": true
             }
           ]
         },
         {
           "verse": 5,
-          "text": "My dearest, thou doest faithfully whatsoever thou workest on the brethren, <na>[1]</na> & that upon strangers.",
+          "text": "My dearest, thou doest faithfully whatsoever thou workest on the brethren, <na>[1]</na> and that upon strangers.",
           "notes": [
             {
               "label": "1",
@@ -59,7 +60,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "b It seemeth (saith S. Bede) he was an Arch-heretic or proud Sect-master.",
+              "text": "It seemeth (saith S. Bede) he was an Arch-heretic or proud Sect-master.",
               "kind": "gloss"
             }
           ]
@@ -75,7 +76,7 @@
             },
             {
               "label": "2",
-              "text": "<i>c commonebo. ὑπομνήσω</i>",
+              "text": "<i>commonebo. ὑπομνήσω</i>",
               "kind": "gloss"
             }
           ]

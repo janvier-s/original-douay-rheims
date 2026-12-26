@@ -12,11 +12,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>Mt. 13.</i>"
+          "text": "<i>Mt.</i> 13."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 28.</i>"
+          "text": "<i>Act.</i> 28."
         }
       ]
     },
@@ -27,14 +27,15 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>1. Cor. 3.</i>"
+          "text": "1. <i>Cor.</i> 3.",
+          "star": true
         }
       ]
     },
     {
       "verse": 31,
       "title": "Mustard seed.",
-      "text": "<mn>◦</mn> If the Church and Truth had more and more decayed and been obscured after the Apostles' time unto ours, as the Heretics hold: then had it been great in the beginning, and small afterward: where this Parable saith contrary, that it was a mustard seed first, and afterward a great tree. <i>vide Chrys. to. 5. contra Gentiles in vita S. Babylæ Mart.</i>",
+      "text": "<mn>◦</mn> If the Church and Truth had more and more decayed and been obscured after the Apostles' time unto ours, as the Heretics hold: then had it been great in the beginning, and small afterward: where this Parable saith contrary, that it was a mustard seed first, and afterward a great tree. <i>vide Chrys. to.</i> 5. <i>contra Gentiles in vita S. Babylæ Mart.</i>",
       "notes": [
         {
           "marker": "◦",

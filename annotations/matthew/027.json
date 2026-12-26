@@ -37,7 +37,7 @@
     {
       "verse": 40,
       "title": "If thou be the Son.",
-      "text": "<mn>◦</mn> Marvel not, when thou hearest our Saviour in the B. Sacrament mocked at, or seest him abused of wicked men, that he straight revengeth not such blasphemies: or that he sheweth not himself there visibly and to the senses, when faithless Heretics will say, Let me see him, taste him, &c. for he suffered here the like on the Cross, when he might at his will have come down with as much ease as he rose when he was dead.",
+      "text": "<mn>◦</mn> Marvel not, when thou hearest our Saviour in the B. Sacrament mocked at, or seest him abused of wicked men, that he straight revengeth not such blasphemies: or that he sheweth not himself there visibly and to the senses, when faithless Heretics will say, Let me see him, taste him, etc. for he suffered here the like on the Cross, when he might at his will have come down with as much ease as he rose when he was dead.",
       "notes": [
         {
           "marker": "◦",
@@ -48,15 +48,15 @@
     {
       "verse": 46,
       "title": "Why hast thou forsaken me?",
-      "text": "Beware here of the detestable blasphemy of Calvin and the Calvinists <mn>[1]</mn>, who thinking not the bodily death of Christ sufficient, say, that he was also here so forsaken and abandoned of his Father, that he sustained in soul and conscience the very fears and torments of the damned. Which strange doctrine we find also avouched in an English Catechism set forth by R. H. Anno. 1583. in these words: <i>Quest. By what means hath Christ appeased his Father wrath, and ransomed us? Answer. By suffering death of the Cross, and the torment of Hell in soul, and conscience.</i> Quite contrary to the holy Scriptures, which always attribute our Redemption to Christ's death, and shedding of his most precious blood, as to a most sufficient, & only ransom for all mankind. Ro. 5, 10. Heb. 9, 14. 1. Pet. 1, 19. 1. Io. 1, 7. and in innumerable other places. But Calvin and his Disciples hold this wicked paradox, to take away the Article of Christ's descending into Hell after his death, saying that his descending was nothing else, but that his soul (remaining as yet in his body) suffered the very pains of Hell upon the Cross <mn>[2]</mn>. Whereas indeed his descending was in soul (parting forth of the body) into that place, where the Fathers of the old Testament were detained, expecting his coming to deliver them (and that with triumph, and not in pain) as is proved by the Scriptures, and many ancient Fathers, in the Annotations upon S. Luke. c. 16, 22. Act. 2, 27. 1. Pet. 3, 19. and in other places. And concerning the true sense of these words: <i>Why hast thou forsaken me?</i> as well by conferring them with other holy Scriptures, as by the uniform consent of the ancient Fathers, our Saviour would signify hereby, that his pains (being now so long on the Cross and ready to die) were very great, and therefore according to the infirmity of his human nature, for very anguish (as before in the garden he sweat blood, when he was but toward his Passion) he saith he was forsaken, for two causes. First because it was the will of God not to deliver him, but that he should die. Secondly, because his divine nature did so repress itself for the time, that he felt no comfort thereof at all, but was left to die in extreme pains as a mere man. Yea destitute of such consolation, as his holy Martyrs commonly have in their last agony. See Origin, Tract. 35. in Mat. S. Hilary li. 10. de Trinit. S. Leo ser. 17. de Passione S. Bede and others upon this place.",
+      "text": "Beware here of the detestable blasphemy of Calvin and the Calvinists <mn>[1]</mn>, who thinking not the bodily death of Christ sufficient, say, that he was also here so forsaken and abandoned of his Father, that he sustained in soul and conscience the very fears and torments of the damned. And to take away the Article of his descending into Hell after his death, (which was with triumph and not in pain,) they say that his descending was nothing else, but that his soul suffered the very pains of Hell upon the Cross <mn>[2]</mn>. Whereas indeed by these words out of the Psalm, our Saviour will signify no more but that his pains (being now so long on the Cross and ready to die) were very great, and therefore according to the infirmity of his human nature, for very anguish (as before in the garden when he was but toward his Passion) he saith he was forsaken, for two causes. First because it was the will of God not to deliver him, but that he should die. Secondly, because his divine nature did so repress itself for the time, that he felt no comfort thereof at all, but was left to die in extreme pains as a mere man. ",
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Catechis. Calv. & Instit. li. 2. 16. 5. 10.</i>"
+          "text": "<i>Catechis. Calv. and Instit. li.</i> 2. 16."
         },
         {
           "marker": 2,
-          "text": "Detestable blasphemy of Calvin. And other Ministers of his school."
+          "text": "Calvin's blasphemy."
         }
       ]
     },
@@ -71,11 +71,12 @@
         },
         {
           "marker": 2,
-          "text": "<i>S. Hier. in hunc locum.</i>"
+          "text": "<i>S. Hiero. in hunc locum.</i>"
         },
         {
           "marker": 3,
-          "text": "<i>* to. 1. Concil.</i>"
+          "text": "<i>* to.</i> 1. <i>Concil.</i>",
+          "star": true
         },
         {
           "marker": 4,

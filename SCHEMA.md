@@ -16,10 +16,10 @@ bible/tagged/<book>.json         CANONICAL: inline markup preserved
 bible/raw/<book>.json            derived: markup stripped, apparatus kept structured
 usfm/<NN-BBB>.usfm               derived: \f and \x only
 usfm-study/<NN-BBB>.usfm         derived: the same, plus annotations as \ef
-annotations/<book>/<NNN>.json    1,521 annotations in 397 files
-reference/{ot,nt}/*.json         34 documents of prefatory matter
+annotations/<book>/<NNN>.json    1,517 annotations in 397 files
+reference/{ot,nt}/*.json         34 documents of prefatory/back matter
 index/lemmas/<book>.json         derived: catchword spans into the tagged text
-original-spelling/               the same trees and manifest.json in the 1582/1609
+original-spelling/               the same trees and manifest.json in the 1582/1609-1610
                                  spelling (no reference/: modern spelling only)
 ```
 
@@ -32,21 +32,17 @@ files add one top-level field, `"spelling": "original"`; their counts are in
 | Quantity | Value |
 |---|---|
 | Books | 76 |
-| Chapters | 1,361 |
-| Verses in the corpus | 37,202 (original spelling: 37,180) |
-| Verse entries in the JSON trees | 37,154 |
-| `\v` lines emitted in USFM | 37,153 |
-| Annotations | 1,521 (in 397 files) |
-| Annotation sub-notes | 3,606 |
+| Chapters | 1,360 |
+| Verses in the corpus | 37,155 |
+| `\v` lines emitted in USFM | 37,155 |
+| Annotations | 1,517 (in 397 files) |
+| Annotation sub-notes | 3,613 (original spelling: 3,639) |
 | Reference documents | 34 |
 
-The three differ for two reasons. 48 fragments the corpus numbers as verse 0
-(26 in the original spelling) are not scripture and are folded into the summary
-they complete (see *Verse 0*), which accounts for the JSON trees holding 37,154
-entries in both spellings. The USFM drops one
-more because the Tobias heading the corpus files as chapter 0 is emitted as an
-introduction paragraph (`\ip`) rather than a `\v` line. `manifest.json` reports
-the corpus figure as `verses` and the USFM figure as `usfmVerses`.
+Both spellings hold 37,155 numbered verses and emit 37,155 `\v` lines in USFM
+(former verse-0 summary overflow fragments and Tobias chapter 0 have been
+folded cleanly into their chapter summaries and introductions). `manifest.json`
+records the exact counts and source commit for each spelling.
 
 ## Book file shape
 

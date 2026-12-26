@@ -10,7 +10,7 @@
     {
       "verse": 6,
       "title": "I am he.",
-      "text": "<mn>◦</mn> As before the destruction of Hierusalem, diverse Seducers arose, and called themselves Christs, promising the people deliverance from the fears and dangers they were in of foreign soldiers; so shall there come many towards the end of the world, and make themselves Christs and Authors of Sects, and shall gain many Disciples: as in plain words followeth in this chapter v. 22. <i>There shall rise up False-Christs and False-Prophets &c.</i>",
+      "text": "<mn>◦</mn> As before the destruction of Hierusalem, diverse Seducers arose, and called themselves Christs, promising the people deliverance from the fears and dangers they were in of foreign soldiers; so shall there come many towards the end of the world, and make themselves Christs and Authors of Sects, and shall gain many Disciples: as in plain words followeth in this chapter v. 22. <i>There shall rise up False-Christs and False-Prophets etc.</i>",
       "notes": [
         {
           "marker": "◦",
@@ -25,7 +25,8 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Hyppolyt. li. de Antichristo. Cypr. de Coen. Do. nu. 2.</i>"
+          "text": "<i>Hyppolyt. li. de Antichristo. Cypr. de Coen. Do. nu.</i> 2.",
+          "star": true
         },
         {
           "marker": 2,

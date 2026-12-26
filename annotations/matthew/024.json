@@ -4,26 +4,22 @@
     {
       "verse": 2,
       "title": "Not left.",
-      "text": "This was fulfilled 40 years after Christ's Ascension by Vespasian the Emperor and his son Titus. <i>Euseb. li. 3. c. 6. & seq. ex Josepho.</i> Upon which words, <i>There shall not be left &c.</i> which threaten the destruction of the Jews' Temple: and those words, <i>Upon this Rock I will build my Church</i> <mn>[1]</mn>, which promise the building of the Catholic Church of all nations <mn>[2]</mn>: S. Chrysostome <mn>[3]</mn> making a long comparison of these two prophecies of Christ, saith thus: Thou seest in both, his great and unspeakable power, in that that he increased and built up them that worshipped him, and those that stumbled at him, he abased, destroyed, and plucked them up by the root. Doest thou see how whatsoever he hath built, no man shall destroy: and whatsoever he hath destroyed, no man shall build? He builded the Church, and no man shall be able to destroy it: he destroyed the Temple, and no man is able to build it, and that in so long time. For they have endeavoured both to destroy that, and could not: and they have attempted to build up this, and they could not do that neither. &c.",
+      "text": "This was fulfilled 40 years after Christ's Ascension by Vespasian the Emperor and his son Titus. <i>Euseb. li.</i> 3. <i>c.</i> 6. <i>and seq. ex Josepho.</i> Upon which words, <i>There shall not be left etc.</i> which threaten the destruction of the Jews' Temple: and those words, <i>Upon this Rock I will build my Church</i> <mn>[1]</mn>, which promise the building of the Catholic Church of all nations <mn>[2]</mn>: S. Chrysostome making a long comparison of these two prophecies of Christ, saith thus: Thou seest in both, his great and unspeakable power, in that that he increased and built up them that worshipped him, and those that stumbled at him, he abased, destroyed, and plucked them up by the root. Doest thou see how whatsoever he hath built, no man shall destroy: and whatsoever he hath destroyed, no man shall build? He builded the Church, and no man shall be able to destroy it: he destroyed the Temple, and no man is able to build it, and that in so long time. For they have endeavoured both to destroy that, and could not: and they have attempted to build up this, and they could not do that neither. etc.",
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Mat. 16.</i>"
+          "text": "<i>Mt.</i> 16. <i>Li. adv. Gentes quod Christus sit Deus, prope finem.</i>"
         },
         {
           "marker": 2,
           "text": "The Church can never fail."
-        },
-        {
-          "marker": 3,
-          "text": "<i>Li. adv. Gentes quod Christus sit Deus, prope finem.</i>"
         }
       ]
     },
     {
       "verse": 3,
       "title": "The sign.",
-      "text": "Our Master knowing that it was not profitable nor seemly for them to know these secrets, gave them by way of Prophecy, warning of diverse miseries, signs, and tokens, that should fall, some further off, and some nearer the later day: by which the faithful might always prepare themselves; but never be certain of the hour, day, month, nor year, when it should fall. <i>Aug. ep. 80.</i>",
+      "text": "Our Master knowing that it was not profitable nor seemly for them to know these secrets, gave them by way of Prophecy, warning of diverse miseries, signs, and tokens, that should fall, some further off, and some nearer the later day: by which the faithful might always prepare themselves; but never be certain of the hour, day, month, nor year, when it should fall. <i>Aug. ep.</i> 80.",
       "notes": []
     },
     {
@@ -78,7 +74,7 @@
     {
       "verse": 22,
       "title": "Shall be shortened.",
-      "text": "<mn>◦</mn> The reign of Antichrist shall be short, that is, three years and a half. <i>Dan. 7. Apoc. 11.</i> Therefore the Heretics are blasphemous and ridiculous, that say, Christ's Vicar is Antichrist, who hath sitten these 1500 years.",
+      "text": "<mn>◦</mn> The reign of Antichrist shall be short, that is, three years and a half. <i>Dan.</i> 7. <i>Apoc.</i> 11. Therefore the Heretics are blasphemous and ridiculous, that say, Christ's Vicar is Antichrist, who hath sitten these 1500 years.",
       "notes": [
         {
           "marker": "◦",
@@ -93,14 +89,15 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>2. Thes. 2.</i>"
+          "text": "2. <i>Thes.</i> 2.",
+          "star": true
         }
       ]
     },
     {
       "verse": 26,
       "title": "In closets.",
-      "text": "<mn>[1]</mn> Christ having made the Church's authority bright and clear to the whole world, warneth the faithful to take heed of Heretics and Schismatics, which have their conventicles aside in certain odd places and obscure corners, alluring curious persons unto them. <i>Aug. li. 1. q. Evang. q. 38.</i> <mn>[2]</mn> For as for the coming together of Catholics to serve God in secret places, that is a necessary thing in time of persecution, and was used of Christians for three hundred years together after Christ, <mn>[3]</mn> and the Apostles also and disciples came so together in Hierusalem for fear of the Jews. And Catholics do the same at this day in our country, not drawing religion into corners from the society of the Catholic Church, but practising secretly the same faith, that in all Christendom shineth and appeareth most gloriously.",
+      "text": "<mn>[1]</mn> Christ having made the Church's authority bright and clear to the whole world, warneth the faithful to take heed of Heretics and Schismatics, which have their conventicles aside in certain odd places and obscure corners, alluring curious persons unto them. <i>Aug. li.</i> 1. <i>q. Evang. q.</i> 38. <mn>[2]</mn> For as for the coming together of Catholics to serve God in secret places, that is a necessary thing in time of persecution, and was used of Christians for three hundred years together after Christ, <mn>[3]</mn> and the Apostles also and disciples came so together in Hierusalem for fear of the Jews. And Catholics do the same at this day in our country, not drawing religion into corners from the society of the Catholic Church, but practising secretly the same faith, that in all Christendom shineth and appeareth most gloriously.",
       "notes": [
         {
           "marker": 1,
@@ -112,7 +109,8 @@
         },
         {
           "marker": 3,
-          "text": "<i>Act. 1, 12.</i>"
+          "text": "<i>Act.</i> 1, 12.",
+          "star": true
         }
       ]
     },

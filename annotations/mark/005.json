@@ -15,7 +15,7 @@
     {
       "verse": 28,
       "title": "If I shall touch.",
-      "text": "<mn>[1]</mn> So the good Catholic saith: If I might but touch one of his Apostles, yea one of his Apostles napkins, yea but the shade of one of his Saints, I should be better for it. <i>Act. 5.</i> and <i>19. See S. Chrys. to. 5. cont. Gent. in principio. in vit. Babylæ</i>. Yea S. Basil saith <mn>[2]</mn>, He that toucheth the bone of a martyr, receiveth in some degree holiness of the grace or virtue that is therein.",
+      "text": "<mn>[1]</mn> So the good Catholic saith: If I might but touch one of his Apostles, yea one of his Apostles napkins, yea but the shade of one of his Saints, I should be better for it. <i>Act.</i> 5. and 19. <i>See S. Chrys. to.</i> 5. <i>cont. Gent. in principio. in vit. Babylæ</i>. Yea S. Basil saith <mn>[2]</mn>, He that toucheth the bone of a martyr, receiveth in some degree holiness of the grace or virtue that is therein.",
       "notes": [
         {
           "marker": 1,
@@ -23,7 +23,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Basil. in Ps. 115.</i>"
+          "text": "<i>Basil. in Ps.</i> 115."
         }
       ]
     },
@@ -44,7 +44,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>v. 5.</i>"
+          "text": "<i>v.</i> 5."
         }
       ]
     },
@@ -59,7 +59,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Aug. de verb. Do. Ser. 44.</i>"
+          "text": "<i>Aug. de verb. Do. Ser.</i> 44."
         }
       ]
     }

@@ -6,24 +6,24 @@
   "intros": [
     {
       "title": "THE ARGVMENT OF THE BOOKE OF NEHEMIAS.",
-      "text": "<i>THIS Booke</i> beareth Title both of the author <i>Nehemias</i>, who writ it, and <i>the ſecond Booke of Eſdras</i> <mn>[1]</mn>, who in the former writ the hiſtorie of the Iſraelites after theyr relaxation from captiuitie, to the building againe of the Temple, with other thinges done the ſame time. Whereunto Nehemias <mn>[2]</mn> ioyneth thinges ſucceding, eſpecially the <i>new erection of walles and towers about the citie of Jeruſalem</i>. And it may be diuided into three partes. In the two firſt chapters, he sheweth his <mn>[3]</mn> <mn>[4]</mn> compaſſion of his countries miſſerie: and his comming to aſſiſt them. In the tenne folowing, he reciteth the good effectes in repayring, and ſtrengthning the citie with walls and people. In the laſt chapter, the correction of errors and euil maners, which he found amongſt them.",
+      "text": "<i>THIS booke</i> beareth Title both of the author <i>Nehemias</i>, who writ <mn>[1]</mn> it, and of <i>the ſecond booke of Eſdras</i>, who in the former writ the hiſtorie of the Iſraelites after theyr relaxation from captiuitie, to the building againe of the Temple, with other thinges done the ſame time. VVhereunto <mn>[2]</mn> Nehemias ioyneth thinges ſucceding, eſpecially the <i>new erection</i> <mn>[3]</mn><i> of walles and towers about the citie of Ieruſalem</i>. And it may be diuided into three partes. In the two firſt chapters, he sheweth his compaſsion <mn>[4]</mn> of his countries miſſerie: and his cōming to aſſiſt them. In the tenne folowing, he reciteth the good effectes in repayring, and ſtrengthning the citie with wall s and people. In the laſt chapter, the correction of errors and euil maners, which he found amongſt them.",
       "default": true,
       "notes": [
         {
           "marker": 1,
-          "text": "Duble title of this Booke."
+          "text": "Duble title of this booke."
         },
         {
           "marker": 2,
-          "text": "The contents."
+          "text": "The cōtentes."
         },
         {
           "marker": 3,
-          "text": "Diuided into three parts."
+          "text": "<i>S. Ierom. Epiſt. ad Paulin.</i>"
         },
         {
           "marker": 4,
-          "text": "<i>S. Iero. Epiſt. ad Paulin.</i>"
+          "text": "Diuided into three partes."
         }
       ]
     }
@@ -50,7 +50,7 @@
         },
         {
           "verse": 2,
-          "text": "And Hanani one of my brethren came, him ſelfe and men of Iuda, and I asked them of the Iewes, that remayned, and were left aliue of the captiuitie, and of Ieruſalem."
+          "text": "And Hanani one of my brethren came, him ſelfe and men of Iuda, and I aſked them of the Iewes, that remayned, and were left aliue of the captiuitie, and of Ieruſalem."
         },
         {
           "verse": 3,
@@ -74,11 +74,11 @@
         },
         {
           "verse": 8,
-          "text": "Remember the word, that thou didſt command vnto Moyſes thy ſeruant, ſaying: When you shal tranſgreſſe, I will depreſſe you into peoples:"
+          "text": "Remember the word, that thou didſt command vnto Moyſes thy ſeruant, ſaying: When you ſhal tranſgreſſe, I will depreſſe you into peoples:"
         },
         {
           "verse": 9,
-          "text": "and if you returne to me, and keepe my precepts, and doe them, although you ſhal be led away to the vttermoſt partes of heauen, thence wil I gather you, and bring you backe into the place, which I haue choſen that my name should dwel there."
+          "text": "and if you returne to me, and keepe my precepts, and doe them, although you ſhal be led away to the vttermoſt partes of heauen, thence wil I gather you, and bring you backe into the place, which I haue choſen that my name ſhould dwel there."
         },
         {
           "verse": 10,
@@ -96,7 +96,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "AND it came to paſſe in the moneth of Niſan, the twentith yeare of Artaxerxes the king: and there was wine before him, and I lifted vp the wine, and gaue to the king: and I was as it were languishing before his face."
+          "text": "AND it came to paſſe in the moneth of Niſan, the twentith yeare of Artaxerxes the king: and there was wine before him, and I lifted vp the wine, and gaue to the king: and I was as it were languiſhing before his face."
         },
         {
           "verse": 2,
@@ -104,7 +104,7 @@
         },
         {
           "verse": 3,
-          "text": "and I ſayd to the king: O king for euer mayſt thou liue: why should not my countenance be heauie, becauſe the citie of the houſe of the ſepulchres of my fathers is deſolate, and the gates therof are burnt with fire?"
+          "text": "and I ſayd to the king: O king for euer mayſt thou liue: why ſhould not my countenance be heauie, becauſe the citie of the houſe of the ſepulchres of my fathers is deſolate, and the gates therof are burnt with fire?"
         },
         {
           "verse": 4,
@@ -124,7 +124,7 @@
         },
         {
           "verse": 8,
-          "text": "and a letter to Aſaph the keeper of the kings foreſt, to geue me timber that I may couer the gates of the towre of the houſe, and the walles of the citie, and the houſe that I shal enter into. And the king gaue according to the good hand of my God with me."
+          "text": "and a letter to Aſaph the keeper of the kings foreſt, to geue me timber that I may couer the gates of the towre of the houſe, and the walles of the citie, and the houſe that I ſhal enter into. And the king gaue according to the good hand of my God with me."
         },
         {
           "verse": 9,
@@ -163,7 +163,7 @@
         },
         {
           "verse": 16,
-          "text": "But the magiſtraſtes knew not whither I went, or what I did: yea and to the Iewes, and the Prieſtes, and the nobles, and the magiſtrates, and the reſt that did the worke vntil then I had shewed nothing."
+          "text": "But the magiſtraſtes knew not whither I went, or what I did: yea and to the Iewes, and the Prieſtes, and the nobles, and the magiſtrates, and the reſt that did the worke vntil then I had ſhewed nothing."
         },
         {
           "verse": 17,
@@ -171,7 +171,7 @@
         },
         {
           "verse": 18,
-          "text": "And I shewed them <na>(b)</na> the hand of my God, that it was good with me, and the kings wordes, which he had ſpoken to me, and I ſayd: Let vs riſe, and let vs build. And their handes were incouraged in good.",
+          "text": "And I ſhewed them <na>(b)</na> the hand of my God, that it was good with me, and the kings wordes, which he had ſpoken to me, and I ſayd: Let vs riſe, and let vs build. And their handes were incouraged in good.",
           "notes": [
             {
               "label": "b",
@@ -189,7 +189,7 @@
           "text": "And I anſwered them, and ſayd to them: The God of heauen he helpeth vs, and we are his ſeruants: let vs riſe and build: but you haue no part, nor iuſtice, nor memorie in Ieruſalem."
         }
       ],
-      "summary": "Nehemias obtaining commißion from king Artaxerxes cometh to Ieruſalem: 11. ſecretty vieweth the broken walles, and ruines of the citie, 17. and exhorteth al the Iewes to the reedifying therof."
+      "summary": "Nehemias obtaining commiſsion from king Artaxerxes cometh to Ieruſalem: 11. ſecretty vieweth the broken walles, and ruines of the citie, 17. and exhorteth al the Iewes to the reedifying therof."
     },
     {
       "chapter": 3,
@@ -342,7 +342,7 @@
         },
         {
           "verse": 2,
-          "text": "and ſayd before his bretheren, and the multitude of the Samaritanes: What doe <na>(a)</na> the ſillie Iewes? Wil the gentiles let them alone? Shal they ſacrifice and accomplish in one day? Why, are they able to build vp the ſtones out of the heapes of duſt, that are burnt?",
+          "text": "and ſayd before his bretheren, and the multitude of the Samaritanes: What doe <na>(a)</na> the ſillie Iewes? Wil the gentiles let them alone? Shal they ſacrifice and accompliſh in one day? Why, are they able to build vp the ſtones out of the heapes of duſt, that are burnt?",
           "notes": [
             {
               "label": "a",
@@ -353,7 +353,7 @@
         },
         {
           "verse": 3,
-          "text": "Yea Tobias alſo the Ammanite his neighbour ſayd: Let them build: if a fox come vp, he shal leape ouer their ſtone wal."
+          "text": "Yea Tobias alſo the Ammanite his neighbour ſayd: Let them build: if a fox come vp, he ſhal leape ouer their ſtone wal."
         },
         {
           "verse": 4,
@@ -421,7 +421,7 @@
         },
         {
           "verse": 20,
-          "text": "in what place ſoeuer you shal heare the ſound of the trumpet, thither runne together vnto vs: our God wil fight for vs."
+          "text": "in what place ſoeuer you ſhal heare the ſound of the trumpet, thither runne together vnto vs: our God wil fight for vs."
         },
         {
           "verse": 21,
@@ -433,7 +433,7 @@
         },
         {
           "verse": 23,
-          "text": "And I and my bretheren, and my ſeruants, and the watchmen, that were behinde me, did not put of our clothes: euery man was made bare only to washing."
+          "text": "And I and my bretheren, and my ſeruants, and the watchmen, that were behinde me, did not put of our clothes: euery man was made bare only to waſhing."
         }
       ],
       "summary": "Notwithſtanding the enimies rage and oppoſe againſt the building of walles, 4. the Iewes build with one hand, and hold their ſwordes in the other. Nehemias encorageth them, and the worke proceedeth."
@@ -447,7 +447,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "S Beda in his time lamented that ſome ſpiritual Superiors neglected to feede their flock, either ſpiritually or temporally, and yet exacted temporal reuenewes, and oppreſſed the poore people. <i>li 3.c.21.in Eſd</i>. How much more may we with him, wish an other Nehemias, that is a <i>comforter from our Lord</i>, to correct this fault, & to releeue poore Catholiques diſtreſſed?",
+              "text": "S Beda in his time lamented that ſome ſpiritual Superiors neglected to feede their flock, either ſpiritually or temporally, and yet exacted temporal reuenewes, and oppreſſed the poore people. <i>li</i> 3.<i>c.</i>21.<i>in Eſd</i>. How much more may we with him, wish an other Nehemias, that is a <i>comforter from our Lord</i>, to correct this fault, & to releeue poore Catholiques diſtreſſed?",
               "kind": "gloss"
             }
           ]
@@ -466,7 +466,7 @@
         },
         {
           "verse": 5,
-          "text": "and now as the flesh of our bretheren, ſo is our flesh: and as their children ſo alſo our children. behold we ſubdew our ſonnes, and our daughters into bondage, and our daughters there are bondwemen, neither haue we wherewith they may be redemed, and our fieldes and our vineyardes other men doe poſſeſſe."
+          "text": "and now as the fleſh of our bretheren, ſo is our fleſh: and as their children ſo alſo our children. behold we ſubdew our ſonnes, and our daughters into bondage, and our daughters there are bondwemen, neither haue we wherewith they may be redemed, and our fieldes and our vineyardes other men doe poſſeſſe."
         },
         {
           "verse": 6,
@@ -478,7 +478,7 @@
         },
         {
           "verse": 8,
-          "text": "and I ſayd to them: We as you know, haue redemed our bretheren the Iewes, that were ſold to the gentiles, according to our abilitie: and wil you therfore ſel your bretheren, and shal we redeme them? And they held their peace, neither did they find what to anſwer."
+          "text": "and I ſayd to them: We as you know, haue redemed our bretheren the Iewes, that were ſold to the gentiles, according to our abilitie: and wil you therfore ſel your bretheren, and ſhal we redeme them? And they held their peace, neither did they find what to anſwer."
         },
         {
           "verse": 9,
@@ -505,7 +505,7 @@
         },
         {
           "verse": 13,
-          "text": "Moreouer I shooke my boſome, and ſayd: God ſo shake euery man, that shal not accomplish this word, out of his houſe, and out of his labours, ſo be he shaken out, and made emptie. And al the multitude ſayd: Amen. And they prayſed God. And the people did as it was ſayd."
+          "text": "Moreouer I ſhooke my boſome, and ſayd: God ſo ſhake euery man, that ſhal not accomplish this word, out of his houſe, and out of his labours, ſo be he shaken out, and made emptie. And al the multitude ſayd: Amen. And they prayſed God. And the people did as it was ſayd."
         },
         {
           "verse": 14,
@@ -554,14 +554,14 @@
           "notes": [
             {
               "label": "a",
-              "text": "VVhen heretikes & other aduerſaries of the Church finde them ſelues not able to ſuppreſſe Catholiques, they offer conditions of peace, and libertie to al. ſo when proteſtantes beganne & where they are weake, they would haue none perſecuted for anie opinions in religion; but where they are ſtrong they hardly grant toleration to Catholiques,",
+              "text": "VVhen heretikes & other aduerſaries of the Church finde them ſelues not able to ſuppreſſe Catholiques, they offer conditions of peace, and libertie to al. ſo when proteſtātes beganne & where they are weake, they would haue none perſecuted for anie opinions in religion; but where they are ſtrōg they hardly grant toleration to Catholiques,",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 3,
-          "text": "I ſent therfore meſſengers to them, ſaying: I am doing a great worke, and I can not goe downe, leſt perhaps it be neglected when I shal come, and deſcend to you."
+          "text": "I ſent therfore meſſengers to them, ſaying: I am doing a great worke, and I can not goe downe, leſt perhaps it be neglected when I ſhal come, and deſcend to you."
         },
         {
           "verse": 4,
@@ -601,7 +601,7 @@
         },
         {
           "verse": 13,
-          "text": "For he had taken a price, that I being terrified should do it, and ſinne, and they might haue ſome euil to vpbraid me withal."
+          "text": "For he had taken a price, that I being terrified ſhould do it, and ſinne, and they might haue ſome euil to vpbraid me withal."
         },
         {
           "verse": 14,
@@ -609,7 +609,7 @@
         },
         {
           "verse": 15,
-          "text": "But the wal was finished the fiue and twenteth day of the moneth of Elul, in two and fiftie dayes."
+          "text": "But the wal was finiſhed the fiue and twenteth day of the moneth of Elul, in two and fiftie dayes."
         },
         {
           "verse": 16,
@@ -643,11 +643,11 @@
         },
         {
           "verse": 3,
-          "text": "and I ſayd to them: Let not the gates of Ieruſalem be opened vntil the heate of the ſunne. And when they yet ſtood by, the gates were shut, and barred: and I ſette <na>(a)</na> watchmen of the inhabitants of Ieruſalem, euery one by their courſes, and euery man againſt his houſe.",
+          "text": "and I ſayd to them: Let not the gates of Ieruſalem be opened vntil the heate of the ſunne. And when they yet ſtood by, the gates were ſhut, and barred: and I ſette <na>(a)</na> watchmen of the inhabitants of Ieruſalem, euery one by their courſes, and euery man againſt his houſe.",
           "notes": [
             {
               "label": "a",
-              "text": "Three ſpecial defences of a citie, are the ſtrength of walles, shutting and opening the gates in due time, & diligent watchmen: ſo to the cuſtodie of a faithful ſoules three thinges are neceſſarie; the grace of God, due regard of the outward ſenſes, and continual watch againſt our inuiſible enemies.",
+              "text": "Three ſpecial defences of a citie, are the ſtrength of walles, shutting and opening the gates in due time, & diligēt watchmen: ſo to the cuſtodie of a faithful ſoules three thinges are neceſſarie; the grace of God, due regard of the outward ſenſes, and continual watch againſt our inuiſible enemies.",
               "kind": "gloss"
             }
           ]
@@ -802,7 +802,7 @@
         },
         {
           "verse": 41,
-          "text": "The childeren of Phashur, a thouſand two hundred fourtie ſeuen."
+          "text": "The childeren of Phaſhur, a thouſand two hundred fourtie ſeuen."
         },
         {
           "verse": 42,
@@ -914,11 +914,11 @@
         },
         {
           "verse": 69,
-          "text": "their camels, foure hundred thirtie fiue, aſſes ſix thouſand ſeuẽ hundred twentie. <na>[1]</na>",
+          "text": "their camels, foure hundred thirtie fiue, aſſes ſix thouſand ſeuē hundred twentie. <na>[1]</na>",
           "notes": [
             {
               "label": "1",
-              "text": "<i>S. Ierom</i> here noteth whence he receiued eech part of this booke, which is al Canonical Scripture being al alike ſo declared by the Church.",
+              "text": "<i>S. Ierom</i> here noteth whēce he receiued eech part of this booke, which is al Canonical Scripture being al alike ſo declared by the Church.",
               "kind": "gloss"
             }
           ]
@@ -940,14 +940,14 @@
           "text": "And the Prieſtes, and Leuites, and porters, and ſinging men, and the reſt of the common people, and the Nathineites, and al Iſrael dwelt in their cities. And the ſeuenth moneth was come: and the childeren of Iſrael were in their cities."
         }
       ],
-      "summary": "Nehemias appointeth watchmen in Ieruſalem, 5 and calling the people together reciteth the number of thoſe, which came frrſt from Babylon. 68. likewiſe of their cattel, 70. and the giftes of certaine chiefe men towards the reparations."
+      "summary": "Nehemias appointeth watchmen in Ieruſalem, 5 and calling the people together reciteth the number of thoſe, which came firſt from Babylon. 68. likewiſe of their cattel, 70. and the giftes of certaine chiefe men towards the reparations."
     },
     {
       "chapter": 8,
       "verses": [
         {
           "verse": 1,
-          "text": "AND al the people was gathered togethor as it were one man to the ſtreate, which is before the water and they ſayd to Eſdras the ſcribe, that he should bring the booke of the law of Moyſes, which our Lord had commanded Iſrael."
+          "text": "AND al the people was gathered togethor as it were one man to the ſtreate, which is before the water and they ſayd to Eſdras the ſcribe, that he ſhould bring the booke of the law of Moyſes, which our Lord had commanded Iſrael."
         },
         {
           "verse": 2,
@@ -995,7 +995,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "<i>Atherſatha priuileged</i>, by reaſon of his fauour with king Artaxerxes. <i>chap. 2</i>. · 1. Eſd. 2.",
+              "text": "<i>Atherſatha priuileged</i>, by reaſon of his fauour with king Artaxerxes. <i>chap.</i> 2.",
               "kind": "gloss"
             }
           ]
@@ -1018,11 +1018,11 @@
         },
         {
           "verse": 14,
-          "text": "And they found written in the law, that our Lord commanded in the hand of Moyſes, that the children of Iſrael should dwel in tabernacles, on the ſolemne day, the ſeuenth moneth:"
+          "text": "And they found written in the law, that our Lord commanded in the hand of Moyſes, that the children of Iſrael ſhould dwel in tabernacles, on the ſolemne day, the ſeuenth moneth:"
         },
         {
           "verse": 15,
-          "text": "and that they should proclame and publish a voice in al their cities, and in Ieruſalem, ſaying: Goe ye forth into the mount, and fetch branches of the oliue tree, and branches of the moſt fayre tree, branches of the mirtle tree, and boughes of the palme trees, and branches of the thicke leaued tree, that tabernacles may be made, as it is written."
+          "text": "and that they ſhould proclame and publiſh a voice in al their cities, and in Ieruſalem, ſaying: Goe ye forth into the mount, and fetch branches of the oliue tree, and branches of the moſt fayre tree, branches of the mirtle tree, and boughes of the palme trees, and branches of the thicke leaued tree, that tabernacles may be made, as it is written."
         },
         {
           "verse": 16,
@@ -1071,7 +1071,7 @@
         },
         {
           "verse": 6,
-          "text": "Thou the ſame o Lord, alone thou haſt made heauen, & al the hoſt therof: the earth & al thinges that are in it: the ſeas and al thinges that are therin: and thou doſt giue life to al theſe thinges, and the hoſt of heauẽ adoreth thee."
+          "text": "Thou the ſame o Lord, alone thou haſt made heauen, & al the hoſt therof: the earth & al thinges that are in it: the ſeas and al thinges that are therin: and thou doſt giue life to al theſe thinges, and the hoſt of heauē adoreth thee."
         },
         {
           "verse": 7,
@@ -1079,7 +1079,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Changing of names importeth ſome beneficial myſterie. <i>Gen. 17</i>.",
+              "text": "Changing of names importeth ſome beneficial myſterie. <i>Gen.</i> 17.",
               "kind": "gloss"
             }
           ]
@@ -1110,11 +1110,11 @@
         },
         {
           "verse": 14,
-          "text": "Thy ſanctified Sabbath thou didſt shew them, and the commandements, and ceremonies, and the law thou didſt command them in the hand of Moyſes thy ſeruant."
+          "text": "Thy ſanctified Sabbath thou didſt ſhew them, and the commandements, and ceremonies, and the law thou didſt command them in the hand of Moyſes thy ſeruant."
         },
         {
           "verse": 15,
-          "text": "Bread alſo from heauen thou gaueſt them in their hunger, and water out of the rocke thou didſt bring forth to them thirſting, and thou ſaideſt to them that they should enter in, and poſſeſſe the land, vpon which thou didſt lift vp thy hand to diliuer it them."
+          "text": "Bread alſo from heauen thou gaueſt them in their hunger, and water out of the rocke thou didſt bring forth to them thirſting, and thou ſaideſt to them that they ſhould enter in, and poſſeſſe the land, vpon which thou didſt lift vp thy hand to diliuer it them."
         },
         {
           "verse": 16,
@@ -1122,12 +1122,17 @@
         },
         {
           "verse": 17,
-          "text": "And they <na>(c)</na> would not heare, and they remembred not thy merueylous workes which thou haſt done to them. And they hardned their neckes, and gaue the head to returne to their ſeruitude, as it were by contention. But thou a propitious God, and gratious, and merciful, long ſuffering and of much compaſſion, didſt not forſake them.",
+          "text": "And they <na>(c)</na> would not heare, and they remembred not thy merueylous workes which thou haſt done to them. And they hardned their neckes, and gaue the head to returne to their <cr>[1]</cr> ſeruitude, as it were by contention. But thou a propitious God, and gratious, and merciful, long ſuffering and of much compaſſion, didſt not forſake them.",
           "notes": [
             {
               "label": "c",
-              "text": "Free wil in ſinners. · Num 14.",
+              "text": "Free wil in ſinners.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Num 14."
             }
           ]
         },
@@ -1137,11 +1142,11 @@
         },
         {
           "verse": 19,
-          "text": "But thou in thy manie mercies didſt not leaue them in the deſert: the piller of the cloude departed not from them by day to lead them into the way, and the piller of fire by night to shew them the way by which they should goe."
+          "text": "But thou in thy manie mercies didſt not leaue them in the deſert: the piller of the cloude departed not from them by day to lead them into the way, and the piller of fire by night to ſhew them the way by which they ſhould goe."
         },
         {
           "verse": 20,
-          "text": "And thou gaueſt them thy good ſpirite, which should teach them, and thy Manna thou didſt not withhold from their mouth, and thou gaueſt them water in thirſt."
+          "text": "And thou gaueſt them thy good ſpirite, which ſhould teach them, and thy Manna thou didſt not withhold from their mouth, and thou gaueſt them water in thirſt."
         },
         {
           "verse": 21,
@@ -1169,15 +1174,15 @@
         },
         {
           "verse": 27,
-          "text": "And thou gaueſt them into the handes of their enemies, and they afflicted them. And in the time of their tribulation they cried to thee, & thou from heauen didſt heare, and according to thy manie cōpaſſions gaueſt them ſauiours, that should ſaue them from the hand of their enemies."
+          "text": "And thou gaueſt them into the handes of their enemies, and they afflicted them. And in the time of their tribulation they cried to thee, & thou from heauen didſt heare, and according to thy manie cōpaſſions gaueſt them ſauiours, that ſhould ſaue them from the hand of their enemies."
         },
         {
           "verse": 28,
-          "text": "And when they had reſted, they returned to do euil in thy ſight: & thou didſt leaue them in the land of their enemies, and they poſſeſſed them. And they returned, & cried to thee: & thou heardeſt from heauen, and deliueredſt thē in thy mercies, manie times."
+          "text": "And when they had reſted, they returned to do euil in thy ſight: & thou didſt leaue them in the hand of their enemies, and they poſſeſſed them. And they returned, & cried to thee: & thou heardeſt from heauen, and deliueredſt thē in thy mercies, manie times."
         },
         {
           "verse": 29,
-          "text": "And thou didſt admoniſh them that they ſhould returne to thy law. But they did proudly, & heard not thy cōmandmentes, and ſinned in thy iudgementes, which a man should do, and shal liue in them, and they gaue the reuolting ſhoulder, and hardned their necke, neither did they heare."
+          "text": "And thou didſt admoniſh them that they ſhould returne to thy law. But they did proudly, & heard not thy cōmandmentes, and ſinned in thy iudgementes, which a man ſhould do, and ſhal liue in them, and they gaue the reuolting ſhoulder, and hardned their necke, neither did they heare."
         },
         {
           "verse": 30,
@@ -1205,7 +1210,7 @@
         },
         {
           "verse": 36,
-          "text": "Behold we our ſelues this day are bondmen: and the land, which thou gaueſt our fathers, that they should eate the bread therof, and the good thinges that are therof, and our ſelues are ſeruantes in it."
+          "text": "Behold we our ſelues this day are bondmen: and the land, which thou gaueſt our fathers, that they ſhould eate the bread therof, and the good thinges that are therof, and our ſelues are ſeruantes in it."
         },
         {
           "verse": 37,
@@ -1231,7 +1236,7 @@
         },
         {
           "verse": 3,
-          "text": "Pheshur, Amarias, Melchias,"
+          "text": "Pheſhur, Amarias, Melchias,"
         },
         {
           "verse": 4,
@@ -1339,7 +1344,7 @@
         },
         {
           "verse": 30,
-          "text": "And that we would not geue <na>(a)</na> our daughters to the people of the land, and their daughters we would not take to our sōnes.",
+          "text": "And that we would not geue <na>(a)</na> our daughters to the people of the land, and their daughters we would not take to our ſōnes.",
           "notes": [
             {
               "label": "a",
@@ -1354,7 +1359,7 @@
         },
         {
           "verse": 32,
-          "text": "And we wil ordayñe preceptes vpon our ſelues, to giue the third part of a ſicle euerie yeare to the worke of the houſe of our God,"
+          "text": "And we wil ordayn̄e preceptes vpon our ſelues, to giue the third part of a ſicle euerie yeare to the worke of the houſe of our God,"
         },
         {
           "verse": 33,
@@ -1362,7 +1367,7 @@
         },
         {
           "verse": 34,
-          "text": "We therfore did caſt lotes concerning the oblation of wood betwen the Prieſtes, and the Leuites, and the people, that it should be brought into the houſe of our God by the houſes of our fathers at ſet times, from yeare to yeare: that it might burne vpon the altar of the Lord our God, as it is written in the law of Moyſes:"
+          "text": "We therfore did caſt lotes concerning the oblation of wood betwen the Prieſtes, and the Leuites, and the people, that it ſhould be brought into the houſe of our God by the houſes of our fathers at ſet times, from yeare to yeare: that it might burne vpon the altar of the Lord our God, as it is written in the law of Moyſes:"
         },
         {
           "verse": 35,
@@ -1374,11 +1379,11 @@
         },
         {
           "verse": 37,
-          "text": "And the firſt fruites of our meates, and of our libamentes, and the fruites of euerie tree, of vintage alſo and of oyle we wil bring to the Prieſtes, vnto the treaſurie of our God, and the tenth part of our land to the Leuites. The Leuites them ſelues shal receiue the tithes out of al the cities of our works."
+          "text": "And the firſt fruites of our meates, and of our libamentes, and the fruites of euerie tree, of vintage alſo and of oyle we wil bring to the Prieſtes, vnto the treaſurie of our God, and the tenth part of our land to the Leuites. The Leuites them ſelues ſhal receiue the tithes out of al the cities of our works."
         },
         {
           "verse": 38,
-          "text": "And the Prieſt the ſonne of Aaron shalbe with the Leuites in the tythes of the Leuites, and the Leuites shal offer the tenth part of their tythe in the houſe of our God, to the treaſurie in the treaſure houſe."
+          "text": "And the Prieſt the ſonne of Aaron ſhalbe with the Leuites in the tythes of the Leuites, and the Leuites ſhal offer the tenth part of their tythe in the houſe of our God, to the treaſurie in the treaſure houſe."
         },
         {
           "verse": 39,
@@ -1560,7 +1565,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Eſdras went againe to babylon, and obtayning a fauorable commiſſion of the King brought manie with him into Ieruſalem. <i>1. Eſdr.7</i>.",
+              "text": "Eſdras went againe to babylon, and obtayning a fauorable commiſſion of the King brought manie with him into Ieruſalem. 1. <i>Eſdr.</i>7.",
               "kind": "gloss"
             }
           ]
@@ -1754,7 +1759,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "As others gaue tithes to the Leuites: ſo they gaue to Prieſtes. <i>Num. 18. v. 21. 28</i>.",
+              "text": "As others gaue tithes to the Leuites: ſo they gaue to Prieſtes. <i>Num.</i> 18. <i>v.</i> 21. 28.",
               "kind": "gloss"
             }
           ]
@@ -1767,7 +1772,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "AND <na>[1]</na> in that day there was read in the volume of Moyſes the people hearing it: and there was found written in it, that the Ammonites and the Moabites should not enter into the Church of God for euer:",
+          "text": "AND <na>[1]</na> in that day there was read in the volume of Moyſes the people hearing it: and there was found written in it, that the Ammonites and the Moabites ſhould not enter into the Church of God for euer:",
           "notes": [
             {
               "label": "1",
@@ -1795,7 +1800,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "This Tobias was an Ammonite & a perſecuter, <i>c.14</i>. to whom Eliaſib being akine (by reaſon of vnlawful mariages) ioyned felowſhipe with him for wicked lucre which therfore Nehemias corrected, prefiguring therin our Sauiours zele, who threw byers and ſellers out of the temple. <i>Mat. 21</i>. And theſe perſecuters prefigured heretikes in their wordes and actes, as venerable Beda expoundeth. <i>li.3.in Eſd.c.19</i>.",
+              "text": "This Tobias was an Ammonite & a perſecuter, <i>c.</i>14. to whom Eliaſib being akine (by reaſon of vnlawful mariages) ioyned felowſhipe with him for wicked lucre which therfore Nehemias corrected, prefiguring therin our Sauiours zele, who threw byers and ſellers out of the temple. <i>Mat.</i> 21. And theſe perſecuters prefigured heretikes in their wordes and actes, as venerable Beda expoundeth. <i>li.</i>3.<i>in Eſd.c.</i>19.",
               "kind": "gloss"
             }
           ]
@@ -1842,7 +1847,7 @@
         },
         {
           "verse": 15,
-          "text": "In thoſe daies I ſaw them in Iuda treading the preſſes on the Sabbath, carying heapes, and loding vpon aſſes wine, and grapes, and figges, and al maner of burthen, and bringing it into Ieruſalem on the Sabbath day. And I charged them, that they should ſel on a day that it was lawful to ſel in."
+          "text": "In thoſe daies I ſaw them in Iuda treading the preſſes on the Sabbath, carying heapes, and loding vpon aſſes wine, and grapes, and figges, and al maner of burthen, and bringing it into Ieruſalem on the Sabbath day. And I charged them, that they ſhould ſel on a day that it was lawful to ſel in."
         },
         {
           "verse": 16,
@@ -1858,7 +1863,7 @@
         },
         {
           "verse": 19,
-          "text": "And it came to paſſe, when the gates of Ieruſalem had reſted on the Sabbath day, I ſpake: and they shut the gates, and I commanded them that they ſhould not open them til after the Sabbath: and of my ſeruantes I appoynted ouer the gates, that none ſhould bring in burdens in the Sabbath day."
+          "text": "And it came to paſſe, when the gates of Ieruſalem had reſted on the Sabbath day, I ſpake: and they ſhut the gates, and I commanded them that they ſhould not open them til after the Sabbath: and of my ſeruantes I appoynted ouer the gates, that none ſhould bring in burdens in the Sabbath day."
         },
         {
           "verse": 20,
@@ -1866,11 +1871,11 @@
         },
         {
           "verse": 21,
-          "text": "And I charged them, and I ſaid to them: Why tarie you ouer againſt the wal? if you shal doe ſo the ſecond time, I wil lay my hand vpon you. Therfore from that time they came not on the Sabbath."
+          "text": "And I charged them, and I ſaid to them: Why tarie you ouer againſt the wal? if you ſhal doe ſo the ſecond time, I wil lay my hand vpon you. Therfore from that time they came not on the Sabbath."
         },
         {
           "verse": 22,
-          "text": "I ſpake alſo to the Leuites that they ſhould be cleanſed, and should come to keepe the gates, and to ſanctifie the day of the Sabbath: therfore for this alſo remember me my God, & ſpare me according to the multitude of thy mercies."
+          "text": "I ſpake alſo to the Leuites that they ſhould be cleanſed, and ſhould come to keepe the gates, and to ſanctifie the day of the Sabbath: therfore for this alſo remember me my God, & ſpare me according to the multitude of thy mercies."
         },
         {
           "verse": 23,
@@ -1890,7 +1895,7 @@
         },
         {
           "verse": 27,
-          "text": "And shal we alſo being diſobedient perſons doe al this great euil, to tranſgreſſe againſt our God, and to marie foren wemen?"
+          "text": "And ſhal we alſo being diſobedient perſons doe al this great euil, to tranſgreſſe againſt our God, and to marie foren wemen?"
         },
         {
           "verse": 28,

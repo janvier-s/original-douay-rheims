@@ -11,7 +11,7 @@
       "verse": 5,
       "part": 1,
       "title": "Sick of the palsy.",
-      "text": "Such as this man was in body by dissolution of his limbs, such also was he in soul, by the noisome desires of the world occupying his heart; and withdrawing him from all good works. <i>Aug. de Pastor. c. 6. to. 9.</i>",
+      "text": "Such as this man was in body by dissolution of his limbs, such also was he in soul, by the noisome desires of the world occupying his heart; and withdrawing him from all good works. <i>Aug. de Pastor. c.</i> 6. <i>to.</i> 9.",
       "notes": []
     },
     {
@@ -50,11 +50,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>Mt. 16, 19. Mt. 18, 18.</i>"
+          "text": "<i>Mt.</i> 16, 19. <i>Mt.</i> 18, 18."
         },
         {
           "marker": 3,
-          "text": "<i>ad Heliod. ep. 1.</i>"
+          "text": "<i>ad Heliod. ep.</i> 1."
         }
       ]
     },
@@ -65,7 +65,8 @@
       "notes": [
         {
           "marker": "◦",
-          "text": "<i>Amb. li. 2. off. c. 28.</i>"
+          "text": "<i>Amb. li.</i> 2. <i>off. c.</i> 28.",
+          "star": true
         }
       ]
     }

@@ -6,7 +6,7 @@
   "intros": [
     {
       "title": "THE ARGUMENT OF THE SECOND EPISTLE OF S. PAUL TO TIMOTHEE.",
-      "text": "THE chief scope of this second to Timothee, is, to open unto him that his martyrdom is at hand. Which yet he doth not plainly before the end: preparing first his mind with much circumstance, because he knew it would grieve him sore, and also might be a tentation unto him. Therefore he talketh of the cause of his trouble, & of the reward: that the one is honourable, and the other most glorious: and exhorteth him to be constant in the faith, to be ready always to suffer for it, to fulfill his ministry to the end, as himself now had done his.\nWhereby it is certain, that it was written at Rome, in his last apprehension and imprisonment there: as he signifieth by these words Cap. 1: Onesiphorus was not ashamed of my chain, but when he was come to Rome, carefully sought me, &c. And of his martyrdom, thus: For I am now ready to be offered, and the time of my resolution (or death) is at hand. cap. 4.",
+      "text": "THE chief scope of this second to Timothee, is, to open unto him that his martyrdom is at hand. Which yet he doth not plainly before the end: preparing first his mind with much circumstance, because he knew it would grieve him sore, and also might be a tentation unto him. Therefore he talketh of the cause of his trouble, and of the reward: that the one is honourable, and the other most glorious: and exhorteth him to be constant in the faith, to be ready always to suffer for it, to fulfill his ministry to the end, as himself now had done his.\nWhereby it is certain, that it was written at Rome, in his last apprehension and imprisonment there: as he signifieth by these words Cap. 1: Onesiphorus was not ashamed of my chain, but when he was come to Rome, carefully sought me, etc. And of his martyrdom, thus: For I am now ready to be offered, and the time of my resolution (or death) is at hand. cap. 4.",
       "default": true
     }
   ],
@@ -41,7 +41,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Here again it is plain that holy Orders give grace, and that even by and in the external ceremony of imposing the Bishop's hands. And it is a manner of speech specially used in this Apostle and S. Luke, that Orders give grace to the ordered, & that to take orders or authority to minister Sacraments or preach, is, to be given or delivered to God's grace. Act. 14, 25.",
+              "text": "Here again it is plain that holy Orders give grace, and that even by and in the external ceremony of imposing the Bishop's hands. And it is a manner of speech specially used in this Apostle and S. Luke, that Orders give grace to the ordered, and that to take orders or authority to minister Sacraments or preach, is, to be given or delivered to God's grace. Act. 14, 25.",
               "kind": "gloss"
             }
           ]
@@ -91,12 +91,12 @@
           "notes": [
             {
               "label": "1",
-              "text": "c Faith and love coupled commonly together in this Apostle's writings.",
+              "text": "Faith and love coupled commonly together in this Apostle's writings.",
               "kind": "gloss"
             },
             {
               "label": "2",
-              "text": "c ἀγάπῃ τῇ ἐν Χριςῷ",
+              "text": "ἀγάπῃ τῇ ἐν Χριςῷ",
               "kind": "word"
             }
           ]
@@ -120,7 +120,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "What a happy & meritorious thing it is to relieve the afflicted for religion, & not to be ashamed of their disgrace, irons, or what miseries so ever.",
+              "text": "What a happy and meritorious thing it is to relieve the afflicted for religion, and not to be ashamed of their disgrace, irons, or what miseries so ever.",
               "kind": "gloss"
             }
           ]
@@ -175,8 +175,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "b Part of the Epistle upon S. George's day. April. 25. The rest is pa. 541.",
-              "kind": "gloss"
+              "text": "Part of the Epistle upon S. George's day. April. 25. The rest is pa. 541.",
+              "kind": "gloss",
+              "table_only": true
             }
           ]
         },
@@ -190,7 +191,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Mark here that the elect (though sure of salvation) yet are saved by means of their preachers & teachers, as also by their own endeavours.",
+              "text": "Mark here that the elect (though sure of salvation) yet are saved by means of their preachers and teachers, as also by their own endeavours.",
               "kind": "gloss"
             }
           ]
@@ -235,7 +236,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c See the Annotations before 1. Tim. 6. v. 20.",
+              "text": "See the Annotations before 1. Tim. 6. v. 20.",
               "kind": "gloss"
             }
           ]
@@ -260,7 +261,7 @@
         },
         {
           "verse": 21,
-          "text": "If any man therefore shall cleanse himself from these, he shall be a vessel unto honour, sanctified & profitable to our Lord, prepared to every good work.",
+          "text": "If any man therefore shall cleanse himself from these, he shall be a vessel unto honour, sanctified and profitable to our Lord, prepared to every good work.",
           "has_annotation": true
         },
         {
@@ -335,7 +336,7 @@
         },
         {
           "verse": 6,
-          "text": "For of these be they that craftily enter into houses; & lead captive seely women laden with sins, which are led with divers desires:",
+          "text": "For of these be they that craftily enter into houses; and lead captive seely women laden with sins, which are led with divers desires:",
           "has_annotation": true
         },
         {
@@ -344,7 +345,7 @@
         },
         {
           "verse": 8,
-          "text": "But as Iannes and Mambres resisted Moyses, so these also resist the truth, men corrupted in mind, reprobate concerning the faith.",
+          "text": "But as Jannes and Mambres resisted Moyses, so these also resist the truth, men corrupted in mind, reprobate concerning the faith.",
           "cross_refs": [
             {
               "text": "Exo. 7."
@@ -369,8 +370,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "b The rest of the Epist. for S. George's day.",
-              "kind": "gloss"
+              "text": "The rest of the Epist. for S. George's day.",
+              "kind": "gloss",
+              "table_only": true
             }
           ]
         },
@@ -385,12 +387,12 @@
         },
         {
           "verse": 13,
-          "text": "But evil men & seducers shall prosper to the worse: erring, and driving into error.",
+          "text": "But evil men and seducers shall prosper to the worse: erring, and driving into error.",
           "has_annotation": true
         },
         {
           "verse": 14,
-          "text": "But thou, continue in those things which thou hast learned, & are committed to thee: knowing of whom thou hast learned;",
+          "text": "But thou, continue in those things which thou hast learned, and are committed to thee: knowing of whom thou hast learned;",
           "notes": [
             {
               "label": "1",
@@ -401,7 +403,7 @@
         },
         {
           "verse": 15,
-          "text": "& because from thine infancy thou hast known the holy Scriptures, which can instruct thee to salvation, by the faith that is in Christ Jesus."
+          "text": "And because from thine infancy thou hast known the holy Scriptures, which can instruct thee to salvation, by the faith that is in Christ Jesus."
         },
         {
           "verse": 16,
@@ -429,7 +431,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Epistle for holy Doctors, and for S. Silvester. Decemb. 31. & for S. Hilary, Ian. 14. and S. Dominic August 4.",
+              "text": "The Epistle for holy Doctors, and for S. Silvester. Decemb. 31. and for S. Hilary, Ian. 14. and S. Dominic August 4.",
               "kind": "lectionary"
             }
           ]
@@ -522,7 +524,8 @@
             {
               "label": "1",
               "text": "will deliver",
-              "kind": "gloss"
+              "kind": "gloss",
+              "unmarked": true
             }
           ]
         },
@@ -548,7 +551,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c This Linus was coadjutor with & under S. Peter, & so counted second in the number of Popes.",
+              "text": "This Linus was coadjutor with and under S. Peter, and so counted second in the number of Popes.",
               "kind": "gloss"
             }
           ]

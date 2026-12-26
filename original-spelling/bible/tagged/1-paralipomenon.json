@@ -6,12 +6,12 @@
   "intros": [
     {
       "title": "THE ARGUMENT OF PARALIPOMENON.",
-      "text": "<i>PARALIPOMENON</i>, that is, <i>A ſupplement of thinges ommitted</i>, called by the Hebrewes <i>Dibre</i> <mn>[1]</mn> <i>haiamim, The wordes of the dayes</i>, or Chronicle, is an Abridgement, briefly shewing, beſides diuers other genealogies, from the beginning of the world, the faith and religion both of the progenitors, and offſpring of the Patriarch Iacob, whoſe progenie God choſe and made his peculiar people; and in that nation more particularly recounting the Actes of King Dauid, and other Kinges of his line, til they were led captiue into Babylon. <i>A booke of ſuch and ſo great importance</i> (ſaith S. Hierom) <mn>[2]</mn> <i>as whoſoeuer without it arrogateth the knowledge of Scriptures, may mocke himſelfe</i>. The author is vncertaine, but probably it ſemeth to be gathered by <i>Eſdras</i>, out of other bookes and traditions, for the perfecting of the old Teſtament: and is vndoubtedly canonical Scripture. In Hebrew it is al one booke, but being large, is with the Greekes and Latines parted into two. And the firſt booke may be <mn>[3]</mn> diuided into three principal partes. The firſt nine chapters contain diuers genealogies, firſt by <mn>[4]</mn> the only right line from Adam to Noe, then by diuers lines of Noes progenie, but moſt ſpecially of Iacobs twelue ſonnes. In the tenth chapter the reiection, and death of King Saul is repeted. The other ninetene chapters are al of Dauid, to wit, of his election to be King, and inunction, his vertues, his faultes alſo, and his ſpecial actes, concerning Gods ſeruice, gouernment of the people, and prouiſion made for building Gods Temple.",
+      "text": "<i>PARALIPOMENON</i>, that is, <i>A ſupplement of thinges ommitted</i>, called by the Hebrewes <i>Dibre</i> <mn>[1]</mn> <i>haiamim, The wordes of the dayes</i>, or Chronicle, is an Abridgement briefly shewing, beſides diuers other genealogies, from the beginning of the world, the faith and religion both of the progenitors, and ofſpiring of the Patriarch Iacob, whoſe progenie God choſe and made his peculiar people; and in that nation more particularly recounting the Actes of king Dauid, and other kinges of his line, til they were led captiue into Babylon. <i>A booke of ſuch and ſo great importance</i> (ſayeth S. Hierom.) <mn>[2]</mn> <i>as whoſoeuer without it arrogateth the knowledge of Scriptures, may mocke himſelfe</i>. The author is vncertaine, but probably it ſemeth to be gathered by <i>Eſdras</i>, out of other bookes and traditions, for the perfecting of the old Teſtament: and is vndoubtedly canonical Scripture. In Hebrew it is al one booke, but being large, is with the Greekes and Latines parted into two. And the firſt booke may be <mn>[3]</mn> diuided into three principal partes. The firſt nine chapters conteyne diuers genealogies, firſt by <mn>[4]</mn> the only right line from Adam to Noe, then by diuers lines of Noes progenie, but moſt ſpecially of Iacobs twelue ſonnes. In the tenth chapter the reiection, and death of King Saul is repeted. The other ninetene chapters are al of Dauid, to wit, of his election to be King, and inunction, his vertues, his faultes alſo, and his ſpecial actes, concerning Gods ſeruice, gouernment of the people, and prouiſion made for building Gods Temple.",
       "default": true,
       "notes": [
         {
           "marker": 1,
-          "text": "The ſignification of the name, and the contents of this booke."
+          "text": "The ſignification of the name; and the contents of this booke."
         },
         {
           "marker": 2,
@@ -133,7 +133,14 @@
         },
         {
           "verse": 24,
-          "text": "Sem, Arphaxad, Sale,"
+          "text": "<na>(b)</na> Sem, Arphaxad, Sale,",
+          "notes": [
+            {
+              "label": "b",
+              "text": "As before the right line of Adam to Noe, ſo here from his ſonne Sem to Abram.",
+              "kind": "gloss"
+            }
+          ]
         },
         {
           "verse": 25,
@@ -145,11 +152,11 @@
         },
         {
           "verse": 27,
-          "text": "Abram, this is <na>(b)</na> Abraham.",
+          "text": "Abram, this is <na>(c)</na> Abraham.",
           "notes": [
             {
-              "label": "b",
-              "text": "As before the right line of Adam to Noe, ſo here from his ſonne Sem to Abram. · For myſterie ſake God changed his name to Abraham. <i>Gen. 17.</i>",
+              "label": "c",
+              "text": "For myſterie ſake God changed his name to Abraham. <i>Gen.</i> 17.",
               "kind": "gloss"
             }
           ]
@@ -172,7 +179,7 @@
         },
         {
           "verse": 32,
-          "text": "And the ſonnes of Cetura Abrahams concubine, which she bare: Zamran, Iecſan, Madan, Madian, Ieſboc, and Sue. Moreouer the ſonnes of Iecſan: Saba, and Dadan. And the ſonnes of Dadan: Aſſurim, and Latuſſim, and Laomim."
+          "text": "And the ſonnes of Cetura Abrahams concubine, which ſhe bare: Zamran, Iecſan, Madan, Madian, Ieſboc, and Sue. Moreouer the ſonnes of Iecſan: Saba, and Dadan. And the ſonnes of Dadan: Aſſurim, and Latuſſim, and Laomim."
         },
         {
           "verse": 33,
@@ -263,11 +270,11 @@
           "text": "duke Magdiel, duke Hiram. theſe be the dukes of Edom."
         }
       ],
-      "summary": "The genealogie of Adam in the right line to Noe, and his three ſonnes, Sem, Cham, and Iaphet. 5. The generations of Iaphet, 8. of Cham, 17. and of Sem. 24. The right line of Sem to Abraham 26. Abrahams generations by the line of Iſmael, 32. by the ſonnes of Cetura, 34. and by the line of Iſaac; and his ſonne Eſau; 43. With their kinges, 51. and dukes. <na>[1]</na>",
+      "summary": "The genealogie of Adam in the right line to Noe, and his three ſonnes, Sem, Cham, and Iaphet. 5. The generations of Iaphet, 8. of Cham, 17. and of Sem. 24. The right line of Sem to Abraham 26. Abrahams generations by the line of Iſmael, 32. by the ſonnes of Cetura, 34. and by the line of Iſaac; and his ſonne Eſau; 43. with their kinges, 51. and dukes. <na>[1]</na>",
       "summary_notes": [
         {
           "marker": 1,
-          "text": "The firſt part. Genealogies partly of other progenies of Adam, but ſpecially of Jacob's iſſue."
+          "text": "The firſt part. Genealogies partly of other progenies of Adam, but ſpecially of Iacobs iſſue."
         }
       ]
     },
@@ -280,7 +287,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "This patriarch firſt called <i>Iacob</i> ſignifying <i>ſupplater</i> was afterward called <i>Iſrael</i>, that is, <i>Seing God</i>, or <i>valient with God. Gen. 35</i>.",
+              "text": "This patriarch firſt called <i>Iacob</i> ſignifying <i>ſupplater</i> was afterward called <i>Iſrael</i>, that is, <i>Seing God</i>, or <i>valient vvith God. Gen.</i> 35.",
               "kind": "gloss"
             }
           ]
@@ -311,7 +318,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Either this man had two names, or there is error in the laſt letter, here, or <i>Ioſue, 7</i>.",
+              "text": "Either this man had two names, or there is error in the laſt letter, here, or <i>Ioſue,</i> 7.",
               "kind": "gloss"
             }
           ]
@@ -362,7 +369,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Otherwiſe called Calubi, <i>v. 9</i>.",
+              "text": "Otherwiſe called Calubi, <i>v.</i> 9.",
               "kind": "gloss"
             }
           ]
@@ -396,7 +403,7 @@
         },
         {
           "verse": 24,
-          "text": "And when Heſron was dead: Caleb went in to Ephrata. Heſron alſo had to wife Abia who bare him Ashur the father of Thecua."
+          "text": "And when Heſron was dead: Caleb went in to Ephrata. Heſron alſo had to wife Abia who bare him Aſhur the father of Thecua."
         },
         {
           "verse": 25,
@@ -513,7 +520,8 @@
             {
               "label": "1",
               "text": "<i>dwellings, or reſting places</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -534,10 +542,82 @@
         },
         {
           "verse": 55,
-          "text": "The kinredes alſo of the ſcribes dwelling in Iabes, ſinging and founding, and abyding in tabernacles. Theſe are the Cineites, which came from heate of the father of the houſe of Rechab."
+          "text": "The kinredes alſo of the ſcribes dwelling in Iabes, ſinging and ſounding, and abyding in tabernacles. Theſe are the Cineites, which came from heate of the father of the houſe of Rechab."
         }
       ],
-      "summary": "The names of Iſraels twelue ſonnes. 3. The geneologie of Iuda, firſt in the right line to Dauid, the ſeuenth ſonne of Iſai: 16. then other genealogies of the ſame Iuda."
+      "summary": "The names of Iſraels twelue ſonnes. 3. The geneologie of Iuda, firſt in the right line to Dauid, the ſeuenth ſonne of Iſai: 16. then other genealogies of the ſame Iuda.",
+      "articles": [
+        {
+          "title": "ANNOTATIONS.",
+          "text": "BECAVSE in diuers holie Scriptures, and eſpecialy in theſe bookes of Paralipomenon, manie difficulties occurre concerning diuers perſons, and places; as alſo<mn>[1]</mn> differences of numbers, and times; in reconciling wherof the holie Fathers and Doctors haue much laboured, making ſometimes large commentaries to ſatisfie them ſelues, and other diligent ſearchers of the truth, & to remoue the obloquies of detractors from the authoritie of holie Scripture, whoſe learned explications of ſuch obſcurities if we ſhould cite, it would be ouer long, and contratie to our purpoſe of brief Annotations; here once for often, we wil preſent to the vulgar reader, certaine cleare and ordinarie rules, by which the learned Diuines do reconcile ſuch apparent contradictions.\nFirſt, it is euident by ſundrie examples, that manie perſons, places, and ſome<mn>[2]</mn> other thinges had diuers names, & ſo are ſometimes called by one name, ſometimes by an other. Secondly (which is more common) manie were called by the ſame names, and ſo muſt be diſtinguiſhed by the differences of times, places, qualities, or other circumſtances. Thirdly, in genealogies and other hiſtories, children are not alwaies called the ſonnes, or daughters of their natural<mn>[3]</mn> parentes, but ſometimes of legal fathers; and ſometimes alſo of thoſe that<mn>[4]</mn> <mn>[5]</mn> adopted them for their children; and ſometimes of their grandfathers, or<mn>[6]</mn> former progenitors. Fourthly, ſometime for myſterie ſake, an other number<mn>[7]</mn> is expreſſed, being true in the myſtical ſenſe, differing from the preciſe number according to the hiſtorie. As in the genealogie of Chriſt the Euangeliſt<mn>[8]</mn> counteth thriſe fourtene generations from Abraham to our Sauiour, differing from the hiſtorie of the old Teſtament. Fiftly; euen in the hiſtorie it<mn>[9]</mn> ſelf, ſometimes holie Scripture counteth only the greater numbers, ommitting<mn>[10]</mn> the leſſer, and in ſome other addeth alſo the odde numbers, Sixtly, the Scriptures ſpeake often by tropes, as mentioning part for the whole, or the whole for the part; ſo by the figure Synechdoche, Chriſt is ſaid to haue bene three dayes dead, that is, one whole day and part of other two. And ſome king liuing or reigning ſo manie yeares and part of an other, and his ſucceſſour reigning the other part, ech part is countend to each of them for a whole yeare, and ſo a yeare is added, more then is in the preciſe number. Seuenthly, ſometimes the<mn>[11]</mn> ſonnes reigned together with their fathers, as Ioathan reigned his father Ozias yet liuing. 4. Reg. 15. & ſo both their reignes are ſometimes counted, ſometimes their ſeueral yeares, as euerie one reigned alone. Eightly. the times of vacances,<mn>[12]</mn> in the gouernment of the Iudges, reignes of kinges, and the like, are ſometimes omitted in calculation, ſometimes adioyned to the predeceſſor, or ſucceſſor. Ninthly, ſometimes the holy Scripture mentioneth the only time that<mn>[13]</mn> one liued or reigned wel. as it were blotting out the reſt with obliuion. So Saul is ſayd to haue reigned two yeares (1. Reg 13.) VVho wel and euil reigned much longer. Tenthly, by error in writing, wordes, names, and eſpecially numbers<mn>[14]</mn> may eaſely be changed, and can not eaſely be corrected. By theſe or other like meanes, al the holie Scriptures may be defended, though none ought to preſume by his priuate ſpirit, to vnderſtand and expound al Sciptures; which are<mn>[15]</mn> hard not only by reaſon of their profound ſenſe, ſurpaſſing mans natural capacitie, but alſo for that in outward apparence, ſometimes there ſeeme to be contradictions, but in dede neither are, nor can be vttered by the Holie Ghoſt, the Spirit of truth, Inditer of the whole ſacred Bible. And therfore we muſt relie<mn>[16]</mn> vpon Gods Spirit, ſpeaking in his ſpouſe the Church, commended vnto vs by thoſe Scriptures, wherof we are ſufficiently aſſured.",
+          "notes": [
+            {
+              "marker": 1,
+              "text": "Differences of names, numbers, & times, found in holie ſcriptures, make them hard to be vnderſtood."
+            },
+            {
+              "marker": 2,
+              "text": "Diuers meanes to reconcile ſeming contradictions in holie ſcriptures."
+            },
+            {
+              "marker": 3,
+              "text": "1."
+            },
+            {
+              "marker": 4,
+              "text": "2."
+            },
+            {
+              "marker": 5,
+              "text": "Luc. 3."
+            },
+            {
+              "marker": 6,
+              "text": "3."
+            },
+            {
+              "marker": 7,
+              "text": "4."
+            },
+            {
+              "marker": 8,
+              "text": "Mat. 1."
+            },
+            {
+              "marker": 9,
+              "text": "5."
+            },
+            {
+              "marker": 10,
+              "text": "6."
+            },
+            {
+              "marker": 11,
+              "text": "7"
+            },
+            {
+              "marker": 12,
+              "text": "8."
+            },
+            {
+              "marker": 13,
+              "text": "9."
+            },
+            {
+              "marker": 14,
+              "text": "10."
+            },
+            {
+              "marker": 15,
+              "text": "Not priuate but publique ſpirit of the Church expounder of holie Scripture."
+            },
+            {
+              "marker": 16,
+              "text": "2. Pet. 1. v. 20."
+            }
+          ]
+        }
+      ]
     },
     {
       "chapter": 3,
@@ -604,7 +684,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "S. Matthew omitteth this Ioakim, and counteth Iechonias as the ſonne of Ioſias. The ſame Ieconias was alſo otherwiſe called Ioachin. <i>4 Reg. 24. v. 6. & 25. v. 27. S. Hierom. li. 1. in Matth</i>.",
+              "text": "S. Matthew omitteth this Ioakim, and counteth Iechonias as the ſonne of Ioſias. The ſame Ieconias was alſo otherwiſe called Ioachin. 4 <i>Reg.</i> 24. <i>v.</i> 6. & 25. <i>v.</i> 27. <i>S. Hierom. li.</i> 1. <i>in Matth</i>.",
               "kind": "gloss"
             }
           ]
@@ -639,7 +719,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Semeia with his fiue ſonnes are counted ſix ſonnes of Sechenias, though Semeia only was his proper ſonne, the other his nephewes. <i>See annotation. ch. 1. num. 3</i>.",
+              "text": "Semeia with his fiue ſonnes are counted ſix ſonnes of Sechenias, though Semeia only was his proper ſonne, the other his nephewes. <i>See annotation. ch.</i> 1. <i>num.</i> 3.",
               "kind": "gloss"
             }
           ]
@@ -653,7 +733,7 @@
           "text": "The ſonnes of Elioenai, Oduia, and Eliaſub, and Pheleia, and Accub, and Iohanan, and Dalaia, and Anani, ſeuen."
         }
       ],
-      "summary": "The ſonnes of King Dauid. 10. The line of the Kinges of Iuda from Salomon to Ioſias. 15. With diuers generations of the ſame Ioſias."
+      "summary": "The ſonnes of King Dauid. 10. The line of the Kinges of Iuda from Salomon to Ioſias. 15. with diuers generations of the ſame Ioſias."
     },
     {
       "chapter": 4,
@@ -688,7 +768,7 @@
         },
         {
           "verse": 8,
-          "text": "And Cos begat Anob, and Soboba, and the kinred of Aharehel the ſonne of Arum."
+          "text": "And Cos begat Anob, and Soboba, and the kinred of Aharchel the ſonne of Arum."
         },
         {
           "verse": 9,
@@ -700,7 +780,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "In ioyning a vow to his prayer he imitated holie Iacob. <i>Gen. 28</i>. And they both deſired temporal thinges for the better ſeruing of God, & aduancing his glorie; eſpecially that they might be aſſiſted with grace not to yeld to tentations, nor ſinne of malice.",
+              "text": "In ioyning a vow to his prayer he imitated holie Iacob. <i>Gen.</i> 28. And they both deſired temporal thinges for the better ſeruing of God, & aduancing his glorie; eſpecially that they might be aſſiſted with grace not to yeld to tentations, nor ſinne of malice.",
               "kind": "gloss"
             }
           ]
@@ -830,11 +910,11 @@
         },
         {
           "verse": 40,
-          "text": "And they found fatte paſtutes, and very good, and a countrie very large and quiet and fruiteful, in the which before had dwelt the ſtocke of Cham."
+          "text": "And they found fatte paſtures, and very good, and a countrie very large and quiet and fruiteful, in the which before had dwelt the ſtocke of Cham."
         },
         {
           "verse": 41,
-          "text": "Theſe therfore, whom before we deſcribed by name, came in the dayes of Ezechias the king of Iuda: and they ſtroke their tabernales, and the inhabitantes that were found there, & cleane deſtroyed them vntil this preſent day: and they dwelt for them, becauſe they found there moſt fatte paſtures."
+          "text": "Theſe therfore, whom before we deſcribed by name, came in the dayes of Ezechias the king of Iuda: and they ſtroke their tabernacles, and the inhabitantes that were found there, & cleane deſtroyed them vntil this preſent day: and they dwelt for them, becauſe they found there moſt fatte paſtures."
         },
         {
           "verse": 42,
@@ -856,7 +936,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "See annotations; <i>Gen. 49. nu. 4</i>.",
+              "text": "See annotations; <i>Gen.</i> 49. <i>nu.</i> 4.",
               "kind": "gloss"
             }
           ]
@@ -895,7 +975,7 @@
         },
         {
           "verse": 10,
-          "text": "And in the daies of Saul they fought agaynſt the Agarenes, and ſtewe them, and dwelt for them in their tabernacles, in al the quarter, that looketh to the Eaſt of Galaad."
+          "text": "And in the daies of Saul they fought agaynſt the Agarenes, and ſlewe them, and dwelt for them in their tabernacles, in al the quarter, that looketh to the Eaſt of Galaad."
         },
         {
           "verse": 11,
@@ -927,7 +1007,7 @@
         },
         {
           "verse": 18,
-          "text": "The children of Ruben, and of Gad, and of halſe the tribe of Manaſſes, men of warre, carying sheildes, & ſwordes, and bending the bow, and taught to battels, four and fourtie thouſand, and ſeuen hundred threeſcore going forth to fight."
+          "text": "The children of Ruben, and of Gad, and of halfe the tribe of Manaſſes, men of warre, carying ſheildes, & ſwordes, and bending the bow, and taught to battels, four and fourtie thouſand, and ſeuen hundred threeſcore going forth to fight."
         },
         {
           "verse": 19,
@@ -954,7 +1034,7 @@
         },
         {
           "verse": 23,
-          "text": "Alſo the children of the halſe tribe of Manaſſes poſſeſſed the land, from the coſtes of Baſan vnto Baal, Hermon, and Sanir, and mount Hermon, for the number was great."
+          "text": "Alſo the children of the halfe tribe of Manaſſes poſſeſſed the land, from the coſtes of Baſan vnto Baal, Hermon, and Sanir, and mount Hermon, for the number was great."
         },
         {
           "verse": 24,
@@ -962,7 +1042,7 @@
         },
         {
           "verse": 25,
-          "text": "But they forſooke the God of their ſathers, and fornicated after the goddes of the peoples of the land, whom God tooke away before them."
+          "text": "But they forſooke the God of their fathers, and fornicated after the goddes of the peoples of the land, whom God tooke away before them."
         },
         {
           "verse": 26,
@@ -992,7 +1072,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "The lineal ſucceſſion of Hiegh prieſtes from Aaron to the captiuitie in Babylon. <i>Nicephorus counteth ſome others among theſe. li. 2. c. 4. Ioſephus alſo differeth from this eatalogue. li. 10. c. 11</i>.",
+              "text": "The lineal ſucceſſion of Hiegh prieſtes from Aaron to the captiuitie in Babylon. <i>Nicephorus counteth ſome others among theſe. li.</i> 2. <i>c.</i> 4. <i>Ioſephus alſo differeth from this eatalogue. li.</i> 10. <i>c.</i> 11.",
               "kind": "gloss"
             }
           ]
@@ -1099,7 +1179,7 @@
         },
         {
           "verse": 28,
-          "text": "The ſonnes of Samuel: the firſt begotten Vaſſeni, and Abia."
+          "text": "The ſonnes of Samuel: the firſt begotten Vaſleni, and Abia."
         },
         {
           "verse": 29,
@@ -1203,7 +1283,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "In Sadoc. <i>(3. Reg. 2</i>.) the high prieſthood was reduced to the line of Eleazar which by Gods ordinance was tranſlated to Heli of Ithamars line but ſtil continued in the line of Aaron. The reſt of Sadochs line by Achimaas &c. to Ioſedech in the captiuitie appeareth before. <i>v. 9. ad 15</i>.",
+              "text": "In Sadoc. (3. <i>Reg.</i> 2.) the high prieſthood was reduced to the line of Eleazar which by Gods ordinance was tranſlated to Heli of Ithamars line but ſtil continued in the line of Aaron. The reſt of Sadochs line by Achimaas &c. to Ioſedech in the captiuitie appeareth before. <i>v.</i> 9. <i>ad</i> 15.",
               "kind": "gloss"
             }
           ]
@@ -1238,7 +1318,7 @@
         },
         {
           "verse": 61,
-          "text": "And to the children of Caath the reſidue of their kinred they gaue of the halſe tribe of Manaſſes in poſſeſſion ten cities."
+          "text": "And to the children of Caath the reſidue of their kinred they gaue of the halfe tribe of Manaſſes in poſſeſſion ten cities."
         },
         {
           "verse": 62,
@@ -1352,7 +1432,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "<i>Gen.46</i>. this third ſonne is called Asbel: & ſeuen more are there recited. And ſo in the reſt is much difference: but al may be reconciled by ſuch rules as are noted. <i>chap.1</i>.",
+              "text": "<i>Gen.</i>46. this third ſonne is called Asbel: & ſeuen more are there recited. And ſo in the reſt is much difference: but al may be reconciled by ſuch rules as are noted. <i>chap.</i>1.",
               "kind": "gloss"
             }
           ]
@@ -1395,7 +1475,7 @@
         },
         {
           "verse": 16,
-          "text": "And Maacha the wife of Machir bare a ſonne, and she called his name Phares: moreouer the name of his brother, was Sares: and his ſonnes, Vlam, and Recen."
+          "text": "And Maacha the wife of Machir bare a ſonne, and ſhe called his name Phares: moreouer the name of his brother, was Sares: and his ſonnes, Vlam, and Recen."
         },
         {
           "verse": 17,
@@ -1714,11 +1794,11 @@
         },
         {
           "verse": 8,
-          "text": "and Iobania the ſonne of Ieroham: and Ela the ſonne of Ozi, the ſonne of Mochori: and Moſollam the ſonne of Saphatias, the ſonne of Rahuel,"
+          "text": "and Iobania the ſonne of Ieroham: and Ela the ſonne of Ozi, the ſonne of Mochori: and Moſollam the ſonne of Saphatias, the ſonne of Rahuel, the ſonne of Iebania,"
         },
         {
           "verse": 9,
-          "text": "the ſonne of Iebania, and their brethren by their families, nine hundred fiftie ſix. Al theſe princes of their kinredes by the houſes of their fathers."
+          "text": "and their brethren by their families, nine hundred fiftie ſix. Al theſe princes of their kinredes by the houſes of their fathers."
         },
         {
           "verse": 10,
@@ -1872,7 +1952,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The ſecond part. King Saul and all his family overthrown.",
+              "text": "The ſecond part. King Saul and al his familie ouerthrowne.",
               "kind": "head"
             }
           ]
@@ -1883,7 +1963,7 @@
         },
         {
           "verse": 3,
-          "text": "And the battel grewc ſore agaynſt Saul, and the archers fouud him, and wounded him with arrowes."
+          "text": "And the battel grewc ſore agaynſt Saul, and the archers found him, and wounded him with arrowes."
         },
         {
           "verse": 4,
@@ -1891,7 +1971,7 @@
         },
         {
           "verse": 5,
-          "text": "Which wheu his harnes bearer had ſeene, to witte, that Saul was dead, him ſelf alſo fel vpon his ſword, aud died."
+          "text": "Which when his harnes bearer had ſeene, to witte, that Saul was dead, him ſelf alſo fel vpon his ſword, aud died."
         },
         {
           "verse": 6,
@@ -1899,7 +1979,7 @@
         },
         {
           "verse": 7,
-          "text": "Which when the men of Iſrael had ſene, that dwelt in the chainpayne, they fled: and Saul and his ſonnes being dead, they forſooke their cities, and were diſpetſed hither and thither: and the Philiſthijms came, and dwelt in them."
+          "text": "Which when the men of Iſrael had ſene, that dwelt in the chainpayne, they fled: and Saul and his ſonnes being dead, they forſooke their cities, and were diſperſed hither and thither: and the Philiſthijms came, and dwelt in them."
         },
         {
           "verse": 8,
@@ -1907,7 +1987,7 @@
         },
         {
           "verse": 9,
-          "text": "And when they had ſpoyled him, and cut of his head, and ſtripped him of his armour, they ſent into their land, that it ſhould be caried abour, and should be shewed in the temples of the Idols, and to the people:"
+          "text": "And when they had ſpoyled him, and cut of his head, and ſtripped him of his armour, they ſent into their land, that it ſhould be caried about, and ſhould be ſhewed in the temples of the Idols, and to the people:"
         },
         {
           "verse": 10,
@@ -1927,7 +2007,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "He offered Sancrifice on an Altar without warrant <i>1. Reg. 13</i>. And deſtroyed not the Amalacites, as he was commanded. <i>1. Reg. 15</i>,",
+              "text": "He offered Sancrifice on an Altar without warrant 1. <i>Reg.</i> 13. And deſtroyed not the Amalacites, as he was commanded. 1. <i>Reg.</i> 15,",
               "kind": "gloss"
             }
           ]
@@ -1948,14 +2028,14 @@
           "notes": [
             {
               "label": "1",
-              "text": "The third part. King David'ſ reign and his ſpecial acts.",
+              "text": "The third part. King David'ſ reigne and his ſpecial actes.",
               "kind": "head"
             }
           ]
         },
         {
           "verse": 2,
-          "text": "Yeſterday alſo, and the day before when Saul as yet reigned, thou waſt he that didſt leade out and leade in Iſrael: for to thee our Lord thy God ſayd: Thou shalt feede my people Iſrael, and thou shalt be prince ouer it."
+          "text": "Yeſterday alſo, and the day before when Saul as yet reigned, thou waſt he that didſt leade out and leade in Iſrael: for to thee our Lord thy God ſayd: Thou ſhalt feede my people Iſrael, and thou ſhalt be prince ouer it."
         },
         {
           "verse": 3,
@@ -1971,7 +2051,7 @@
         },
         {
           "verse": 6,
-          "text": "and he ſayd: Euerie one that shal among the firſt ſtrike the Iebuſeite, shal be the prince and chiefe captayne. Ioab therfore the ſonne of Saruia went vp firſt, and was made the prince."
+          "text": "and he ſayd: Euerie one that ſhal among the firſt ſtrike the Iebuſeite, ſhal be the prince and chiefe captayne. Ioab therfore the ſonne of Saruia went vp firſt, and was made the prince."
         },
         {
           "verse": 7,
@@ -2023,7 +2103,7 @@
         },
         {
           "verse": 19,
-          "text": "ſaying: God forbid that in the ſight of my God I should doe this, and ſhould drinke the bloud of theſe men: becauſe in the peril of their liues they haue brought me the water. And for this cauſe he would not drinke. Theſe thinges did the three moſt valiantes."
+          "text": "ſaying: God forbid that in the ſight of my God I ſhould doe this, and ſhould drinke the bloud of theſe men: becauſe in the peril of their liues they haue brought me the water. And for this cauſe he would not drinke. Theſe thinges did the three moſt valiantes."
         },
         {
           "verse": 20,
@@ -2039,7 +2119,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Two ſtout men of Moab, as if they had benne lions. <i>2. Reg. 23. v. [20</i>.]",
+              "text": "Two ſtout men of Moab, as if they had benne lions. 2. <i>Reg.</i> 23. <i>v. [</i>20.]",
               "kind": "gloss"
             }
           ]
@@ -2138,7 +2218,7 @@
         },
         {
           "verse": 46,
-          "text": "Eliel a Mahumite, and Ictibai, and Ioſaia the ſonnes of Elnaim, and Iethma a Moabite, Eliel, and Obed, and Iaſiel of Maſobia."
+          "text": "Eliel a Mahumite, and Ieribai, and Ioſaia the ſonnes of Elnaim, and Iethma a Moabite, Eliel, and Obed, and Iaſiel of Maſobia."
         }
       ],
       "summary": "Dauid is elected and annointed king. 5. He ouerthroweth the Iebuſites taking the towre of Sion in Ieruſalem, and proſpereth. 10. His valiant men, and their heroical actes are recited. 17. He deſiring water from the ciſterne of Bethleem, wil not drink it, but offereth it in ſacrifice, becauſe it is brought with danger of his valiant mens liues. 20. Other valiant men of the ſecond order, are likewiſe recited."
@@ -2176,7 +2256,7 @@
         },
         {
           "verse": 8,
-          "text": "Yea and of Gaddi alſo there fled to Dauid, when he lay hid in the deſert moſt valiant men, and the beſt warriers, holding sheild and ſpeare: their faces as the faces of a lion, nd ſwift as the roebuckes on the mountaynes:"
+          "text": "Yea and of Gaddi alſo there fled to Dauid, when he lay hid in the deſert moſt valiant men, and the beſt warriers, holding ſheild and ſpeare: their faces as the faces of a lion, nd ſwift as the roebuckes on the mountaynes:"
         },
         {
           "verse": 9,
@@ -2196,7 +2276,7 @@
         },
         {
           "verse": 13,
-          "text": "Ierenias the tenth, Machbani the eleuenth,"
+          "text": "Ieremias the tenth, Machbani the eleuenth,"
         },
         {
           "verse": 14,
@@ -2236,7 +2316,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "An armie of manie good men, wel diſpoſed in order and concord, is called <i>the armie of God</i>, like the great numbe rfo Angels, which to vs <i>are innumerable. Iob. 25</i>.",
+              "text": "An armie of manie good men, wel diſpoſed in order and concord, is called <i>the armie of God</i>, like the great numbe rfo Angels, which to vs <i>are innumerable. Iob.</i> 25.",
               "kind": "gloss"
             }
           ]
@@ -2247,7 +2327,7 @@
         },
         {
           "verse": 24,
-          "text": "The children of Iuda bearing shield and ſpeare, ſix thouſand eight hundred wel appoynted to battel."
+          "text": "The children of Iuda bearing ſhield and ſpeare, ſix thouſand eight hundred wel appoynted to battel."
         },
         {
           "verse": 25,
@@ -2287,7 +2367,7 @@
         },
         {
           "verse": 34,
-          "text": "And of Nepthali, commanders a thouſand: and with them furnished with shield and ſpeare, ſeuen and thirtie thouſand."
+          "text": "And of Nepthali, commanders a thouſand: and with them furnished with ſhield and ſpeare, ſeuen and thirtie thouſand."
         },
         {
           "verse": 35,
@@ -2303,7 +2383,7 @@
         },
         {
           "verse": 38,
-          "text": "Al theſe men of warre wel appoynted to fight, with perfect hart came into Hebron, to make Dauid King ouer al Iſrael: yea and al the reſt of Iſrael, were of one hart, that Dauid should be made king."
+          "text": "Al theſe men of warre wel appoynted to fight, with perfect hart came into Hebron, to make Dauid King ouer al Iſrael: yea and al the reſt of Iſrael, were of one hart, that Dauid ſhould be made king."
         },
         {
           "verse": 39,
@@ -2373,7 +2453,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Obededom was a Leuite, ( <i>c. 15. v. 18</i>. ) and therfore more mete to kepe the arke:",
+              "text": "Obededom was a Leuite, ( <i>c.</i> 15. <i>v.</i> 18. ) and therfore more mete to kepe the arke:",
               "kind": "gloss"
             },
             {
@@ -2388,7 +2468,7 @@
           "text": "Therfore the Arke of God remayned in the houſe of Obededom three monethes: & our Lord bleſſed his houſe, and al thinges that he had."
         }
       ],
-      "summary": "The Arke is brought from Abinadabs houſe, 8. Dauid and others dancing before it. 9. Oza for touching it is ſtrooken dead. 13. Wherupon Dauid fearing to bring it to Ieruſalem, it remayneth three monethes in the houſe of Obededom."
+      "summary": "The Arke is brought from Abinadabs houſe, 8. Dauid and others dancing before it. 9. Oza for touching it is ſtrooken dead. 13. VVherupon Dauid fearing to bring it to Ieruſalem, it remayneth three monethes in the houſe of Obededom."
     },
     {
       "chapter": 14,
@@ -2399,7 +2479,7 @@
         },
         {
           "verse": 2,
-          "text": "And Dauid knew that our Lord had eſtablished him to be king ouer Iſrael, and that his kingdom was exalted ouer his people Iſrael."
+          "text": "And Dauid knew that our Lord had eſtabliſhed him to be king ouer Iſrael, and that his kingdom was exalted ouer his people Iſrael."
         },
         {
           "verse": 3,
@@ -2451,7 +2531,7 @@
         },
         {
           "verse": 15,
-          "text": "And when thou shalt heare the ſound of one going in the toppe of the pearetrees, then shalt thou yſſue forth to battel. For God is gone forth before thee, to ſtrike the campe of the Philiſthijms."
+          "text": "And when thou ſhalt heare the ſound of one going in the toppe of the pearetrees, then ſhalt thou yſſue forth to battel. For God is gone forth before thee, to ſtrike the campe of the Philiſthijms."
         },
         {
           "verse": 16,
@@ -2462,7 +2542,7 @@
           "text": "And the name of Dauid was bruited in al countries, and our Lord gaue the dreade of him ouer al nations."
         }
       ],
-      "summary": "King Dauid prouideth timber, and workmen to build his owne houſe. 3. marieth more wiues, and hath manie children; 8. ouerthroweth the Philiſtians, 15. twiſe,"
+      "summary": "King Dauid prouideth timber, and workmen to build his owne houſe. 3. marieth more wiues, and hath manie children; 8. ouerthroweth the Philiſtians, 13. twiſe,"
     },
     {
       "chapter": 15,
@@ -2525,11 +2605,11 @@
         },
         {
           "verse": 15,
-          "text": "And the ſonnes of Leui tooke the Arke of God, as Moyſes had commanded, according to the word of our Lord, vpon their shoulders, on barres."
+          "text": "And the ſonnes of Leui tooke the Arke of God, as Moyſes had commanded, according to the word of our Lord, vpon their ſhoulders, on barres."
         },
         {
           "verse": 16,
-          "text": "And Dauid ſayd to the princes of the Leuites, that they should appoynt of their brethren ſinging men on muſical inſtrumentes, to witte, on nables, & harpes, and cymbals, that the ſound of ioy might reſound on high."
+          "text": "And Dauid ſayd to the princes of the Leuites, that they ſhould appoynt of their brethren ſinging men on muſical inſtrumentes, to witte, on nables, & harpes, and cymbals, that the ſound of ioy might reſound on high."
         },
         {
           "verse": 17,
@@ -2577,7 +2657,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "An other linen garment vſed by prophetes, ſuch as Samuel did weare being a child <i>1. Reg. 2</i>.",
+              "text": "An other linen garment vſed by prophetes, ſuch as Samuel did weare being a child 1. <i>Reg.</i> 2.",
               "kind": "gloss"
             }
           ]
@@ -2588,10 +2668,10 @@
         },
         {
           "verse": 29,
-          "text": "And when the Arke of the couenant of our Lord was come vnto the citie of Dauid, Michol the daughter of Saul looking forth through a window, ſaw Dauid the king dancing and playing, and she deſpiſed him in her hart."
+          "text": "And when the Arke of the couenant of our Lord was come vnto the citie of Dauid, Michol the daughter of Saul looking forth through a window, ſaw Dauid the king dancing and playing, and ſhe deſpiſed him in her hart."
         }
       ],
-      "summary": "VVith ſolennitie the Arke is brought into Ieruſalem, caried by the Prieſtes and Leuites, 16. with muſick of diuers ſortes, 26. Sacrifice of thankeſgeuing is offered. 29. Michol derideth Dauids deuotion."
+      "summary": "VVith ſolennitie the Arke is brought into Ieruſalem, caried by the Prieſtes and Leuites, 16. With muſick of diuers ſortes, 26. Sacrifice of thankeſgeuing is offered. 29. Michol derideth Dauids deuotion."
     },
     {
       "chapter": 16,
@@ -2602,7 +2682,7 @@
         },
         {
           "verse": 2,
-          "text": "And when Dauid had finished offering holocauſtes, and pacifiques, he <na>(a)</na> bleſſed the people in the name of our Lord.",
+          "text": "And when Dauid had finiſhed offering holocauſtes, and pacifiques, he <na>(a)</na> bleſſed the people in the name of our Lord.",
           "notes": [
             {
               "label": "a",
@@ -2617,11 +2697,11 @@
         },
         {
           "verse": 4,
-          "text": "And he <na>(b)</na> appoynted before the Arke of our Lord of the Leuites, that should miniſter, and ſhould remember his workes, & glorifie, and prayſe our Lord the God of Iſrael:",
+          "text": "And he <na>(b)</na> appoynted before the Arke of our Lord of the Leuites, that ſhould miniſter, and ſhould remember his workes, & glorifie, and prayſe our Lord the God of Iſrael:",
           "notes": [
             {
               "label": "b",
-              "text": "That he alſo diſpoſed certaine offices of Leuites was by ſpecial priuilege, which was no preiudice to the hiegh prieſts authoritie, for ſuperior powre is proued by Gods inſtitution, rather then by factes, either of good men, which do manie thinges by way of diſpenſation, or of euil vſurping whithout warrant, that to them perteyneth not. For it is clere that God inſtituted ſupreme ſpiritual powre in the high prieſt. <i>Deut. 17</i>. And al kinges and temporal princes are to receiue the law at the prieſtes hand. <i>ibidem. v. 18</i>. Eleazar the high prieſt was oppointed to conſult our Lord for Ioſue, <i>Nu. 27</i>: Finally by Gods ordinance, <i>the law of truth was in the mouth of prieſtes. Malac. 2</i>.",
+              "text": "That he alſo diſpoſed certaine offices of Leuites was by ſpecial priuilege, which was no preiudice to the hiegh prieſts authoritie, for ſuperior powre is proued by Gods inſtitution, rather then by factes, either of good men, which do manie thinges by way of diſpenſation, or of euil vſurping whithout warrant, that to them perteyneth not. For it is clere that God inſtituted ſupreme ſpiritual powre in the high prieſt. <i>Deut.</i> 17. And al kinges and temporal princes are to receiue the law at the prieſtes hand. <i>ibidem. v.</i> 18. Eleazar the high prieſt was appointed to conſult our Lord for Ioſue, <i>Nu.</i> 27: Finally by Gods ordinance, <i>the lavv of truth vvas in the mouth of prieſtes. Malac.</i> 2.",
               "kind": "gloss"
             }
           ]
@@ -2705,7 +2785,7 @@
         },
         {
           "verse": 23,
-          "text": "Sing ye to our Lord al the earth: shew forth from day to day his ſaluation. <cr>[1]</cr>",
+          "text": "Sing ye to our Lord al the earth: ſhew forth from day to day his ſaluation. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Pſa. 95."
@@ -2714,7 +2794,7 @@
         },
         {
           "verse": 24,
-          "text": "Tel his glorie among the gentiles: among al peoles his meruelous workes."
+          "text": "Tel his glorie among the gentiles: among al peoples his meruelous workes."
         },
         {
           "verse": 25,
@@ -2750,7 +2830,7 @@
         },
         {
           "verse": 33,
-          "text": "Then shal the trees of the foreſt prayſe before our Lord: becauſe he is come to iudge the earth."
+          "text": "Then ſhal the trees of the foreſt prayſe before our Lord: becauſe he is come to iudge the earth."
         },
         {
           "verse": 34,
@@ -2783,7 +2863,7 @@
         },
         {
           "verse": 40,
-          "text": "that they should offer holocauſtes to our Lord vpon the altar of holocauſt continually, morning and euening, according to al thinges that are writen in the law of our Lord, which he commanded Iſrael."
+          "text": "that they ſhould offer holocauſtes to our Lord vpon the altar of holocauſt continually, morning and euening, according to al thinges that are writen in the law of our Lord, which he commanded Iſrael."
         },
         {
           "verse": 41,
@@ -2817,7 +2897,7 @@
         },
         {
           "verse": 4,
-          "text": "Goe, and ſpeake to Dauid my ſeruant: Thus ſayth our Lord: Thou shalt not build me a houſe to dwel in."
+          "text": "Goe, and ſpeake to Dauid my ſeruant: Thus ſayth our Lord: Thou ſhalt not build me a houſe to dwel in."
         },
         {
           "verse": 5,
@@ -2829,7 +2909,7 @@
         },
         {
           "verse": 7,
-          "text": "Now therfore ſo ſhalt thou ſpeake to my ſeruant Dauid: Thus ſayeth the Lord of hoſtes: I tooke thee, when in the paſtures thou dideſt folow the flocke, that thou shouldeſt be prince of my people Iſrael."
+          "text": "Now therfore ſo ſhalt thou ſpeake to my ſeruant Dauid: Thus ſayeth the Lord of hoſtes: I tooke thee, when in the paſtures thou dideſt folow the flocke, that thou ſhouldeſt be prince of my people Iſrael."
         },
         {
           "verse": 8,
@@ -2837,7 +2917,7 @@
         },
         {
           "verse": 9,
-          "text": "And I haue geuen a place to my people Iſrael: it shal be planted, and shal dwel therin, and shal be moued no more, neither ſhal the children of iniquitie conſume them, as from the beginning,"
+          "text": "And I haue geuen a place to my people Iſrael: it ſhal be planted, and ſhal dwel therin, and ſhal be moued no more, neither ſhal the children of iniquitie conſume them, as from the beginning,"
         },
         {
           "verse": 10,
@@ -2845,14 +2925,14 @@
           "notes": [
             {
               "label": "a",
-              "text": "That is continew and preſerue thy ſeede, and familie as we ſee it performed euen to the B. virgin Marie, and Chriſt of the houſe of Dauid. <i>Mat. 1. Luc.2,3</i>.",
+              "text": "That is continew and preſerue thy ſeede, and familie as we ſee it performed euen to the B. virgin Marie, and Chriſt of the houſe of Dauid. <i>Mat.</i> 1. <i>Luc.</i>2,3.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 11,
-          "text": "And when thou ſhalt haue accomplished thy daies to goe to thy fathers, I wil rayſe vp thy ſeede after thee, which shalbe of thy children: and I wil eſtablish his kingdom."
+          "text": "And when thou ſhalt haue accomplished thy daies to goe to thy fathers, I wil rayſe vp thy ſeede after thee, which ſhalbe of thy children: and I wil eſtabliſh his kingdom."
         },
         {
           "verse": 12,
@@ -2916,10 +2996,10 @@
         },
         {
           "verse": 27,
-          "text": "And thou haſt begunne to bleſſe the houſe of thy ſeruant, that it be alwaies before thee: for thee ô Lord bleſſing it, it shal be bleſſed for euer."
+          "text": "And thou haſt begunne to bleſſe the houſe of thy ſeruant, that it be alwaies before thee: for thee ô Lord bleſſing it, it ſhal be bleſſed for euer."
         }
       ],
-      "summary": "Dauid determining to build a Temple, 11. is admonished by Nathan the prophet, that not he, but his ſonne, shal build it; and be eſtablished in the kingdom. 16. Dauid extolleth Gods benignitie towards him, and the people."
+      "summary": "Dauid determining to build a Temple, 11. is admonished by Nathan the prophet, that not he, but his ſonne, sbal build it; and be eſtablished in the kingdom. 16. Dauid extolleth Gods benignitie towards him, and the people."
     },
     {
       "chapter": 18,
@@ -2991,7 +3071,7 @@
         },
         {
           "verse": 13,
-          "text": "and he appoynted a garryſon in Edom, that Idumea should ſerue Dauid: and our Lord ſaued Dauid in al thinges, to which he went."
+          "text": "and he appoynted a garryſon in Edom, that Idumea ſhould ſerue Dauid: and our Lord ſaued Dauid in al thinges, to which he went."
         },
         {
           "verse": 14,
@@ -3034,11 +3114,11 @@
         },
         {
           "verse": 4,
-          "text": "Therfore Hanon made the ſeruantes of Dauid balde, and shaued them, and cut away their cotes from the buttockes to the feete, and ſent them away."
+          "text": "Therfore Hanon made the ſeruantes of Dauid balde, and ſhaued them, and cut away their cotes from the buttockes to the feete, and ſent them away."
         },
         {
           "verse": 5,
-          "text": "Who when they were gone, and had ſent word to Dauid, he ſent to meete them (for they had ſuſteyned great reproch) and commanded them to tarie in Iericho, til their beard growe, and then they should returne."
+          "text": "Who when they were gone, and had ſent word to Dauid, he ſent to meete them (for they had ſuſteyned great reproch) and commanded them to tarie in Iericho, til their beard grewe, and then they ſhould returne."
         },
         {
           "verse": 6,
@@ -3066,7 +3146,7 @@
         },
         {
           "verse": 12,
-          "text": "And he ſayd: If the Syrian shal ouercome me, thou shalt ayde me: and if the children of Ammon shal ouercome thee, I wil ayde thee."
+          "text": "And he ſayd: If the Syrian ſhal ouercome me, thou ſhalt ayde me: and if the children of Ammon ſhal ouercome thee, I wil ayde thee."
         },
         {
           "verse": 13,
@@ -3121,7 +3201,7 @@
         },
         {
           "verse": 3,
-          "text": "And the people that was therin, he brought forth: and he made harrowes, and ſleddes, and chariotes shod with Iron to paſſe ouer them, ſoe that they were cut in ſunder, & broken in peces: ſo did Dauid to al the cities of the children of Ammon: & he returned with al his people into Ieruſalem."
+          "text": "And the people that was therin, he brought forth: and he made harrowes, and ſleddes, and chariotes ſhod with Iron to paſſe ouer them, ſoe that they were cut in ſunder, & broken in peces: ſo did Dauid to al the cities of the children of Ammon: & he returned with al his people into Ieruſalem."
         },
         {
           "verse": 4,
@@ -3151,7 +3231,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "By Gods permiſſion Dauid was tempted and ouercome. <i>2. Reg. 24</i>.",
+              "text": "By Gods permiſſion Dauid was tempted and ouercome. 2. <i>Reg.</i> 24.",
               "kind": "gloss"
             },
             {
@@ -3190,7 +3270,7 @@
         },
         {
           "verse": 8,
-          "text": "And Dauid ſayd to God: I haue ſinned excedingly in that I would doe this: I beſech thee take away <na>(b)</na> the iniquitie of thy ſeruant, becauſe I haue done foolishly.",
+          "text": "And Dauid ſayd to God: I haue ſinned excedingly in that I would doe this: I beſech thee take away <na>(b)</na> the iniquitie of thy ſeruant, becauſe I haue done fooliſhly.",
           "notes": [
             {
               "label": "b",
@@ -3213,7 +3293,7 @@
         },
         {
           "verse": 12,
-          "text": "either three yeares famine: or three monethes to flee from thine enemies, and not to be able to eſcape their ſword: or three dayes the ſword of our Lord, and peſtilence to be in the land, and the Angel of our Lord to kil in al the coſtes of Iſrael: now therfore ſee what I shal anſwer him, that ſent me."
+          "text": "either three yeares famine: or three monethes to flee from thine enemies, and not to be able to eſcape their ſword: or three dayes the ſword of our Lord, and peſtilence to be in the land, and the Angel of our Lord to kil in al the coſtes of Iſrael: now therfore ſee what I ſhal anſwer him, that ſent me."
         },
         {
           "verse": 13,
@@ -3245,7 +3325,7 @@
         },
         {
           "verse": 20,
-          "text": "Moreouer Ornan when he had looked vp, and ſene the Angel, and his foure ſonnes with him, they hid themſelues: for at that time he threshed wheat in the floore."
+          "text": "Moreouer Ornan when he had looked vp, and ſene the Angel, and his foure ſonnes with him, they hid themſelues: for at that time he threſhed wheat in the floore."
         },
         {
           "verse": 21,
@@ -3262,7 +3342,8 @@
             {
               "label": "1",
               "text": "<i>liitle cartes</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -3302,7 +3383,7 @@
           "text": "And Dauid could not goe to the altar to pray God there: for he had bene frighted with exceding feare, ſeing the ſword of the Angel of our Lord."
         }
       ],
-      "summary": "Dauid ſinneth in numbring his people, 8. repenteth, and prayeth, yet is punished, many dying of the plague, 15. til God shewing mercie ſpareth the reſt. 16. Dauid accusing himſelfe and excuſing the people is commanded by the Angel to offer ſacrifice, which he (22. bying ground for an altar) 26. performeth."
+      "summary": "Dauid ſinneth in numbring his people, 8. repenteth, and prayeth, yet is punished, many dying of the plague, 15. til God shewing mercie ſpareth the reſt. 16. Dauid accuſing himſelfe and excuſing the people is commanded by the Angel to offer ſacrifice, which he (22. bying ground for an altar) 26. performeth."
     },
     {
       "chapter": 22,
@@ -3319,7 +3400,7 @@
         },
         {
           "verse": 2,
-          "text": "And he commanded that the proſelytes of the land of Iſrael ſhould be gathered together, and he appoynted of them maſons to hewe ſtones and polish them, that the houſe of God might be built."
+          "text": "And he commanded that the proſelytes of the land of Iſrael ſhould be gathered together, and he appoynted of them maſons to hewe ſtones and poliſh them, that the houſe of God might be built."
         },
         {
           "verse": 3,
@@ -3343,11 +3424,11 @@
         },
         {
           "verse": 8,
-          "text": "But the word of our Lord was made to me, ſaying: Thou haſt shed much bloud, and fought verie manie battels, thou canſt not build a houſe to my name, ſo much bloud being shed before me:"
+          "text": "But the word of our Lord was made to me, ſaying: Thou haſt ſhed much bloud, and fought verie manie battels, thou canſt not build a houſe to my name, ſo much bloud being ſhed before me:"
         },
         {
           "verse": 9,
-          "text": "the ſonne, which shal be borne to thee, shal be a moſt quiet man: for I wil make him reſt from al his enemies round about: and for this cauſe, he shal be called <na>(a)</na> Peaceable: and I wil geue peace and quietneſſe in Iſrael al his dayes.",
+          "text": "the ſonne, which ſhal be borne to thee, ſhal be a moſt quiet man: for I wil make him reſt from al his enemies round about: and for this cauſe, he shal be called <na>(a)</na> Peaceable: and I wil geue peace and quietneſſe in Iſrael al his dayes.",
           "notes": [
             {
               "label": "a",
@@ -3358,7 +3439,7 @@
         },
         {
           "verse": 10,
-          "text": "He shal build a houſe to my name, & he shal be to me for a ſonne, and I wil be to him for a father: and I wil eſtablih the throne of his kingdom ouer Iſrael for euer."
+          "text": "He ſhal build a houſe to my name, & he ſhal be to me for a ſonne, and I wil be to him for a father: and I wil eſtablih the throne of his kingdom ouer Iſrael for euer."
         },
         {
           "verse": 11,
@@ -3370,7 +3451,7 @@
         },
         {
           "verse": 13,
-          "text": "For then thou shalt be able to proſper, if thou shalt keepe the commandementes, and iudgementes, which our Lord commanded Moyſes to teach Iſrael: take courage and play the man, feare not, neither be diſmayde."
+          "text": "For then thou ſhalt be able to proſper, if thou ſhalt keepe the commandementes, and iudgementes, which our Lord commanded Moyſes to teach Iſrael: take courage and play the man, feare not, neither be diſmayde."
         },
         {
           "verse": 14,
@@ -3428,7 +3509,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Aarons ſonnes being conſecrated Prieſtes according to Gods ordinance. <i>Leuit.8</i> & the Leuites to do other offices about the tabernacle. <i>Num. 3. &. 4</i> king Dauid (with Sadoc the highprieſt, and other chief men. <i>ch. 24.v. 6</i>.) diſpoſed them by lottes which should ſerue by courſes, to ſing and play on inſtrumentes, as wel in the tabernacle now reſting in Ieruſalem, <i>v. 26</i>. as in the Temple when it should be built.",
+              "text": "Aarons ſonnes being conſecrated Prieſtes according to Gods ordinance. <i>Leuit.</i>8 & the Leuites to do other offices about the tabernacle. <i>Num.</i> 3. &. 4 king Dauid (with Sadoc the highprieſt, and other chief men. <i>ch.</i> 24.<i>v.</i> 6.) diſpoſed them by lottes which should ſerue by courſes, to ſing and play on inſtrumentes, as wel in the tabernacle now reſting in Ieruſalem, <i>v.</i> 26. as in the Temple when it should be built.",
               "kind": "gloss"
             }
           ]
@@ -3475,7 +3556,7 @@
         },
         {
           "verse": 17,
-          "text": "And the ſonnes of Eliezer were: Rohobia the firſt: and Eleezer had noe moe ſonnes. Moreouer the children of Rohobia were multiplied exceedingly."
+          "text": "And the ſonnes of Eliezer were: Rohobia the firſt: and Eleezer had noe moe ſonnes. Moreouer the children of Rohobia were multiplied excedingly."
         },
         {
           "verse": 18,
@@ -3511,7 +3592,7 @@
         },
         {
           "verse": 26,
-          "text": "Neither shal it be the office of the Leuites to carie any more the tabernacle, and al the veſſels therof to miniſter."
+          "text": "Neither ſhal it be the office of the Leuites to carie any more the tabernacle, and al the veſſels therof to miniſter."
         },
         {
           "verse": 27,
@@ -3519,7 +3600,7 @@
         },
         {
           "verse": 28,
-          "text": "And they shal be vnder the hand of the ſonnes of Aaron for the ſeruice of the houſe of our Lord, in the entrances, and in the chambers, and in the place of purification, and in the Sanctuarie, and in al the workes of the miniſterie of the temple of our Lord."
+          "text": "And they ſhal be vnder the hand of the ſonnes of Aaron for the ſeruice of the houſe of our Lord, in the entrances, and in the chambers, and in the place of purification, and in the Sanctuarie, and in al the workes of the miniſterie of the temple of our Lord."
         },
         {
           "verse": 29,
@@ -3680,7 +3761,7 @@
           "text": "And they alſo did caſt lottes agaynſt their brethren the ſonnes of Aaron before Dauid the king and Sadoc, and Ahimelech, and the princes of the Prieſtlie and Leuitical families, as wel the elder as the yonger. Lotte diuided al equally."
         }
       ],
-      "summary": "King Dauid diſpoſeth ſixtene families of Eleazar, and eight of Ithamar, 7. by lottes, 19. to ſerue in the Temple, according to their prieſtlie function, 20. likewiſe principal Leuites in their offices."
+      "summary": "King Dauid diſpoſeth ſixtene families of Eleazar, and eight of Ithamar, 7. by lottes, 19. to ſerue in the Temple, according to their prieſtlie function, 20. likwiſe principal Leuites in their offices."
     },
     {
       "chapter": 25,
@@ -3691,7 +3772,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Otherwiſe called Ethan. <i>ch.6.v 44.c.15</i>.v.19.",
+              "text": "Otherwiſe called Ethan. <i>ch.</i>6.<i>v</i> 44.<i>c.</i>15.v.19.",
               "kind": "gloss"
             },
             {
@@ -3967,7 +4048,7 @@
         },
         {
           "verse": 32,
-          "text": "and his brethren of ſtronger age, two thouſand ſeuen hundred princes of families. And Dauid the king made them ouerſeers ouer the Rubenites and the Gaddites, and the halſe tribe of Manaſſes, for al the miniſterie of God, and the king."
+          "text": "and his brethren of ſtronger age, two thouſand ſeuen hundred princes of families. And Dauid the king made them ouerſeers ouer the Rubenites and the Gaddites, and the halfe tribe of Manaſſes, for al the miniſterie of God, and the king."
         }
       ],
       "summary": "Porters are deſigned by lottes to watch at foure gates of the temple. 20. others made kepers of the holie treaſure, and veſſel, 30. Officers alſo appointed in the two tribes and half ouer Iordan, for Gods ſeruice, and the kinges."
@@ -4069,14 +4150,14 @@
           "notes": [
             {
               "label": "a",
-              "text": "King Dauid hauing heretofore offended in commanding to number the whole people. <i>2.Reg.24</i>. would not now attempt to number al (which were in deede innumerable) but only thoſe that were to be diſpoſed of in ſpecial ſeruices.",
+              "text": "King Dauid hauing heretofore offended in commanding to number the whole people. 2.<i>Reg.</i>24. would not now attempt to number al (which were in deede innumerable) but only thoſe that were to be diſpoſed of in ſpecial ſeruices.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 24,
-          "text": "Ioab the ſonne of Saruia beganne to number, and finished not: becauſe vpon this there fel wrath vpon Iſrael: and therfore the number of them that were numbered, was not regeſtred in the chronicles of king Dauid."
+          "text": "Ioab the ſonne of Saruia beganne to number, and finiſhed not: becauſe vpon this there fel wrath vpon Iſrael: and therfore the number of them that were numbered, was not regeſtred in the chronicles of king Dauid."
         },
         {
           "verse": 25,
@@ -4104,7 +4185,7 @@
         },
         {
           "verse": 31,
-          "text": "ouer the sheepe alſo Iaziz an Agarene. al theſe, princes of the ſubſtance of king Dauid."
+          "text": "ouer the ſheepe alſo Iaziz an Agarene. al theſe, princes of the ſubſtance of king Dauid."
         },
         {
           "verse": 32,
@@ -4139,7 +4220,7 @@
         },
         {
           "verse": 3,
-          "text": "<cr>[1]</cr> But God ſayd to me: Thou shalt not build a houſe to my name: becauſe thou art a man of warre, and haſt ſhed bloud.",
+          "text": "<cr>[1]</cr> But God ſayd to me: Thou ſhalt not build a houſe to my name: becauſe thou art a man of warre, and haſt ſhed bloud.",
           "cross_refs": [
             {
               "text": "2. Reg. 7."
@@ -4152,7 +4233,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "So Iacob prophecied, that the royal ſcepter ſhould come to the tribe of Iuda, and therein remaine til Chriſt. <i>Gen. 49</i>.",
+              "text": "So Iacob prophecied, that the royal ſcepter ſhould come to the tribe of Iuda, and therein remaine til Chriſt. <i>Gen.</i> 49.",
               "kind": "gloss"
             }
           ]
@@ -4163,7 +4244,7 @@
         },
         {
           "verse": 6,
-          "text": "and he ſayd to me: Salomon thy ſonne shal build my houſe, and my courtes: for him haue I choſen to me for a ſonne, and I wil be to him for a father."
+          "text": "and he ſayd to me: Salomon thy ſonne ſhal build my houſe, and my courtes: for him haue I choſen to me for a ſonne, and I wil be to him for a father."
         },
         {
           "verse": 7,
@@ -4171,7 +4252,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "It iſ here euident, that Salomon was ſome time the true ſeruant and childe of God, keeping his preceptes and as certaine, that he fel into great ſinnes, and loſt Gods grace, and finally it is doubtful in what ſtate he died. <i>3. Reg. 11</i>. wherby is conuinced their vaine phancie that thinck, he who is once the child of God can neuer fal, nor become a wicked man.",
+              "text": "It is here euident, that Salomon was ſome time the true ſeruant and childe of God, keeping his preceptes and as certaine, that he fel into great ſinnes, and loſt Gods grace, and finally it is doubtful in what ſtate he died. 3. <i>Reg.</i> 11. wherby is conuinced their vaine phancie that thinck, he who is once the child of God can neuer fal, nor become a wicked man.",
               "kind": "gloss"
             }
           ]
@@ -4182,7 +4263,7 @@
         },
         {
           "verse": 9,
-          "text": "And thou Salomon my ſonne, know the God of thy father, and ſerue him with a perfect hart, and a voluntarie minde: for our Lord ſearcheth al hartes, and vnderſtandeth al cogitations of mindes. If thou ſeeke him, thou shalt finde: but if thou forſake him he wil reiect thee for euer."
+          "text": "And thou Salomon my ſonne, know the God of thy father, and ſerue him with a perfect hart, and a voluntarie minde: for our Lord ſearcheth al hartes, and vnderſtandeth al cogitations of mindes. If thou ſeeke him, thou ſhalt finde: but if thou forſake him he wil reiect thee for euer."
         },
         {
           "verse": 10,
@@ -4214,7 +4295,7 @@
         },
         {
           "verse": 17,
-          "text": "For flesh hookes alſo, and phials, and cenſars of moſt pure gold, and for little lions of gold, according to the qualitie of the meaſure; he diſtributed a weight, for lyon and lyon. In like maner alſo for lyons of ſiluer he ſeperated a diuerſe weight of ſiluer."
+          "text": "For fleſh hookes alſo, and phials, and cenſars of moſt pure gold, and for little lions of gold, according to the qualitie of the meaſure; he diſtributed a weight, for lyon and lyon. In like maner alſo for lyons of ſiluer he ſeperated a diuerſe weight of ſiluer."
         },
         {
           "verse": 18,
@@ -4249,7 +4330,8 @@
             {
               "label": "1",
               "text": "<i>a kind of finne white ſtone</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -4310,11 +4392,11 @@
         },
         {
           "verse": 15,
-          "text": "For we are pilgrimes before thee, and ſtrangers, <na>(b)</na> as al our fathers. Our daies are as a shadow vpon the earth, and there is noe abyding.",
+          "text": "For we are pilgrimes before thee, and ſtrangers, <na>(b)</na> as al our fathers. Our daies are as a ſhadow vpon the earth, and there is noe abyding.",
           "notes": [
             {
               "label": "b",
-              "text": "As Abraham Iſaac Iacob and others were ſtrangers in reſpect of Chanaan: ſo both they and alſo Dauid Salomon and al men in this world are pilgrimes in reſpect of heauen. <i>Heb. 13</i>.",
+              "text": "As Abraham Iſaac Iacob and others were ſtrāgers in reſpect of Chanaan: ſo both they and alſo Dauid Salomon and al men in this world are pilgrimes in reſpect of heauen. <i>Heb.</i> 13.",
               "kind": "gloss"
             }
           ]
@@ -4341,7 +4423,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Albeit they did the ſame exterior act of honour to God and the king: yet in their mind & intention they gaue diuine honour to God, and ciuil to the king. <i>See Exod. 20</i>.",
+              "text": "Albeit they did the ſame exterior act of honour to God and the king: yet in their mind & intention they gaue diuine honour to God, and ciuil to the king. <i>See Exod.</i> 20.",
               "kind": "gloss"
             }
           ]
