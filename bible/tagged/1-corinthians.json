@@ -26,14 +26,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "<sc>Paul</sc> <na>[1]</na> called to be an Apostle of <sc>Jesus</sc> Christ, by the will of God, and Sosthenes a brother,",
-          "notes": [
-            {
-              "label": "1",
-              "text": "The Epistle upon the 10. Sunday after Pentecost.",
-              "kind": "lectionary"
-            }
-          ]
+          "text": "<sc>Paul</sc> called to be an Apostle of <sc>Jesus</sc> Christ, by the will of God, and Sosthenes a brother,"
         },
         {
           "verse": 2,
@@ -1072,19 +1065,7 @@
         },
         {
           "verse": 4,
-          "text": "But as for the meats that are immolated to idols, we know that an idol is nothing in the world, and that there is <na>[1]</na> <na>[2]</na> no God, but one.",
-          "notes": [
-            {
-              "label": "1",
-              "text": "No meats unclean.",
-              "kind": "gloss"
-            },
-            {
-              "label": "2",
-              "text": "Giving of scandal reprehended. 7. <i>Some with a conscience.]</i> The perfecter men's fault was, that they gave offence by their eating, to the weaker Christians. Who seeing them whom they reputed wise and learned, to eat the meats offered to Idols, conceived that there was some virtue and sanctification in those meats, from the Idol to which they were offered: and thought that such things were or might be eaten with the same conscience and devotion as before their conversion.",
-              "kind": "gloss"
-            }
-          ]
+          "text": "But as for the meats that are immolated to idols, we know that an idol is nothing in the world, and that there is no God, but one."
         },
         {
           "verse": 5,
