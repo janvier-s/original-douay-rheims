@@ -1,0 +1,80 @@
+{
+  "title": "The Original Douay-Rheims Bible (1582 NT, 1609-1610 OT): Structured JSON, USFM, and Reading Editions in Modern and Original Spelling",
+  "upload_type": "dataset",
+  "description": "<p>The complete, scan-verified text of the <strong>Original Douay-Rheims Bible</strong> (1582 Rhemes New Testament and 1609-1610 Douay Old Testament), translated from the Latin Vulgate by the English College at Rheims and Douai and printed before the 18th-century Challoner revision. The edition covers 76 books, 37,155 verses, and 1,517 chapter annotations, verified against the original printed volumes and cross-checked with the 1:1 Wikisource transcription.</p><p>This distribution bundle provides the text in both <strong>modern spelling</strong> and <strong>original spelling</strong> (long s, <code>vv</code>, <code>u</code>/<code>v</code>, <code>i</code>/<code>j</code>, and macrons as printed), as canonical lossless JSON (<code>bible/tagged/</code> and <code>bible/raw/</code>), USFM 3 (<code>usfm/</code> and <code>usfm-study/</code>), front and back matter, and release assets in EPUB, OSIS 2.1.1, DOCX, HTML, JSON, Markdown, plain text, CSV, and SQLite with FTS5.</p>",
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Sabatès, Janvier",
+      "orcid": "0009-0009-2108-8789"
+    }
+  ],
+  "keywords": [
+    "Douay-Rheims Bible",
+    "Original Douay-Rheims",
+    "Rhemes New Testament",
+    "Douay Old Testament",
+    "1582",
+    "1609",
+    "1610",
+    "Vulgate",
+    "Catholic Bible",
+    "Early Modern English",
+    "USFM",
+    "JSON",
+    "EPUB",
+    "OSIS",
+    "SQLite",
+    "open data",
+    "digital scholarly edition",
+    "corpus linguistics",
+    "biblical studies"
+  ],
+  "notes": "Historical witnesses: The Nevv Testament of Iesvs Christ, Rhemes: John Fogny, 1582 (STC 2884); The Holie Bible Faithfvlly Translated into English, Douai: Laurence Kellam, 1609 (Tome 1) and 1610 (Tome 2; STC 2207, ESTC S101944, Herbert 300). Base transcription derived from EEBO-TCP Phase I (A16049, A11777) and the English Wikisource transcription, dedicated to the public domain under CC0 1.0.",
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25654978",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25654982",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/textcreationpartnership/A11777",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/textcreationpartnership/A16049",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/janvier-s/douayrheimsbible",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://thedouayrheims.com",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://en.wikisource.org/wiki/Bible_(Douay-Rheims_Original)",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}
