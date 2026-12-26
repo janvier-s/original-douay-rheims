@@ -1,7 +1,5 @@
 # Original Douay-Rheims Bible: JSON, USFM, and Reading Editions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656891.svg)](https://doi.org/10.5281/zenodo.25656891)
-
 The complete text of the Original Douay-Rheims Bible (New Testament 1582, Old Testament 1609-1610) in structured JSON, USFM 3, and ready-to-read e-book and document formats, with marginal notes, cross-references, extended annotations, and prefatory matter.
 
 This is the original historic translation from the Latin Vulgate by the English College at Rheims and Douai, predating the 18th-century Challoner revision, verified against the original printed volumes and cross-checked with the live [Wikisource 1:1 transcription](https://en.wikisource.org/wiki/Bible_(Douay-Rheims_Original)) (3,062 pages across all three volumes, open for community proofreading).
@@ -147,10 +145,6 @@ The reference documents (`reference/ot/` and `reference/nt/`) exist in modern sp
 ---
 
 ## Release assets
-
-Every release is also archived on [Zenodo](https://doi.org/10.5281/zenodo.25656891) as a snapshot of this repository, with a short [preview PDF](original-douay-rheims-preview.pdf) showing what the data looks like. The assets below are on GitHub only.
-
-GitHub releases reach Zenodo automatically. To put the preview on the new Zenodo version, run `ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py`: it rebuilds the PDF from the current text (with [Typst](https://typst.app)) and attaches it.
 
 Every [GitHub Release](https://github.com/janvier-s/original-douay-rheims/releases) ships 80 assets (40 in modern spelling and 40 in original spelling, prefixed `original-douay-rheims-original-spelling-`):
 
