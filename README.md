@@ -148,7 +148,9 @@ The reference documents (`reference/ot/` and `reference/nt/`) exist in modern sp
 
 ## Release assets
 
-Every release is also archived on [Zenodo](https://doi.org/10.5281/zenodo.25656891) with the release assets uploaded as individual files alongside the repository snapshot, plus a preview landing page (`original-douay-rheims-preview.pdf`, with `index.html` source) and uncompressed verse-only CSV tables.
+Every release is also archived on [Zenodo](https://doi.org/10.5281/zenodo.25656891) as a snapshot of this repository, with a short [preview PDF](original-douay-rheims-preview.pdf) showing what the data looks like. The assets below are on GitHub only.
+
+GitHub releases reach Zenodo automatically. To put the preview on the new Zenodo version, run `ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py`: it rebuilds the PDF from the current text (with [Typst](https://typst.app)) and attaches it.
 
 Every [GitHub Release](https://github.com/janvier-s/original-douay-rheims/releases) ships 80 assets (40 in modern spelling and 40 in original spelling, prefixed `original-douay-rheims-original-spelling-`):
 
